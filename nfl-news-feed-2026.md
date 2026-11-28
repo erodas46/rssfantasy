@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-11-28 18:32 UTC_ · 1400 items total · 1389/1400 matched to a player
+_Last updated: 2026-11-28 22:37 UTC_ · 1403 items total · 1392/1403 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,9 @@ _Last updated: 2026-11-28 18:32 UTC_ · 1400 items total · 1389/1400 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Tua Tagovailoa | QB/ATL | TRANSACTION | — | The Falcons waived Tagovailoa on Saturday, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tua-tagovailoa-14465)) | Rotowire |
+| 2026-11-28 | A.J. Brown | WR/NE | INJURY | — | The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aj-brown-13432)) | Rotowire |
+| 2026-11-28 | J.K. Dobbins | RB/DEN | SUSPENSION | — | The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jk-dobbins-14418)) | Rotowire |
 | 2026-11-28 | Davante Adams | WR/LAR | INJURY | — | The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
 | 2026-11-28 | Tyler Higbee | TE/LAR | NEWS | — | Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports. Visit... ([link](https://www.rotowire.com//football/player/tyler-higbee-10854)) | Rotowire |
 | 2026-11-28 | Tetairoa McMillan | WR/CAR | INJURY | — | McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tetairoa-mcmillan-18547)) | Rotowire |
@@ -120,6 +123,9 @@ _Last updated: 2026-11-28 18:32 UTC_ · 1400 items total · 1389/1400 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-11-28 | Tua Tagovailoa | QB/ATL | TRANSACTION | — | The Falcons waived Tagovailoa on Saturday, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tua-tagovailoa-14465)) | Rotowire |
+| 2026-11-28 | A.J. Brown | WR/NE | INJURY | — | The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aj-brown-13432)) | Rotowire |
+| 2026-11-28 | J.K. Dobbins | RB/DEN | SUSPENSION | — | The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jk-dobbins-14418)) | Rotowire |
 | 2026-11-28 | Davante Adams | WR/LAR | INJURY | — | The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
 | 2026-11-28 | Tyler Higbee | TE/LAR | NEWS | — | Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports. Visit... ([link](https://www.rotowire.com//football/player/tyler-higbee-10854)) | Rotowire |
 | 2026-11-28 | Tetairoa McMillan | WR/CAR | INJURY | — | McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tetairoa-mcmillan-18547)) | Rotowire |
@@ -1531,41 +1537,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Chris Rodriguez Jr. | RB/JAX | 457974 |
-| Brian Thomas Jr. | WR/JAX | 309085 |
-| DJ Uiagalelei | QB/LAC | 298296 |
-| Deshaun Watson | QB/CLE | 259896 |
-| Sam Roush | TE/CHI | 227570 |
-| Josh Cameron | WR/JAX | 216454 |
-| Geno Smith | QB/NYJ | 161520 |
-| Jakobi Meyers | WR/JAX | 159006 |
-| J.J. McCarthy | QB/NYG | 81168 |
-| Joe Milton | QB/PHI | 79596 |
-| Brenton Strange | TE/JAX | 74871 |
-| Fernando Mendoza | QB/LV | 61696 |
-| Tyler Shough | QB/NO | 57400 |
-| New England Patriots | DEF/NE | 54425 |
-| Kirk Cousins | QB/MIN | 50840 |
+| Chris Rodriguez Jr. | RB/JAX | 427023 |
+| DJ Uiagalelei | QB/LAC | 327555 |
+| Deshaun Watson | QB/CLE | 260024 |
+| Brian Thomas Jr. | WR/JAX | 214500 |
+| Geno Smith | QB/NYJ | 162352 |
+| Sam Roush | TE/CHI | 155225 |
+| Josh Cameron | WR/JAX | 151426 |
+| Jakobi Meyers | WR/JAX | 117582 |
+| J.J. McCarthy | QB/NYG | 82266 |
+| Joe Milton | QB/PHI | 64840 |
+| Fernando Mendoza | QB/LV | 61024 |
+| Tyler Shough | QB/NO | 57904 |
+| Brenton Strange | TE/JAX | 57051 |
+| New England Patriots | DEF/NE | 55013 |
+| Kirk Cousins | QB/MIN | 51296 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Michael Mayer | TE/LV | 98838 |
-| Ryan Flournoy | WR/DAL | 85968 |
-| Omar Cooper Jr. | WR/NYJ | 85064 |
-| Aaron Rodgers | QB/FA | 75104 |
-| Seth McGowan | RB/IND | 68256 |
-| Tank Dell | WR/HOU | 56528 |
-| Tyler Higbee | TE/LAR | 52956 |
-| Mark Andrews | TE/BAL | 52695 |
-| Xavier Hutchinson | WR/HOU | 50722 |
-| Justice Hill | RB/BAL | 49167 |
-| Adonai Mitchell | WR/NYJ | 47768 |
-| Elic Ayomanor | WR/TEN | 46064 |
-| Darren Waller | TE/CAR | 44748 |
-| Bo Nix | QB/DEN | 44340 |
-| Chimere Dike | WR/TEN | 43722 |
+| Michael Mayer | TE/LV | 78453 |
+| Ryan Flournoy | WR/DAL | 67048 |
+| Omar Cooper Jr. | WR/NYJ | 65840 |
+| Aaron Rodgers | QB/FA | 64808 |
+| Seth McGowan | RB/IND | 54568 |
+| Tank Dell | WR/HOU | 46224 |
+| Mark Andrews | TE/BAL | 42975 |
+| Justice Hill | RB/BAL | 40815 |
+| Xavier Hutchinson | WR/HOU | 40684 |
+| Tyler Higbee | TE/LAR | 40518 |
+| Adonai Mitchell | WR/NYJ | 38992 |
+| Bo Nix | QB/DEN | 38154 |
+| Elic Ayomanor | WR/TEN | 36820 |
+| Chimere Dike | WR/TEN | 35775 |
+| Darren Waller | TE/CAR | 35037 |
 
 
 ---
@@ -1576,21 +1582,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Patrick Jones II | DE/CAR | Questionable | Out |
-| Bobby Okereke | LB/CAR | Questionable | Out |
-| T'Vondre Sweat | DL/NYJ | IR | Questionable |
-| Davis Allen | TE/LAR | Questionable | Out |
-| Blake Cashman | LB/MIN | (unlisted) | Questionable |
-| Cam Taylor-Britt | DB/IND | IR | Questionable |
-| Benjamin Morrison | DB/TB | Questionable | Out |
-| Antoine Winfield Jr. | DB/TB | Questionable | Out |
-| Mitchell Evans | TE/CAR | Questionable | (cleared) |
-| Tetairoa McMillan | WR/CAR | Questionable | (cleared) |
-| Darren Waller | TE/CAR | Questionable | (cleared) |
-| Jaelan Phillips | LB/CAR | Questionable | (cleared) |
-| Tommy Tremble | TE/CAR | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -1735,7 +1727,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Duplicate Player | ILB/DEN | COV | — | — |
 | Eyioma Uwazurike | DL/DEN | IR | — | — |
 | Frank Crum | OT/DEN | IR | — | — |
-| J.K. Dobbins | RB/DEN | Sus | — | Dobbins, who exited Sunday's 20-13 win over the Jaguars due to a hamstring injury, is expected to practice this week, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jk-dobbins-14418)) |
+| J.K. Dobbins | RB/DEN | Sus | — | The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jk-dobbins-14418)) |
 | Jonah Elliss | DE/DEN | IR | — | — |
 | Josh Banderas | OLB/DEN | COV | — | — |
 | Kage Casey | OT/DEN | Out | — | — |
@@ -2221,7 +2213,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Michael Briscoe | WR/MIN | Out | — | — |
 | Nick Samac | C/MIN | IR | — | — |
 | Tyler Batty | DL/MIN | IR | — | — |
-| A.J. Brown | WR/NE | Out | — | Brown (hamstring) has been ruled out for Sunday's game against the Chargers, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aj-brown-13432)) |
+| A.J. Brown | WR/NE | Out | — | The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aj-brown-13432)) |
 | Alijah Vera-Tucker | OL/NE | IR | — | — |
 | Carlton Davis III | CB/NE | Out | — | — |
 | Christian Barmore | DT/NE | Questionable | — | — |
