@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-11-29 18:55 UTC_ · 1408 items total · 1397/1408 matched to a player
+_Last updated: 2026-11-29 22:56 UTC_ · 1413 items total · 1402/1413 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-11-29 18:55 UTC_ · 1408 items total · 1397/1408 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Zach Charbonnet | RB/SEA | NEWS | — | Charbonnet (shoulder) returned to Sunday's contest at San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zach-charbonnet-16897)) | Rotowire |
+| 2026-11-29 | Chris Olave | WR/NO | NEWS | — | Olave caught seven of 11 targets for 129 yards in Sunday's 19-9 loss to the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chris-olave-15895)) | Rotowire |
+| 2026-11-29 | Kyle Pitts | TE/ATL | NEWS | — | Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-pitts-15265)) | Rotowire |
+| 2026-11-29 | Michael Penix | QB/ATL | NEWS | — | Penix completed 14 of 21 passes for 175 yards with no touchdowns and three interceptions and rushed six times for 17 yards and a touchdown in the Falcons' 28-14 loss to the Vikings on Sunday. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/michael-penix-17700)) | Rotowire |
+| 2026-11-29 | Tony Pollard | RB/TEN | NEWS | — | Pollard rushed 20 times for 75 yards and brought in all five targets for 17 yards in the Titans' 37-20 loss to the Jaguars on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tony-pollard-13590)) | Rotowire |
 | 2026-11-29 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger) "is expected to play" next Sunday in New Orleans, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
 | 2026-11-29 | Tee Higgins | WR/CIN | INJURY | — | Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tee-higgins-14506)) | Rotowire |
 | 2026-11-29 | Tee Higgins | WR/CIN | INJURY | — | Higgins (hamstring) is inactive for Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tee-higgins-14506)) | Rotowire |
@@ -116,6 +121,11 @@ _Last updated: 2026-11-29 18:55 UTC_ · 1408 items total · 1397/1408 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-11-29 | Zach Charbonnet | RB/SEA | NEWS | — | Charbonnet (shoulder) returned to Sunday's contest at San Francisco, Gregg Bell of Sports Radio 93.3 KJR Seattle reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zach-charbonnet-16897)) | Rotowire |
+| 2026-11-29 | Chris Olave | WR/NO | NEWS | — | Olave caught seven of 11 targets for 129 yards in Sunday's 19-9 loss to the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chris-olave-15895)) | Rotowire |
+| 2026-11-29 | Kyle Pitts | TE/ATL | NEWS | — | Pitts brought in three of five targets for 19 yards in the Falcons' 28-14 loss to the Vikings on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-pitts-15265)) | Rotowire |
+| 2026-11-29 | Michael Penix | QB/ATL | NEWS | — | Penix completed 14 of 21 passes for 175 yards with no touchdowns and three interceptions and rushed six times for 17 yards and a touchdown in the Falcons' 28-14 loss to the Vikings on Sunday. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/michael-penix-17700)) | Rotowire |
+| 2026-11-29 | Tony Pollard | RB/TEN | NEWS | — | Pollard rushed 20 times for 75 yards and brought in all five targets for 17 yards in the Titans' 37-20 loss to the Jaguars on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tony-pollard-13590)) | Rotowire |
 | 2026-11-29 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger) "is expected to play" next Sunday in New Orleans, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
 | 2026-11-29 | Tee Higgins | WR/CIN | INJURY | — | Higgins (hamstring) wasn't spotted warming up with the rest of the Bengals offense ahead of Sunday's game against the Saints, Kelsey Conway of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tee-higgins-14506)) | Rotowire |
 | 2026-11-29 | Tee Higgins | WR/CIN | INJURY | — | Higgins (hamstring) is inactive for Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tee-higgins-14506)) | Rotowire |
@@ -1535,41 +1545,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Chris Rodriguez Jr. | RB/JAX | 340335 |
-| DJ Uiagalelei | QB/LAC | 201591 |
-| Darren Waller | TE/CAR | 188532 |
-| Josh Cameron | WR/JAX | 182216 |
-| Jakobi Meyers | WR/JAX | 170208 |
-| Deshaun Watson | QB/CLE | 155224 |
-| Michael Mayer | TE/LV | 141579 |
-| Brian Thomas Jr. | WR/JAX | 133140 |
-| Sam Roush | TE/CHI | 123550 |
-| Brenton Strange | TE/JAX | 122085 |
-| Geno Smith | QB/NYJ | 81184 |
-| Tai Felton | WR/MIN | 77802 |
-| New England Patriots | DEF/NE | 76524 |
-| Mack Hollins | WR/NE | 67314 |
-| Andrei Iosivas | WR/CIN | 60867 |
+| Chris Rodriguez Jr. | RB/JAX | 331425 |
+| Darren Waller | TE/CAR | 301293 |
+| Michael Mayer | TE/LV | 230157 |
+| Deshaun Watson | QB/CLE | 210440 |
+| DJ Uiagalelei | QB/LAC | 206397 |
+| Josh Cameron | WR/JAX | 163864 |
+| Jakobi Meyers | WR/JAX | 154968 |
+| Sam Roush | TE/CHI | 132055 |
+| Brenton Strange | TE/JAX | 115407 |
+| Brian Thomas Jr. | WR/JAX | 109885 |
+| New England Patriots | DEF/NE | 77616 |
+| Geno Smith | QB/NYJ | 73524 |
+| Mack Hollins | WR/NE | 70623 |
+| Tai Felton | WR/MIN | 70344 |
+| Andrei Iosivas | WR/CIN | 66357 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Michael Mayer | TE/LV | 114363 |
-| Aaron Rodgers | QB/FA | 82208 |
-| Omar Cooper Jr. | WR/NYJ | 72168 |
-| Ryan Flournoy | WR/DAL | 64152 |
-| Seth McGowan | RB/IND | 59608 |
-| Mark Andrews | TE/BAL | 57528 |
-| Justice Hill | RB/BAL | 44388 |
-| Tank Dell | WR/HOU | 43936 |
-| Elic Ayomanor | WR/TEN | 41048 |
-| Darren Waller | TE/CAR | 40959 |
-| Tyler Higbee | TE/LAR | 40338 |
-| Adonai Mitchell | WR/NYJ | 39728 |
-| Deshaun Watson | QB/CLE | 39352 |
-| Xavier Hutchinson | WR/HOU | 38101 |
-| Raheim Sanders | RB/CLE | 37888 |
+| Michael Mayer | TE/LV | 133452 |
+| Aaron Rodgers | QB/FA | 95572 |
+| Ryan Flournoy | WR/DAL | 84624 |
+| Omar Cooper Jr. | WR/NYJ | 78584 |
+| Mark Andrews | TE/BAL | 72459 |
+| Xavier Hutchinson | WR/HOU | 66017 |
+| Seth McGowan | RB/IND | 64096 |
+| Brian Thomas Jr. | WR/JAX | 55775 |
+| Darren Waller | TE/CAR | 50391 |
+| Tyler Higbee | TE/LAR | 49707 |
+| Tyler Shough | QB/NO | 49056 |
+| Alvin Kamara | RB/NO | 46400 |
+| Deshaun Watson | QB/CLE | 45816 |
+| Chimere Dike | WR/TEN | 44712 |
+| Tank Dell | WR/HOU | 43616 |
 
 
 ---
@@ -1580,70 +1590,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Cameron Williams | OL/ATL | (unlisted) | Out |
-| Adam Randall | RB/BAL | (unlisted) | Out |
-| Nathan Shepherd | DT/NO | (unlisted) | Out |
-| Landon Robinson | NT/CIN | (unlisted) | Out |
-| Malik Washington | WR/MIA | (unlisted) | Questionable |
-| Nate Lynn | DL/NYJ | (unlisted) | Out |
-| Mike Ford Jr. | DB/ATL | (unlisted) | Questionable |
-| Justin Joly | TE/MIA | (unlisted) | Out |
-| Jason Pinnock | CB/NYG | (unlisted) | Out |
-| Elijah Sarratt | WR/BAL | (unlisted) | Out |
-| Zach Wilson | QB/NO | (unlisted) | Out |
-| Tee Higgins | WR/CIN | Questionable | Out |
-| Jalen Huskey | DB/JAX | (unlisted) | Out |
-| Theo Johnson | TE/NYG | (unlisted) | Out |
-| Blake Fisher | OL/HOU | (unlisted) | Out |
-| Wade Woodaz | LB/HOU | (unlisted) | Questionable |
-| Aeneas Peebles | DT/BAL | (unlisted) | Out |
-| CJ Donaldson | RB/NO | (unlisted) | Out |
-| Dru Phillips | DB/NYG | Questionable | Out |
-| Max Brosmer | QB/MIN | (unlisted) | Out |
-| Matthew Wright | K/TEN | (unlisted) | Out |
-| Shane Buechele | QB/IND | (unlisted) | Out |
-| Theo Jackson | DB/MIN | (unlisted) | Out |
-| Matt Dickerson | DE/JAX | (unlisted) | Out |
-| Quincy Riley | CB/NO | (unlisted) | Questionable |
-| Will Anderson Jr. | DL/HOU | (unlisted) | Questionable |
-| Nate Thomas | OL/HOU | (unlisted) | Out |
-| Jaylin Simpson | DB/MIA | (unlisted) | Out |
-| J.C. Davis | OT/NYG | (unlisted) | Out |
-| Caedan Wallace | OL/MIA | (unlisted) | Out |
-| Jelani Woods | TE/NYJ | (unlisted) | Out |
-| Ian Park | G/FA | (unlisted) | Out |
-| Lucas Patrick | G/WAS | (unlisted) | Questionable |
-| Carson Wentz | QB/MIN | (unlisted) | Out |
-| Trevin Wallace | LB/NYJ | (unlisted) | Out |
-| Blake Cashman | LB/MIN | Questionable | Out |
-| Corey Thornton | CB/TEN | (unlisted) | Out |
-| Josh Sills | OL/NYG | (unlisted) | Out |
-| Mohamoud Diabate | LB/TEN | (unlisted) | Out |
-| Chandler Rivers | CB/BAL | (unlisted) | Out |
-| Nazir Stackhouse | DL/TEN | (unlisted) | Out |
-| Myles Hinton | OT/CIN | (unlisted) | Out |
-| Asim Richards | OL/NO | Questionable | Out |
-| Jarvis Brownlee Jr. | DB/NYJ | (unlisted) | Out |
-| Danny Striggow | DL/JAX | (unlisted) | Out |
-| Albert Regis | DT/JAX | (unlisted) | Out |
-| Kaevon Merriweather | DB/JAX | (unlisted) | Questionable |
-| Taliese Fuaga | OL/NO | Questionable | Out |
-| Jack Strand | QB/ATL | (unlisted) | Out |
-| Ed Ingram | G/HOU | (unlisted) | Questionable |
-| Delarrin Turner-Yell | DB/ATL | (unlisted) | Questionable |
-| Christian Haynes | OL/MIA | (unlisted) | Out |
-| Andrei Iosivas | WR/CIN | Questionable | (cleared) |
-| Harrison Smith | DB/MIN | Questionable | (cleared) |
-| Ronnie Harrison Jr. | DB/MIA | Questionable | (cleared) |
-| Harrison Phillips | DT/NYJ | Questionable | (cleared) |
-| Noah Fant | TE/NO | Questionable | (cleared) |
-| Robert Hainsey | OL/JAX | Questionable | (cleared) |
-| Dan Moore Jr. | OT/TEN | Questionable | (cleared) |
-| Cam Taylor-Britt | DB/IND | Questionable | (cleared) |
-| Drew Ogletree | TE/IND | Questionable | (cleared) |
-| Jake Hummel | LB/HOU | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
