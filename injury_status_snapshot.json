@@ -10,7 +10,7 @@
     "name": "Davis Allen",
     "pos": "TE",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "LAR"
   },
   "10220": {
@@ -38,7 +38,7 @@
     "name": "Andrei Iosivas",
     "pos": "WR",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "CIN"
   },
   "10232": {
@@ -199,7 +199,7 @@
     "name": "Darrell Luter Jr.",
     "pos": "CB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "LV"
   },
   "10980": {
@@ -577,7 +577,7 @@
     "name": "Jackson Powers-Johnson",
     "pos": "OL",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "LV"
   },
   "11687": {
@@ -594,12 +594,12 @@
     "status": "Out",
     "team": "DET"
   },
-  "11691": {
-    "name": "T'Vondre Sweat",
-    "pos": "DL",
+  "11700": {
+    "name": "Dru Phillips",
+    "pos": "DB",
     "since": "",
     "status": "Questionable",
-    "team": "NYJ"
+    "team": "NYG"
   },
   "11714": {
     "name": "Jonah Elliss",
@@ -1028,13 +1028,6 @@
     "status": "IR",
     "team": "KC"
   },
-  "12472": {
-    "name": "Raheim Sanders",
-    "pos": "RB",
-    "since": "",
-    "status": "IR",
-    "team": "CLE"
-  },
   "12480": {
     "name": "Moliki Matavao",
     "pos": "TE",
@@ -1172,7 +1165,7 @@
     "name": "Benjamin Morrison",
     "pos": "DB",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "TB"
   },
   "12579": {
@@ -2166,7 +2159,7 @@
     "name": "Tim Keenan III",
     "pos": "DT",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "LV"
   },
   "13560": {
@@ -3090,7 +3083,7 @@
     "name": "Ronnie Harrison Jr.",
     "pos": "DB",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "MIA"
   },
   "503": {
@@ -3373,6 +3366,13 @@
     "status": "NA",
     "team": "FA"
   },
+  "5534": {
+    "name": "Elijah Campbell",
+    "pos": "DB",
+    "since": "",
+    "status": "Out",
+    "team": "NYG"
+  },
   "5618": {
     "name": "Larry Rose",
     "pos": "RB",
@@ -3496,7 +3496,7 @@
     "name": "A.J. Brown",
     "pos": "WR",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "NE"
   },
   "5862": {
@@ -4462,7 +4462,7 @@
     "name": "Bill Murray",
     "pos": "DT",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "LAR"
   },
   "7393": {
@@ -4478,13 +4478,6 @@
     "since": "",
     "status": "Questionable",
     "team": "FA"
-  },
-  "7469": {
-    "name": "Austen Pleasants",
-    "pos": "OL",
-    "since": "",
-    "status": "IR",
-    "team": "SF"
   },
   "7525": {
     "name": "DeVonta Smith",
@@ -4588,7 +4581,7 @@
     "name": "Alijah Vera-Tucker",
     "pos": "OL",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "NE"
   },
   "7639": {
@@ -4728,7 +4721,7 @@
     "name": "Patrick Johnson",
     "pos": "LB",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "LV"
   },
   "7777": {
@@ -4995,13 +4988,6 @@
     "pos": "RB",
     "since": "",
     "status": "Questionable",
-    "team": "FA"
-  },
-  "8262": {
-    "name": "DJ Davidson",
-    "pos": "DL",
-    "since": "",
-    "status": "NA",
     "team": "FA"
   },
   "8264": {
