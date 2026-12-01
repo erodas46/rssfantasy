@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-01 07:22 UTC_ · 1428 items total · 1417/1428 matched to a player
+_Last updated: 2026-12-01 14:56 UTC_ · 1428 items total · 1417/1428 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -1545,41 +1545,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sam Roush | TE/CHI | 422870 |
-| Shedeur Sanders | QB/CLE | 333088 |
-| Malachi Fields | WR/NYG | 294760 |
-| Joe Milton | QB/PHI | 223200 |
-| Jerry Jeudy | WR/CLE | 127521 |
-| Konata Mumpfield | WR/LAR | 92808 |
-| Chris Rodriguez Jr. | RB/JAX | 87948 |
-| Michael Mayer | TE/LV | 87795 |
-| Sam Darnold | QB/SEA | 67521 |
-| Jacory Croskey-Merritt | RB/WAS | 65169 |
-| Justice Hill | RB/BAL | 61344 |
-| Makai Lemon | WR/PHI | 60272 |
-| Marvin Harrison Jr. | WR/HOU | 54620 |
-| Brandon McManus | K/LAR | 53952 |
-| San Francisco 49ers | DEF/SF | 53904 |
+| Sam Roush | TE/CHI | 906304 |
+| Shedeur Sanders | QB/CLE | 448656 |
+| Malachi Fields | WR/NYG | 442625 |
+| Joe Milton | QB/PHI | 325196 |
+| Jerry Jeudy | WR/CLE | 189468 |
+| Konata Mumpfield | WR/LAR | 170892 |
+| Brandon McManus | K/LAR | 146272 |
+| Sam Darnold | QB/SEA | 142860 |
+| Jacory Croskey-Merritt | RB/WAS | 122949 |
+| Tampa Bay Buccaneers | DEF/TB | 113775 |
+| Michael Mayer | TE/LV | 106047 |
+| San Francisco 49ers | DEF/SF | 105297 |
+| AJ Barner | TE/SEA | 105018 |
+| Makai Lemon | WR/PHI | 101624 |
+| Chris Rodriguez Jr. | RB/JAX | 100476 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Deshaun Watson | QB/CLE | 465032 |
-| Malik Washington | WR/MIA | 238624 |
-| Ryan Flournoy | WR/DAL | 104952 |
-| Xavier Hutchinson | WR/HOU | 90958 |
-| New York Giants | DEF/NYG | 79636 |
-| Jacksonville Jaguars | DEF/JAX | 78462 |
-| Washington Commanders | DEF/WAS | 77693 |
-| Tyler Higbee | TE/LAR | 69318 |
-| Chase McLaughlin | K/TB | 68968 |
-| Darren Waller | TE/CAR | 68265 |
-| Mark Andrews | TE/BAL | 67455 |
-| Brian Thomas Jr. | WR/JAX | 67435 |
-| Tyler Shough | QB/NO | 61184 |
-| Fernando Mendoza | QB/LV | 60408 |
-| Jason Sanders | K/NYJ | 51705 |
+| Deshaun Watson | QB/CLE | 664624 |
+| Malik Washington | WR/MIA | 392312 |
+| Washington Commanders | DEF/WAS | 181237 |
+| New York Giants | DEF/NYG | 180892 |
+| Ryan Flournoy | WR/DAL | 170384 |
+| Jacksonville Jaguars | DEF/JAX | 168780 |
+| Xavier Hutchinson | WR/HOU | 141778 |
+| Darren Waller | TE/CAR | 139212 |
+| Mark Andrews | TE/BAL | 121968 |
+| Tyler Higbee | TE/LAR | 120348 |
+| Chase McLaughlin | K/TB | 118752 |
+| Michael Mayer | TE/LV | 118719 |
+| Cleveland Browns | DEF/CLE | 115360 |
+| Jason Sanders | K/NYJ | 114390 |
+| Tyler Shough | QB/NO | 110912 |
 
 
 ---
@@ -1590,25 +1590,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Sam Hecht | C/CAR | (unlisted) | Out |
-| Marco Wilson | CB/CAR | (unlisted) | Out |
-| Haynes King | QB/CAR | (unlisted) | Out |
-| Easton Stick | QB/TB | (unlisted) | Out |
-| Kam Curl | DB/LAR | (unlisted) | Questionable |
-| Myles Garrett | DE/LAR | (unlisted) | Questionable |
-| Trevor Keegan | OL/TB | (unlisted) | Out |
-| DeMonte Capehart | DT/TB | (unlisted) | Out |
-| Kenny Gainwell | RB/TB | (unlisted) | Questionable |
-| SirVocea Dennis | LB/TB | Questionable | Out |
-| Kyren Williams | RB/LAR | (unlisted) | Questionable |
-| TeRah Edwards | DL/CAR | (unlisted) | Out |
-| Billy Schrauth | G/TB | (unlisted) | Out |
-| Thomas Incoom | LB/CAR | Questionable | (cleared) |
-| Tez Johnson | WR/TB | Questionable | (cleared) |
-| Christian Rozeboom | LB/TB | Questionable | (cleared) |
-| Feleipe Franks | TE/CAR | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
