@@ -220,7 +220,7 @@
     "name": "SirVocea Dennis",
     "pos": "LB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "TB"
   },
   "10988": {
@@ -439,13 +439,6 @@
     "since": "",
     "status": "Out",
     "team": "SEA"
-  },
-  "11441": {
-    "name": "Thomas Incoom",
-    "pos": "LB",
-    "since": "",
-    "status": "Questionable",
-    "team": "CAR"
   },
   "11469": {
     "name": "Barry Wesley",
@@ -817,6 +810,13 @@
     "since": "",
     "status": "IR",
     "team": "ATL"
+  },
+  "11774": {
+    "name": "Trevor Keegan",
+    "pos": "OL",
+    "since": "",
+    "status": "Out",
+    "team": "TB"
   },
   "11775": {
     "name": "Jaylin Simpson",
@@ -1230,13 +1230,6 @@
     "since": "",
     "status": "IR",
     "team": "HOU"
-  },
-  "12485": {
-    "name": "Tez Johnson",
-    "pos": "WR",
-    "since": "",
-    "status": "Questionable",
-    "team": "TB"
   },
   "12486": {
     "name": "Dillon Gabriel",
@@ -1755,6 +1748,13 @@
     "since": "",
     "status": "Out",
     "team": "MIN"
+  },
+  "12801": {
+    "name": "TeRah Edwards",
+    "pos": "DL",
+    "since": "",
+    "status": "Out",
+    "team": "CAR"
   },
   "12844": {
     "name": "Ricky Barber",
@@ -2323,6 +2323,13 @@
     "status": "IR",
     "team": "DET"
   },
+  "13415": {
+    "name": "Haynes King",
+    "pos": "QB",
+    "since": "",
+    "status": "Out",
+    "team": "CAR"
+  },
   "13417": {
     "name": "De'Zhaun Stribling",
     "pos": "WR",
@@ -2561,6 +2568,20 @@
     "status": "Out",
     "team": "BAL"
   },
+  "13515": {
+    "name": "Billy Schrauth",
+    "pos": "G",
+    "since": "",
+    "status": "Out",
+    "team": "TB"
+  },
+  "13519": {
+    "name": "DeMonte Capehart",
+    "pos": "DT",
+    "since": "",
+    "status": "Out",
+    "team": "TB"
+  },
   "1352": {
     "name": "Robert Woods",
     "pos": "WR",
@@ -2588,6 +2609,13 @@
     "since": "",
     "status": "Out",
     "team": "CLE"
+  },
+  "13528": {
+    "name": "Sam Hecht",
+    "pos": "C",
+    "since": "",
+    "status": "Out",
+    "team": "CAR"
   },
   "13529": {
     "name": "Fernando Carmona Jr.",
@@ -3302,6 +3330,13 @@
     "since": "",
     "status": "NA",
     "team": "FA"
+  },
+  "3973": {
+    "name": "Myles Garrett",
+    "pos": "DE",
+    "since": "",
+    "status": "Questionable",
+    "team": "LAR"
   },
   "4017": {
     "name": "Deshaun Watson",
@@ -4283,6 +4318,13 @@
     "status": "Questionable",
     "team": "FA"
   },
+  "6185": {
+    "name": "Easton Stick",
+    "pos": "QB",
+    "since": "",
+    "status": "Out",
+    "team": "TB"
+  },
   "6211": {
     "name": "Sione Takitaki",
     "pos": "LB",
@@ -5004,6 +5046,13 @@
     "status": "Out",
     "team": "MIN"
   },
+  "7136": {
+    "name": "Kam Curl",
+    "pos": "DB",
+    "since": "",
+    "status": "Questionable",
+    "team": "LAR"
+  },
   "7233": {
     "name": "Andre Baccellia",
     "pos": "WR",
@@ -5024,13 +5073,6 @@
     "since": "",
     "status": "IR",
     "team": "TEN"
-  },
-  "7346": {
-    "name": "Christian Rozeboom",
-    "pos": "LB",
-    "since": "",
-    "status": "Questionable",
-    "team": "TB"
   },
   "7357": {
     "name": "Dan Chisena",
@@ -5067,13 +5109,6 @@
     "status": "Questionable",
     "team": "PHI"
   },
-  "7531": {
-    "name": "Feleipe Franks",
-    "pos": "TE",
-    "since": "",
-    "status": "Questionable",
-    "team": "CAR"
-  },
   "7538": {
     "name": "Zach Wilson",
     "pos": "QB",
@@ -5087,6 +5122,13 @@
     "since": "",
     "status": "Questionable",
     "team": "FA"
+  },
+  "7567": {
+    "name": "Kenny Gainwell",
+    "pos": "RB",
+    "since": "",
+    "status": "Questionable",
+    "team": "TB"
   },
   "7568": {
     "name": "Brevin Jordan",
@@ -5262,6 +5304,13 @@
     "since": "",
     "status": "Questionable",
     "team": "FA"
+  },
+  "7708": {
+    "name": "Marco Wilson",
+    "pos": "CB",
+    "since": "",
+    "status": "Out",
+    "team": "CAR"
   },
   "7717": {
     "name": "Zech McPhearson",
@@ -5479,6 +5528,13 @@
     "since": "",
     "status": "NA",
     "team": "FA"
+  },
+  "8150": {
+    "name": "Kyren Williams",
+    "pos": "RB",
+    "since": "",
+    "status": "Questionable",
+    "team": "LAR"
   },
   "8151": {
     "name": "Kenneth Walker III",
