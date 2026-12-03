@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-03 12:57 UTC_ · 1448 items total · 1437/1448 matched to a player
+_Last updated: 2026-12-03 18:31 UTC_ · 1453 items total · 1442/1453 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-03 12:57 UTC_ · 1448 items total · 1437/1448 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | Bhayshul Tuten | RB/JAX | NEWS | — | Tuten (ankle/foot) wasn't spotted at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bhayshul-tuten-18524)) | Rotowire |
+| 2026-12-03 | Parker Washington | WR/JAX | NEWS | — | Washington (shoulder) wasn't seen at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
+| 2026-12-03 | Brenton Strange | TE/JAX | INJURY | — | Strange (concussion) wasn't seen at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brenton-strange-17017)) | Rotowire |
+| 2026-12-03 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger) was spotted going through individual drills Thursday, while testing his grip on the football ahead of Sunday's game against the Saints, Ryan Wood of USA Today reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-03 | Harold Fannin | TE/CLE | INJURY | — | Fannin (concussion) returned to practice Thursday, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/harold-fannin-18472)) | Rotowire |
 | 2026-12-02 | David Montgomery | RB/HOU | INJURY | — | Montgomery (foot) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/david-montgomery-13556)) | Rotowire |
 | 2026-12-02 | Denzel Boston | WR/CLE | NEWS | — | The Browns listed Boston (quadriceps) as a non-participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
 | 2026-12-02 | DeVonta Smith | WR/PHI | INJURY | — | Smith (glute/elbow) was listed as a non-participant on Wednesday's injury report for the Eagles. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devonta-smith-15406)) | Rotowire |
@@ -99,6 +104,11 @@ _Last updated: 2026-12-03 12:57 UTC_ · 1448 items total · 1437/1448 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | Bhayshul Tuten | RB/JAX | NEWS | — | Tuten (ankle/foot) wasn't spotted at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bhayshul-tuten-18524)) | Rotowire |
+| 2026-12-03 | Parker Washington | WR/JAX | NEWS | — | Washington (shoulder) wasn't seen at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
+| 2026-12-03 | Brenton Strange | TE/JAX | INJURY | — | Strange (concussion) wasn't seen at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brenton-strange-17017)) | Rotowire |
+| 2026-12-03 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger) was spotted going through individual drills Thursday, while testing his grip on the football ahead of Sunday's game against the Saints, Ryan Wood of USA Today reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-03 | Harold Fannin | TE/CLE | INJURY | — | Fannin (concussion) returned to practice Thursday, Scott Petrak of the Elyria Chronicle-Telegram reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/harold-fannin-18472)) | Rotowire |
 | 2026-12-02 | David Montgomery | RB/HOU | INJURY | — | Montgomery (foot) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/david-montgomery-13556)) | Rotowire |
 | 2026-12-02 | Denzel Boston | WR/CLE | NEWS | — | The Browns listed Boston (quadriceps) as a non-participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
 | 2026-12-02 | DeVonta Smith | WR/PHI | INJURY | — | Smith (glute/elbow) was listed as a non-participant on Wednesday's injury report for the Eagles. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devonta-smith-15406)) | Rotowire |
@@ -1558,41 +1568,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sam Roush | TE/CHI | 640094 |
-| Brandon McManus | K/LAR | 402488 |
-| Sean Tucker | RB/TB | 355203 |
-| Malachi Fields | WR/NYG | 336370 |
-| Chimere Dike | WR/TEN | 326691 |
-| Spencer Rattler | QB/NO | 299928 |
-| AJ Barner | TE/SEA | 283122 |
-| Justin Tucker | K/KC | 262788 |
-| Jerry Jeudy | WR/CLE | 237420 |
-| Tampa Bay Buccaneers | DEF/TB | 221930 |
-| Shedeur Sanders | QB/CLE | 216176 |
-| Joe Milton | QB/PHI | 214724 |
-| Konata Mumpfield | WR/LAR | 201753 |
-| Kyle Pitts Sr. | TE/ATL | 198331 |
-| Treylon Burks | WR/WAS | 176001 |
+| Sean Tucker | RB/TB | 563571 |
+| Sam Roush | TE/CHI | 459284 |
+| Brandon McManus | K/LAR | 316384 |
+| Malachi Fields | WR/NYG | 254525 |
+| AJ Barner | TE/SEA | 225162 |
+| Chimere Dike | WR/TEN | 202950 |
+| Justin Tucker | K/KC | 198228 |
+| Spencer Rattler | QB/NO | 186344 |
+| Jerry Jeudy | WR/CLE | 172116 |
+| Konata Mumpfield | WR/LAR | 170370 |
+| Tampa Bay Buccaneers | DEF/TB | 163010 |
+| Joe Milton | QB/PHI | 153348 |
+| Kyle Pitts Sr. | TE/ATL | 149772 |
+| Shedeur Sanders | QB/CLE | 148352 |
+| Cooper Kupp | WR/SEA | 147546 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Tyler Shough | QB/NO | 370560 |
-| Kenny Gainwell | RB/TB | 332936 |
-| Malik Washington | WR/MIA | 313984 |
-| Deshaun Watson | QB/CLE | 292056 |
-| Jacksonville Jaguars | DEF/JAX | 268440 |
-| Michael Mayer | TE/LV | 245250 |
-| Ryan Flournoy | WR/DAL | 239192 |
-| Washington Commanders | DEF/WAS | 217966 |
-| Darren Waller | TE/CAR | 206091 |
-| Matt Gay | K/LV | 202420 |
-| Jason Sanders | K/NYJ | 193225 |
-| Xavier Hutchinson | WR/HOU | 189588 |
-| New York Giants | DEF/NYG | 176760 |
-| Mark Andrews | TE/BAL | 176346 |
-| Cleveland Browns | DEF/CLE | 169862 |
+| Kenny Gainwell | RB/TB | 358256 |
+| Tyler Shough | QB/NO | 254256 |
+| Malik Washington | WR/MIA | 233272 |
+| Deshaun Watson | QB/CLE | 202120 |
+| Jacksonville Jaguars | DEF/JAX | 189738 |
+| Michael Mayer | TE/LV | 183303 |
+| Ryan Flournoy | WR/DAL | 179296 |
+| Darren Waller | TE/CAR | 163611 |
+| Matt Gay | K/LV | 158135 |
+| Xavier Hutchinson | WR/HOU | 139986 |
+| Washington Commanders | DEF/WAS | 138761 |
+| Mark Andrews | TE/BAL | 133704 |
+| Jason Sanders | K/NYJ | 133335 |
+| Alvin Kamara | RB/NO | 123360 |
+| Cleveland Browns | DEF/CLE | 118272 |
 
 
 ---
@@ -1603,102 +1613,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Jake Hummel | LB/HOU | (unlisted) | Questionable |
-| Jerry Jeudy | WR/CLE | (unlisted) | Questionable |
-| John Franklin-Myers | DT/TEN | (unlisted) | Questionable |
-| Brian Branch | DB/DET | (unlisted) | Questionable |
-| Odafe Oweh | LB/WAS | (unlisted) | Questionable |
-| Jalen Redmond | DE/MIN | (unlisted) | Questionable |
-| C.J. West | DT/SF | (unlisted) | Questionable |
-| Tavierre Thomas | DB/NYG | (unlisted) | Questionable |
-| DJ Reader | DT/NYG | (unlisted) | Questionable |
-| Chris McClellan | DT/GB | (unlisted) | Questionable |
-| DeForest Buckner | DT/SF | (unlisted) | Questionable |
-| Tate Ratledge | OL/DET | (unlisted) | Questionable |
-| Tre' Harris | WR/LAC | (unlisted) | Questionable |
-| Sam Cosmi | OL/WAS | (unlisted) | Questionable |
-| Jakobi Meyers | WR/JAX | (unlisted) | Questionable |
-| Alijah Vera-Tucker | OL/NE | (unlisted) | Questionable |
-| Dan Moore Jr. | OT/TEN | (unlisted) | Questionable |
-| Deonte Banks | DB/NYG | (unlisted) | Questionable |
-| Austin Ekeler | RB/WAS | (unlisted) | Questionable |
-| Dalvin Tomlinson | DT/LAC | (unlisted) | Questionable |
-| Aaron Brewer | OL/MIA | (unlisted) | Questionable |
-| T.J. Sanders | DL/BUF | (unlisted) | Questionable |
-| Jason Marshall Jr. | CB/MIA | (unlisted) | Questionable |
-| Markel Bell | OT/PHI | (unlisted) | Questionable |
-| Chris Johnson | DB/MIA | (unlisted) | Questionable |
-| Will Shipley | RB/PHI | (unlisted) | Questionable |
-| Andrew Wylie | G/WAS | (unlisted) | Questionable |
-| Quintin Morris | TE/JAX | (unlisted) | Questionable |
-| Will Campbell | OT/NE | (unlisted) | Questionable |
-| Ollie Gordon II | RB/MIA | (unlisted) | Questionable |
-| Jevón Holland | DB/NYG | (unlisted) | Questionable |
-| Carnell Tate | WR/TEN | (unlisted) | Questionable |
-| Michael Carter II | CB/PHI | (unlisted) | Questionable |
-| Malik Nabers | WR/NYG | (unlisted) | Questionable |
-| Jacob Rodriguez | LB/MIA | (unlisted) | Questionable |
-| Grant Delpit | DB/CLE | (unlisted) | Questionable |
-| B.J. Hill | DT/CIN | (unlisted) | Questionable |
-| Micah Parsons | LB/GB | (unlisted) | Questionable |
-| Mason Graham | DL/CLE | (unlisted) | Questionable |
-| Marvin Harrison Jr. | WR/HOU | (unlisted) | Questionable |
-| Reggie Gilliam | RB/NE | (unlisted) | Questionable |
-| Tuli Tuipulotu | DL/LAC | (unlisted) | Questionable |
-| Elgton Jenkins | G/CLE | (unlisted) | Questionable |
-| Malcolm Rodriguez | LB/DET | (unlisted) | Questionable |
-| Christian Elliss | LB/NE | (unlisted) | Questionable |
-| Jaylin Simpson | DB/MIA | (unlisted) | Questionable |
-| Kenny Gainwell | RB/TB | Questionable | IR |
-| Upton Stout | CB/SF | (unlisted) | Questionable |
-| David Montgomery | RB/HOU | (unlisted) | Questionable |
-| Abdul Carter | DL/NYG | (unlisted) | Questionable |
-| Morgan Moses | OL/NE | (unlisted) | Questionable |
-| Lucas Patrick | G/WAS | (unlisted) | Questionable |
-| Ji'Ayir Brown | DB/SF | (unlisted) | Questionable |
-| Drew Kendall | C/PHI | (unlisted) | Questionable |
-| Noah Fant | TE/NO | (unlisted) | Questionable |
-| Bud Dupree | LB/LAC | (unlisted) | Questionable |
-| Calijah Kancey | DL/TB | (unlisted) | Questionable |
-| Eku Leota | LB/ARI | (unlisted) | Questionable |
-| Dennis Gardeck | LB/JAX | (unlisted) | Questionable |
-| Derrick Moore | DE/DET | (unlisted) | Questionable |
-| Greg Dulcich | TE/MIA | (unlisted) | Questionable |
-| Smael Mondon Jr. | LB/PHI | (unlisted) | Questionable |
-| Kevin Zeitler | OG/GB | (unlisted) | Questionable |
-| Zayne Anderson | DB/MIA | (unlisted) | Questionable |
-| Travis Burke | OT/LAC | (unlisted) | Questionable |
-| Nikko Remigio | WR/HOU | (unlisted) | Questionable |
-| David Edwards | OL/NO | (unlisted) | Questionable |
-| Christian Barmore | DT/NE | (unlisted) | Questionable |
-| Myles Price | WR/MIN | (unlisted) | Questionable |
-| Siran Neal | CB/SF | (unlisted) | Questionable |
-| Dante Trader Jr. | DB/MIA | (unlisted) | Questionable |
-| Austin Barber | OT/CLE | (unlisted) | Questionable |
-| David Njoku | TE/LAC | (unlisted) | Questionable |
-| KC Concepcion Jr. | WR/CLE | (unlisted) | Questionable |
-| Lukas Van Ness | DL/GB | (unlisted) | Questionable |
-| Jalen Royals | WR/KC | Out | IR |
-| Matthew Golden | WR/GB | (unlisted) | Questionable |
-| Roschon Johnson | RB/CHI | Questionable | (cleared) |
-| Caleb Williams | QB/CHI | Questionable | (cleared) |
-| Tyler Nubin | DB/NYG | Questionable | (cleared) |
-| Walter Rouse | OL/NE | Questionable | (cleared) |
-| Gabe Hall | DT/PHI | Questionable | (cleared) |
-| Barryn Sorrell | DE/GB | Questionable | (cleared) |
-| Zachariah Branch | WR/ATL | Questionable | (cleared) |
-| Colton Hood | DB/NYG | Questionable | (cleared) |
-| Shelby Harris | DE/NYG | Questionable | (cleared) |
-| Chuck Clark | DB/DET | Questionable | (cleared) |
-| Mike Ford Jr. | DB/ATL | Questionable | (cleared) |
-| Dalton Risner | G/CIN | Questionable | (cleared) |
-| Taylor Rapp | DB/DEN | Questionable | (cleared) |
-| Devin White | LB/DET | Questionable | (cleared) |
-| Cole Holcomb | LB/PIT | Questionable | (cleared) |
-| Alex Highsmith | LB/PIT | Questionable | (cleared) |
-| Cor'Dale Flott | DB/TEN | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -2161,7 +2076,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Jayden Reed | WR/GB | IR | — | The Packers are expected to place Reed (neck) on injured reserve Wednesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jayden-reed-16977)) |
 | Johnathan Baldwin II | DB/GB | IR | — | — |
 | Jonathan Ford | DL/GB | IR | — | — |
-| Josh Jacobs | RB/GB | Questionable | — | Jacobs (finger) "is expected to play" next Sunday in New Orleans, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) |
+| Josh Jacobs | RB/GB | Questionable | — | Jacobs (finger) was spotted going through individual drills Thursday, while testing his grip on the football ahead of Sunday's game against the Saints, Ryan Wood of USA Today reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) |
 | Josh Whyle | TE/GB | IR | — | — |
 | Kevin Zeitler | OG/GB | Questionable | — | — |
 | Lukas Van Ness | DL/GB | Questionable | — | — |
@@ -2217,8 +2132,8 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Will Mallory | TE/IND | Out | — | — |
 | Anton Harrison | OL/JAX | IR | — | — |
 | B.J. Green II | DE/JAX | IR | — | — |
-| Bhayshul Tuten | RB/JAX | Questionable | — | Tuten (ankle/foot) doesn't carry an injury designation for Sunday's game against the Giants. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bhayshul-tuten-18524)) |
-| Brenton Strange | TE/JAX | Questionable | — | — |
+| Bhayshul Tuten | RB/JAX | Questionable | — | Tuten (ankle/foot) wasn't spotted at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bhayshul-tuten-18524)) |
+| Brenton Strange | TE/JAX | Questionable | — | Strange (concussion) wasn't seen at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brenton-strange-17017)) |
 | Caleb Ransaw | DB/JAX | IR | — | — |
 | DaVon Hamilton | DT/JAX | IR | — | — |
 | Dennis Gardeck | LB/JAX | Questionable | — | — |
@@ -2229,7 +2144,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Jarrian Jones | DB/JAX | Out | — | — |
 | Kaevon Merriweather | DB/JAX | Questionable | — | — |
 | Parker Hughes | LB/JAX | IR | — | — |
-| Parker Washington | WR/JAX | Questionable | — | Washington is unlikely to agree to a contract extension with Jacksonville before the start of the season, Cameron Wolfe of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) |
+| Parker Washington | WR/JAX | Questionable | — | Washington (shoulder) wasn't seen at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) |
 | Patrick Mekari | OL/JAX | IR | — | — |
 | Quintin Morris | TE/JAX | Questionable | — | — |
 | Sam Mustipher | OL/JAX | IR | — | — |
