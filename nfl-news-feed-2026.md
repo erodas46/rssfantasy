@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-04 19:28 UTC_ · 1463 items total · 1452/1463 matched to a player
+_Last updated: 2026-12-04 23:35 UTC_ · 1468 items total · 1457/1468 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-04 19:28 UTC_ · 1463 items total · 1452/1463 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | Chris Rodriguez | RB/JAX | INJURY | — | Rodriguez is in line for another start with Bhayshul Tuten (ankle) ruled out for Sunday's game at Chicago. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chris-rodriguez-16933)) | Rotowire |
+| 2026-12-04 | Romeo Doubs | WR/NE | INJURY | — | Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills, per Evan Lazar of the Patriots' official site, upgraded to full practice participation Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/romeo-doubs-16027)) | Rotowire |
+| 2026-12-04 | Devin Singletary | RB/NYG | INJURY | — | Singletary figures to handle a large workload Sunday against the 49ers, after Cam Skattebo (calf) was ruled out and Tyrone Tracy (hamstring) was listed as doubtful, ESPN.com's Jordan Raanan reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devin-singletary-13449)) | Rotowire |
+| 2026-12-04 | David Montgomery | RB/HOU | INJURY | — | Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/david-montgomery-13556)) | Rotowire |
+| 2026-12-04 | Tank Dell | WR/HOU | INJURY | — | Dell (shoulder) was added to Houston's injury report Friday, listed as questionable for Sunday's game at Pittsburgh after logging a limited practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tank-dell-16935)) | Rotowire |
 | 2026-12-04 | Harold Fannin | TE/CLE | INJURY | — | Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/harold-fannin-18472)) | Rotowire |
 | 2026-12-04 | Michael Penix | QB/ATL | INJURY | — | Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/michael-penix-17700)) | Rotowire |
 | 2026-12-04 | Michael Penix | QB/ATL | NEWS | — | Head coach Kevin Stefanski said Friday that Dalton will start Sunday's game versus the Lions if Michael Penix (back) can't play, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/andy-dalton-7355)) | Rotowire |
@@ -99,6 +104,11 @@ _Last updated: 2026-12-04 19:28 UTC_ · 1463 items total · 1452/1463 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-04 | Chris Rodriguez | RB/JAX | INJURY | — | Rodriguez is in line for another start with Bhayshul Tuten (ankle) ruled out for Sunday's game at Chicago. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chris-rodriguez-16933)) | Rotowire |
+| 2026-12-04 | Romeo Doubs | WR/NE | INJURY | — | Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills, per Evan Lazar of the Patriots' official site, upgraded to full practice participation Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/romeo-doubs-16027)) | Rotowire |
+| 2026-12-04 | Devin Singletary | RB/NYG | INJURY | — | Singletary figures to handle a large workload Sunday against the 49ers, after Cam Skattebo (calf) was ruled out and Tyrone Tracy (hamstring) was listed as doubtful, ESPN.com's Jordan Raanan reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devin-singletary-13449)) | Rotowire |
+| 2026-12-04 | David Montgomery | RB/HOU | INJURY | — | Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/david-montgomery-13556)) | Rotowire |
+| 2026-12-04 | Tank Dell | WR/HOU | INJURY | — | Dell (shoulder) was added to Houston's injury report Friday, listed as questionable for Sunday's game at Pittsburgh after logging a limited practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tank-dell-16935)) | Rotowire |
 | 2026-12-04 | Harold Fannin | TE/CLE | INJURY | — | Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/harold-fannin-18472)) | Rotowire |
 | 2026-12-04 | Michael Penix | QB/ATL | INJURY | — | Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/michael-penix-17700)) | Rotowire |
 | 2026-12-04 | Michael Penix | QB/ATL | NEWS | — | Head coach Kevin Stefanski said Friday that Dalton will start Sunday's game versus the Lions if Michael Penix (back) can't play, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/andy-dalton-7355)) | Rotowire |
@@ -1573,41 +1583,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sean Tucker | RB/TB | 710001 |
-| Brandon McManus | K/LAR | 261720 |
-| Sam Roush | TE/CHI | 255752 |
-| AJ Barner | TE/SEA | 210558 |
-| Malachi Fields | WR/NYG | 170880 |
-| Justin Tucker | K/KC | 158154 |
-| Detroit Lions | DEF/DET | 149778 |
-| Konata Mumpfield | WR/LAR | 138636 |
-| Kyle Pitts Sr. | TE/ATL | 130557 |
-| Chimere Dike | WR/TEN | 126639 |
-| Devin Singletary | RB/NYG | 125640 |
-| Tampa Bay Buccaneers | DEF/TB | 123570 |
-| Chase McLaughlin | K/TB | 122168 |
-| Treylon Burks | WR/WAS | 120680 |
-| Joe Milton | QB/PHI | 118192 |
+| Devin Singletary | RB/NYG | 782541 |
+| Sean Tucker | RB/TB | 612360 |
+| Sam Roush | TE/CHI | 228998 |
+| AJ Barner | TE/SEA | 205062 |
+| Brandon McManus | K/LAR | 167544 |
+| Malachi Fields | WR/NYG | 167485 |
+| Treylon Burks | WR/WAS | 138894 |
+| Detroit Lions | DEF/DET | 126630 |
+| Devaughn Vele | WR/NO | 120897 |
+| Kyle Pitts Sr. | TE/ATL | 117796 |
+| Chase McLaughlin | K/TB | 114624 |
+| Justin Tucker | K/KC | 108984 |
+| Joe Milton | QB/PHI | 104912 |
+| Chris Rodriguez Jr. | RB/JAX | 99594 |
+| Trey Smack | K/GB | 98948 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Chimere Dike | WR/TEN | 307008 |
-| Kenny Gainwell | RB/TB | 179568 |
-| Malik Washington | WR/MIA | 170464 |
-| Matt Gay | K/LV | 166515 |
-| Michael Mayer | TE/LV | 159588 |
-| Tyler Shough | QB/NO | 158776 |
-| Deshaun Watson | QB/CLE | 150520 |
-| Jacksonville Jaguars | DEF/JAX | 132528 |
-| Ryan Flournoy | WR/DAL | 120616 |
-| Jason Sanders | K/NYJ | 117215 |
-| Mark Andrews | TE/BAL | 106101 |
-| Darren Waller | TE/CAR | 105183 |
-| Alvin Kamara | RB/NO | 93440 |
-| Xavier Hutchinson | WR/HOU | 88095 |
-| Washington Commanders | DEF/WAS | 85064 |
+| Chimere Dike | WR/TEN | 498375 |
+| Kenny Gainwell | RB/TB | 165008 |
+| Brenton Strange | TE/JAX | 158067 |
+| Malik Washington | WR/MIA | 157200 |
+| Michael Mayer | TE/LV | 154008 |
+| Matt Gay | K/LV | 146340 |
+| Tyler Shough | QB/NO | 145816 |
+| Deshaun Watson | QB/CLE | 133016 |
+| Jacksonville Jaguars | DEF/JAX | 120096 |
+| Ryan Flournoy | WR/DAL | 110864 |
+| Jason Sanders | K/NYJ | 103475 |
+| Mark Andrews | TE/BAL | 100071 |
+| Darren Waller | TE/CAR | 95490 |
+| Alvin Kamara | RB/NO | 93112 |
+| Xavier Hutchinson | WR/HOU | 86310 |
 
 
 ---
@@ -1618,38 +1628,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Derek Barnett | DE/CLE | Questionable | Out |
-| Matthew Stafford | QB/LAR | (unlisted) | Questionable |
-| Jahan Dotson | WR/ATL | Questionable | Out |
-| R Mason Thomas | DL/KC | (unlisted) | Questionable |
-| Bradley Pinion | P/MIA | Questionable | Out |
-| Carson Beck | QB/ARI | Doubtful | Out |
-| Luke McCaffrey | WR/WAS | Questionable | Out |
-| Dan Moore Jr. | OT/TEN | Questionable | Out |
-| Billy Bowman Jr. | DB/ATL | Questionable | Out |
-| Amik Robertson | CB/WAS | Questionable | Out |
-| Malachi Corley | WR/CLE | Questionable | Out |
-| Chimere Dike | WR/TEN | Questionable | Out |
-| Myles Garrett | DE/LAR | (unlisted) | Questionable |
-| Divine Deablo | LB/ATL | (unlisted) | Doubtful |
-| KaVontae Turpin | WR/DAL | Questionable | Out |
-| Michael Penix Jr. | QB/ATL | (unlisted) | Questionable |
-| Feleipe Franks | TE/CAR | (unlisted) | Questionable |
-| Austin Jackson | T/MIA | Questionable | Out |
-| Chandler Zavala | G/TEN | Questionable | Out |
-| Zonovan Knight | RB/ARI | Doubtful | Out |
-| Carlton Davis III | CB/NE | Questionable | Out |
-| Christian Barmore | DT/NE | Questionable | Out |
-| Jared Wayne | WR/MIA | Questionable | Out |
-| Ale Kaho | LB/WAS | Questionable | Out |
-| Ethan Evans | P/LAR | (unlisted) | Questionable |
-| James Pearce Jr. | DL/ATL | Questionable | (cleared) |
-| Kendal Daniels | LB/ATL | Questionable | (cleared) |
-| Darren Waller | TE/CAR | Questionable | (cleared) |
-| Jaelan Phillips | LB/CAR | Questionable | (cleared) |
-| Tommy Tremble | TE/CAR | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -2138,7 +2117,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | British Brooks | RB/HOU | IR | — | — |
 | Chris Braswell | LB/HOU | Out | — | — |
 | Danielle Hunter | DE/HOU | Doubtful | — | — |
-| David Montgomery | RB/HOU | Questionable | — | Montgomery (foot) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/david-montgomery-13556)) |
+| David Montgomery | RB/HOU | Questionable | — | Montgomery (foot) was a full participant at Friday's practice and does not have an injury designation for Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/david-montgomery-13556)) |
 | Dylan Horton | DL/HOU | IR | — | — |
 | E.J. Speed | LB/HOU | PUP | — | — |
 | Graham Mertz | QB/HOU | IR | — | — |
@@ -2328,7 +2307,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Myles Montgomery | RB/NE | IR | — | — |
 | Quintayvious Hutchins | DE/NE | IR | — | — |
 | Reggie Gilliam | RB/NE | Questionable | — | — |
-| Romeo Doubs | WR/NE | IR | — | Head coach Mike Vrabel said Friday that Doubs (shoulder) likely won't play in Sunday's game against the Chargers, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/romeo-doubs-16027)) |
+| Romeo Doubs | WR/NE | IR | — | Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills, per Evan Lazar of the Patriots' official site, upgraded to full practice participation Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/romeo-doubs-16027)) |
 | TreVeyon Henderson | RB/NE | IR | — | Henderson (illness) was placed on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/treveyon-henderson-18517)) |
 | Will Campbell | OT/NE | Questionable | — | — |
 | Asim Richards | OL/NO | Questionable | — | — |
