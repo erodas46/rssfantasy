@@ -1140,13 +1140,6 @@
     "status": "IR",
     "team": "KC"
   },
-  "12506": {
-    "name": "Harold Fannin Jr.",
-    "pos": "TE",
-    "since": "",
-    "status": "Questionable",
-    "team": "CLE"
-  },
   "12508": {
     "name": "Jaxson Dart",
     "pos": "QB",
@@ -5484,7 +5477,7 @@
     "name": "Jake Hummel",
     "pos": "LB",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "HOU"
   },
   "8739": {
