@@ -625,6 +625,18 @@
     "summary": "Collins (hamstring) will not play in Sunday's game at Indianapolis. Visit RotoWire.com for more analysis on this update.",
     "title": "Nico Collins: Will not play Sunday"
   },
+  "07192bbe1b366bc5": {
+    "captured_at": "2026-12-06T06:25:18.177267+00:00",
+    "category": "NEWS",
+    "date": "2026-12-05",
+    "insiders": [],
+    "link": "https://www.rotowire.com//football/player/brock-purdy-15834",
+    "player": "Brock Purdy",
+    "pos_team": "QB/SF",
+    "source": "Rotowire",
+    "summary": "Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV. Visit RotoWire.com for more analysis on this update.",
+    "title": "Brock Purdy: Joins team in New Jersey, playing Sunday"
+  },
   "071cd450769e48d3": {
     "captured_at": "2026-11-28T18:32:41.586939+00:00",
     "category": "INJURY",
@@ -2017,6 +2029,20 @@
     "summary": "Head coach Sean McVay said Thursday that Nacua (groin) is expected to practice prior to the Rams' second preseason game against the Saints, Greg Beacham of The Associated Press reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Puka Nacua: Expected to practice next week"
   },
+  "1b8c9e864bda4dee": {
+    "captured_at": "2026-12-06T06:25:18.873415+00:00",
+    "category": "TRANSACTION",
+    "date": "2026-12-06",
+    "insiders": [
+      "Schefter"
+    ],
+    "link": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
+    "player": "Jessie Bates III",
+    "pos_team": "DB/JAX",
+    "source": "ESPN",
+    "summary": "The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
+    "title": "Jags sign safety Bates to 3-year, $66M extension"
+  },
   "1b96e49f897a8053": {
     "captured_at": "2026-11-21T17:47:03.666048+00:00",
     "category": "INJURY",
@@ -2286,6 +2312,18 @@
     "source": "Rotowire",
     "summary": "Charbonnet (knee) was estimated as a limited practice participant Tuesday, Curtis Crabtree of Fox 13 Seattle reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Zach Charbonnet: Estimated as limited again"
+  },
+  "207ba9a45628280b": {
+    "captured_at": "2026-12-06T06:25:18.240954+00:00",
+    "category": "INJURY",
+    "date": "2026-12-06",
+    "insiders": [],
+    "link": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+    "player": "Tyler Shough",
+    "pos_team": "QB/NO",
+    "source": "ESPN",
+    "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+    "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury"
   },
   "209c2565dfd5154a": {
     "captured_at": "2026-10-09T05:09:20.891829+00:00",
@@ -2580,6 +2618,18 @@
     "source": "Rotowire",
     "summary": "Freiermuth (calf) was added to the injury report Saturday and is listed as questionable for Sunday's game against Tampa Bay, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Pat Freiermuth: Dealing with calf injury, iffy for Week 6"
+  },
+  "23f6a03d7163a4a9": {
+    "captured_at": "2026-12-06T06:25:18.879142+00:00",
+    "category": "INJURY",
+    "date": "2026-12-06",
+    "insiders": [],
+    "link": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+    "player": "Kedon Slovis",
+    "pos_team": "QB/ARI",
+    "source": "ESPN",
+    "summary": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
+    "title": "Cardinals QB Slovis to make 1st career start with Beck ruled out"
   },
   "241fae5b75574d97": {
     "captured_at": "2026-10-04T19:49:57.382518+00:00",
@@ -6431,6 +6481,20 @@
     "summary": "Arizona placed Love (ankle) on injured reserve Tuesday, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Jeremiyah Love: Hits IR, out 4-to-5 weeks"
   },
+  "59b8c35e0025ee8c": {
+    "captured_at": "2026-12-06T06:25:18.248566+00:00",
+    "category": "TRANSACTION",
+    "date": "2026-12-06",
+    "insiders": [
+      "Schefter"
+    ],
+    "link": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
+    "player": "Brandon Aiyuk",
+    "pos_team": "WR/SF",
+    "source": "ESPN",
+    "summary": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+    "title": "Commanders not adding Aiyuk off practice squad this week, sources say"
+  },
   "59d4f5155612caa2": {
     "captured_at": "2026-10-01T04:48:13.946935+00:00",
     "category": "INJURY",
@@ -8241,6 +8305,18 @@
     "summary": "Gonzalez signed a four-year, $135 million extension, with $102 million guaranteed, with the Patriots on Monday, NFL reporter Jordan Schultz reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Christian Gonzalez: Inks extension with Patriots"
   },
+  "74a03489590e0985": {
+    "captured_at": "2026-12-06T06:25:18.929737+00:00",
+    "category": "TRANSACTION",
+    "date": "2026-12-06",
+    "insiders": [],
+    "link": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12",
+    "player": "",
+    "pos_team": "",
+    "source": "ESPN",
+    "summary": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
+    "title": "\ud83d\udcc8 Ranking free agent deals from last offseason, from No. 1 to No. 165"
+  },
   "74fe843e4633ecc2": {
     "captured_at": "2026-11-05T22:25:33.180388+00:00",
     "category": "INJURY",
@@ -8312,6 +8388,18 @@
     "source": "Rotowire",
     "summary": "Skattebo is expected to \"OK\" after tweaking his hamstring on a 42-yard run in overtime during Sunday's 27-21 win over the Texans, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Cam Skattebo: Expected to be OK after hamstring tweak"
+  },
+  "75f671c286835d72": {
+    "captured_at": "2026-12-06T06:25:18.965514+00:00",
+    "category": "ROLE/DEPTH CHART",
+    "date": "2026-12-05",
+    "insiders": [],
+    "link": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
+    "player": "",
+    "pos_team": "",
+    "source": "ESPN",
+    "summary": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+    "title": "Bills rookie CB Igbinosun has been one of NFL's best since giving up winning TD vs. Patriots"
   },
   "76685b55560c36ea": {
     "captured_at": "2026-10-18T03:36:24.162156+00:00",
@@ -13147,6 +13235,18 @@
     "summary": "The Seahawks placed Lock on injured reserve Tuesday due to right elbow tendinitis, John Boyle of the team's official site reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Drew Lock: Lands on IR due to elbow issue"
   },
+  "b686714ed8592e54": {
+    "captured_at": "2026-12-06T06:25:18.233239+00:00",
+    "category": "INJURY",
+    "date": "2026-12-06",
+    "insiders": [],
+    "link": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+    "player": "Jadarian Price",
+    "pos_team": "RB/SEA",
+    "source": "ESPN",
+    "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
+    "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice"
+  },
   "b6b9a656665c53cb": {
     "captured_at": "2026-10-02T21:04:29.011844+00:00",
     "category": "NEWS",
@@ -13254,6 +13354,18 @@
     "source": "Rotowire",
     "summary": "Kamara (back) is listed as active Sunday against the Vikings. Visit RotoWire.com for more analysis on this update.",
     "title": "Alvin Kamara: Active Sunday"
+  },
+  "b8552b7cb3f611de": {
+    "captured_at": "2026-12-06T06:25:18.230905+00:00",
+    "category": "INJURY",
+    "date": "2026-12-06",
+    "insiders": [],
+    "link": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+    "player": "Brock Purdy",
+    "pos_team": "QB/SF",
+    "source": "ESPN",
+    "summary": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+    "title": "49ers' Purdy arrives in New Jersey, to play Sunday vs. Giants"
   },
   "b8d0a9e0fd4fcd55": {
     "captured_at": "2026-08-17T03:16:20.633841+00:00",
@@ -16060,6 +16172,18 @@
     "source": "Rotowire",
     "summary": "Coker (shoulder) was listed as a full participant in Tuesday's practice, Mike Kaye of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
     "title": "Jalen Coker: Practices fully Tuesday"
+  },
+  "e447effbf330f305": {
+    "captured_at": "2026-12-06T06:25:18.245904+00:00",
+    "category": "INJURY",
+    "date": "2026-12-06",
+    "insiders": [],
+    "link": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+    "player": "Romeo Doubs",
+    "pos_team": "WR/NE",
+    "source": "ESPN",
+    "summary": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+    "title": "Patriots activate WR Doubs (scapula), set for return vs. Bills"
   },
   "e453bb9bbd06cb96": {
     "captured_at": "2026-11-28T00:16:11.360059+00:00",

@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-05 22:52 UTC_ · 1480 items total · 1469/1480 matched to a player
+_Last updated: 2026-12-06 06:25 UTC_ · 1490 items total · 1477/1490 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,16 @@ _Last updated: 2026-12-05 22:52 UTC_ · 1480 items total · 1469/1480 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | — | — | TRANSACTION | — | Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals. ([link](https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12)) | ESPN |
+| 2026-12-06 | Kedon Slovis | QB/ARI | INJURY | — | Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start. ([link](https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out)) | ESPN |
+| 2026-12-06 | Jessie Bates III | DB/JAX | TRANSACTION | 🔥 Schefter | The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter. ([link](https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension)) | ESPN |
+| 2026-12-06 | Brandon Aiyuk | WR/SF | TRANSACTION | 🔥 Schefter | Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter. ([link](https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad)) | ESPN |
+| 2026-12-06 | Romeo Doubs | WR/NE | INJURY | — | The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills. ([link](https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says)) | ESPN |
+| 2026-12-06 | Tyler Shough | QB/NO | INJURY | — | Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources. ([link](https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game)) | ESPN |
+| 2026-12-06 | Jadarian Price | RB/SEA | INJURY | — | Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice. ([link](https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl)) | ESPN |
+| 2026-12-06 | Brock Purdy | QB/SF | INJURY | — | Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play. ([link](https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants)) | ESPN |
+| 2026-12-05 | — | — | ROLE/DEPTH CHART | — | Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season. ([link](https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving)) | ESPN |
+| 2026-12-05 | Brock Purdy | QB/SF | NEWS | — | Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-purdy-15834)) | Rotowire |
 | 2026-12-05 | Jadarian Price | RB/SEA | INJURY | — | Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jadarian-price-19299)) | Rotowire |
 | 2026-12-05 | Brock Purdy | QB/SF | NEWS | — | Purdy (personal) is flying to join the 49ers ahead of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-purdy-15834)) | Rotowire |
 | 2026-12-05 | RJ Harvey | RB/DEN | INJURY | — | The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rj-harvey-18522)) | Rotowire |
@@ -87,13 +97,6 @@ _Last updated: 2026-12-05 22:52 UTC_ · 1480 items total · 1469/1480 matched to
 | 2026-11-29 | Tee Higgins | WR/CIN | INJURY | — | Higgins (hamstring) is inactive for Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tee-higgins-14506)) | Rotowire |
 | 2026-11-29 | Harrison Butker | K/KC | ROLE/DEPTH CHART | — | Tucker will handle kicking duties for the Chiefs in Thursday night's game against the Rams, replacing the demoted Harrison Butker, Jesse Newell of the Athletic reports Andy Reid said. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/justin-tucker-8398)) | Rotowire |
 | 2026-11-29 | Malik Washington | WR/MIA | INJURY | — | Washington sustained a knee injury during Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-washington-17863)) | Rotowire |
-| 2026-11-28 | Tua Tagovailoa | QB/ATL | TRANSACTION | — | The Falcons waived Tagovailoa on Saturday, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tua-tagovailoa-14465)) | Rotowire |
-| 2026-11-28 | A.J. Brown | WR/NE | INJURY | — | The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aj-brown-13432)) | Rotowire |
-| 2026-11-28 | J.K. Dobbins | RB/DEN | SUSPENSION | — | The Broncos lifted Dobbins' (personal) suspension Saturday, Parker Gabriel of The Denver Postl reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jk-dobbins-14418)) | Rotowire |
-| 2026-11-28 | Davante Adams | WR/LAR | INJURY | — | The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
-| 2026-11-28 | Tyler Higbee | TE/LAR | NEWS | — | Higbee has been diagnosed with a pulmonary contusion that he sustained in the Rams' 26-13 win over the Packers in Week 12, and his status for Week 13 against the Chiefs on Thursday, Dec. 3 won't be known until Wednesday, Adam Grosbard of The Orange County Register reports. Visit... ([link](https://www.rotowire.com//football/player/tyler-higbee-10854)) | Rotowire |
-| 2026-11-28 | Tetairoa McMillan | WR/CAR | INJURY | — | McMillan (foot) doesn't have an injury designation for Monday's game against Tampa Bay, Joe Person of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tetairoa-mcmillan-18547)) | Rotowire |
-| 2026-11-28 | Colston Loveland | TE/CHI | INJURY | 🔥 Schefter | Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/colston-loveland-18460)) | Rotowire |
 
 ---
 
@@ -101,6 +104,16 @@ _Last updated: 2026-12-05 22:52 UTC_ · 1480 items total · 1469/1480 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | — | — | TRANSACTION | — | Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals. ([link](https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12)) | ESPN |
+| 2026-12-06 | Kedon Slovis | QB/ARI | INJURY | — | Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start. ([link](https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out)) | ESPN |
+| 2026-12-06 | Jessie Bates III | DB/JAX | TRANSACTION | 🔥 Schefter | The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter. ([link](https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension)) | ESPN |
+| 2026-12-06 | Brandon Aiyuk | WR/SF | TRANSACTION | 🔥 Schefter | Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter. ([link](https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad)) | ESPN |
+| 2026-12-06 | Romeo Doubs | WR/NE | INJURY | — | The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills. ([link](https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says)) | ESPN |
+| 2026-12-06 | Tyler Shough | QB/NO | INJURY | — | Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources. ([link](https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game)) | ESPN |
+| 2026-12-06 | Jadarian Price | RB/SEA | INJURY | — | Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice. ([link](https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl)) | ESPN |
+| 2026-12-06 | Brock Purdy | QB/SF | INJURY | — | Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play. ([link](https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants)) | ESPN |
+| 2026-12-05 | — | — | ROLE/DEPTH CHART | — | Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season. ([link](https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving)) | ESPN |
+| 2026-12-05 | Brock Purdy | QB/SF | NEWS | — | Purdy (personal) has joined the 49ers in New Jersey and will play in Sunday's game against the Giants, per Dianna Russini of BetUS TV. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-purdy-15834)) | Rotowire |
 | 2026-12-05 | Jadarian Price | RB/SEA | INJURY | — | Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jadarian-price-19299)) | Rotowire |
 | 2026-12-05 | Brock Purdy | QB/SF | NEWS | — | Purdy (personal) is flying to join the 49ers ahead of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-purdy-15834)) | Rotowire |
 | 2026-12-05 | RJ Harvey | RB/DEN | INJURY | — | The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rj-harvey-18522)) | Rotowire |
@@ -272,18 +285,18 @@ _Last updated: 2026-12-05 22:52 UTC_ · 1480 items total · 1469/1480 matched to
 | 2026-11-22 | Baker Mayfield | QB/TB | NEWS | — | Mayfield (foot/thumb) is listed as active Sunday at Detroit, Scott Smith of the Buccaneers' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/baker-mayfield-12619)) | Rotowire |
 | 2026-11-22 | Darren Waller | TE/ | NEWS | — | Waller (knee) is listed as active Sunday against the Ravens, Darin Gantt of the Panthers' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/darren-waller-10215)) | Rotowire |
 | 2026-11-22 | Josh Jacobs | RB/GB | NEWS | — | Packers head coach Matt LaFleur said that Jacobs (finger) did some individual work Saturday, but the running back will "have to show a lot of progress" over the next two days to be available Week 12 versus the Rams, Weston Hodkiewicz of the team's official site reports. Visit... ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
-| 2026-11-21 | Kyren Williams | RB/LAR | NEWS | — | Head coach Sean McVay said Saturday that Williams is tending to a sore toe but is expected to play Wednesday against the Packers, Sarah Barshop of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
-| 2026-11-21 | Jacory Croskey-Merritt | RB/WAS | INJURY | — | Croskey-Merritt (groin) is slated to be activated from IR in time to play in Monday's game against the Bengals, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jacory-croskey-merritt-18811)) | Rotowire |
-| 2026-11-21 | Puka Nacua | WR/LAR | INJURY | 🔥 Schefter | Nacua (knee) is expected to be sidelined 4-to-5 months after undergoing MCL surgery, which means he likely won't be able to return to action even if the Rams advance to the Super Bowl, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/puka-nacua-16790)) | Rotowire |
-| 2026-11-21 | Dontayvion Wicks | WR/PHI | INJURY | — | The Eagles placed Wicks (ankle/foot) on injured reserve Saturday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dontayvion-wicks-16658)) | Rotowire |
-| 2026-11-21 | Jonathon Brooks | RB/CAR | INJURY | — | Brooks (groin) has been downgraded to out for Sunday's game against the Ravens. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jonathon-brooks-17747)) | Rotowire |
-| 2026-11-21 | Jacory Croskey-Merritt | RB/WAS | INJURY | — | Croskey-Merritt (groin) is listed as questionable for Monday's game against the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jacory-croskey-merritt-18811)) | Rotowire |
-| 2026-11-21 | Rachaad White | RB/WAS | INJURY | — | White (heel) is listed as questionable for Monday's game versus the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rachaad-white-15802)) | Rotowire |
-| 2026-11-21 | Joe Burrow | QB/CIN | INJURY | — | Burrow (illness) does not have an injury designation ahead of Monday's game against the Commanders. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) | Rotowire |
-| 2026-11-21 | Baker Mayfield | QB/TB | INJURY | — | Mayfield (thumb) is dealing with a plantar fascia injury in his foot, and he would wear a special orthotic and new cleats to stabilize his foot if he's cleared to play against the Lions on Sunday, Tom Pelissero of The Ringer and Netflix reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/baker-mayfield-12619)) | Rotowire |
-| 2026-11-21 | Rachaad White | RB/WAS | NEWS | — | White (heel) was not on the field during the opening portion of Saturday's practice session, Nicki Jhabvala of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rachaad-white-15802)) | Rotowire |
-| 2026-11-21 | Carnell Tate | WR/TEN | INJURY | — | Tate (shoulder) is questionable for Sunday's game against the Cowboys but is "considered likely" to be cleared to play, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carnell-tate-19268)) | Rotowire |
-| 2026-11-21 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger) isn't expected to play Wednesday against the Rams, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-11-21 | Kyren Williams | RB/LAR | NEWS ⚠️STALE | — | Head coach Sean McVay said Saturday that Williams is tending to a sore toe but is expected to play Wednesday against the Packers, Sarah Barshop of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
+| 2026-11-21 | Jacory Croskey-Merritt | RB/WAS | INJURY ⚠️STALE | — | Croskey-Merritt (groin) is slated to be activated from IR in time to play in Monday's game against the Bengals, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jacory-croskey-merritt-18811)) | Rotowire |
+| 2026-11-21 | Puka Nacua | WR/LAR | INJURY ⚠️STALE | 🔥 Schefter | Nacua (knee) is expected to be sidelined 4-to-5 months after undergoing MCL surgery, which means he likely won't be able to return to action even if the Rams advance to the Super Bowl, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/puka-nacua-16790)) | Rotowire |
+| 2026-11-21 | Dontayvion Wicks | WR/PHI | INJURY ⚠️STALE | — | The Eagles placed Wicks (ankle/foot) on injured reserve Saturday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dontayvion-wicks-16658)) | Rotowire |
+| 2026-11-21 | Jonathon Brooks | RB/CAR | INJURY ⚠️STALE | — | Brooks (groin) has been downgraded to out for Sunday's game against the Ravens. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jonathon-brooks-17747)) | Rotowire |
+| 2026-11-21 | Jacory Croskey-Merritt | RB/WAS | INJURY ⚠️STALE | — | Croskey-Merritt (groin) is listed as questionable for Monday's game against the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jacory-croskey-merritt-18811)) | Rotowire |
+| 2026-11-21 | Rachaad White | RB/WAS | INJURY ⚠️STALE | — | White (heel) is listed as questionable for Monday's game versus the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rachaad-white-15802)) | Rotowire |
+| 2026-11-21 | Joe Burrow | QB/CIN | INJURY ⚠️STALE | — | Burrow (illness) does not have an injury designation ahead of Monday's game against the Commanders. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) | Rotowire |
+| 2026-11-21 | Baker Mayfield | QB/TB | INJURY ⚠️STALE | — | Mayfield (thumb) is dealing with a plantar fascia injury in his foot, and he would wear a special orthotic and new cleats to stabilize his foot if he's cleared to play against the Lions on Sunday, Tom Pelissero of The Ringer and Netflix reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/baker-mayfield-12619)) | Rotowire |
+| 2026-11-21 | Rachaad White | RB/WAS | NEWS ⚠️STALE | — | White (heel) was not on the field during the opening portion of Saturday's practice session, Nicki Jhabvala of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rachaad-white-15802)) | Rotowire |
+| 2026-11-21 | Carnell Tate | WR/TEN | INJURY ⚠️STALE | — | Tate (shoulder) is questionable for Sunday's game against the Cowboys but is "considered likely" to be cleared to play, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carnell-tate-19268)) | Rotowire |
+| 2026-11-21 | Josh Jacobs | RB/GB | NEWS ⚠️STALE | — | Jacobs (finger) isn't expected to play Wednesday against the Rams, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
 | 2026-11-20 | D'Andre Swift | RB/CHI | NEWS ⚠️STALE | — | Swift will be rejoined in the Bears backfield by Kyle Monangai (toe) on Sunday against the Saints, Larry Mayer of the team's official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dandre-swift-14394)) | Rotowire |
 | 2026-11-20 | Davante Adams | WR/LAR | INJURY ⚠️STALE | — | With regard to the availability of Adams (hamstring) -- who remains on IR -- head coach Sean McVay said Friday "we'll take it a week at a time" with the wideout, while adding that he doesn't "think he's ready quite yet," Zach Edwards of the Rams' official site reports. Visit... ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
 | 2026-11-20 | Isaiah Likely | TE/NYG | NEWS ⚠️STALE | — | Likely didn't practice Friday due to a strained groin, but he doesn't have a designation for Sunday's game versus the Jaguars, Patricia Traina of SI.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/isaiah-likely-16033)) | Rotowire |
@@ -1592,41 +1605,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Devin Singletary | RB/NYG | 1169442 |
-| Emanuel Wilson | RB/SEA | 504657 |
-| Sean Tucker | RB/TB | 191934 |
-| Treylon Burks | WR/WAS | 148526 |
-| AJ Barner | TE/SEA | 101982 |
-| Chris Rodriguez Jr. | RB/JAX | 101493 |
-| Elic Ayomanor | WR/TEN | 81008 |
-| Malachi Fields | WR/NYG | 79465 |
-| Sam Roush | TE/CHI | 77245 |
-| Keenan Allen | WR/SF | 75584 |
-| Devaughn Vele | WR/NO | 72842 |
-| Romeo Doubs | WR/NE | 67432 |
-| Joe Milton | QB/PHI | 67220 |
-| Ameer Abdullah | RB/JAX | 62481 |
-| Jerry Jeudy | WR/CLE | 61452 |
+| Devin Singletary | RB/NYG | 965808 |
+| Emanuel Wilson | RB/SEA | 770400 |
+| Sean Tucker | RB/TB | 173043 |
+| Treylon Burks | WR/WAS | 137543 |
+| AJ Barner | TE/SEA | 101022 |
+| Romeo Doubs | WR/NE | 88728 |
+| Chris Rodriguez Jr. | RB/JAX | 87228 |
+| Keenan Allen | WR/SF | 76780 |
+| Elic Ayomanor | WR/TEN | 71140 |
+| Sam Roush | TE/CHI | 69146 |
+| Devaughn Vele | WR/NO | 68250 |
+| Jerry Jeudy | WR/CLE | 67635 |
+| Ameer Abdullah | RB/JAX | 65079 |
+| Malachi Fields | WR/NYG | 64345 |
+| Jordan Addison | WR/MIN | 61956 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Jadarian Price | RB/SEA | 708561 |
-| Chimere Dike | WR/TEN | 480366 |
-| Brenton Strange | TE/JAX | 133209 |
-| Kenny Gainwell | RB/TB | 64240 |
-| Malik Washington | WR/MIA | 55808 |
-| Michael Mayer | TE/LV | 53487 |
-| Tyler Shough | QB/NO | 51920 |
-| Deshaun Watson | QB/CLE | 47624 |
-| Alvin Kamara | RB/NO | 47600 |
-| Xavier Hutchinson | WR/HOU | 47397 |
-| Sean Tucker | RB/TB | 45612 |
-| Jacksonville Jaguars | DEF/JAX | 43554 |
-| Ryan Flournoy | WR/DAL | 41536 |
-| Omar Cooper Jr. | WR/NYJ | 36808 |
-| Darren Waller | TE/CAR | 36459 |
+| Jadarian Price | RB/SEA | 960390 |
+| Chimere Dike | WR/TEN | 467793 |
+| Brenton Strange | TE/JAX | 116136 |
+| Kenny Gainwell | RB/TB | 63152 |
+| Malik Washington | WR/MIA | 57584 |
+| Michael Mayer | TE/LV | 53136 |
+| Deshaun Watson | QB/CLE | 52064 |
+| Tyler Shough | QB/NO | 51416 |
+| Alvin Kamara | RB/NO | 49496 |
+| Xavier Hutchinson | WR/HOU | 47677 |
+| Jacksonville Jaguars | DEF/JAX | 44304 |
+| Sean Tucker | RB/TB | 44199 |
+| Ryan Flournoy | WR/DAL | 42136 |
+| Romeo Doubs | WR/NE | 38736 |
+| Corey Kiner | RB/NE | 38058 |
 
 
 ---
@@ -1637,7 +1650,36 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-_None since last run._
+| Player | Pos/Team | From | To |
+|---|---|---|---|
+| Brenen Thompson | WR/LAC | Out | IR |
+| Jake Ferguson | TE/DAL | Questionable | Out |
+| Jalen McMillan | WR/TB | IR | Questionable |
+| Jarran Reed | DT/SEA | Questionable | Out |
+| RJ Harvey | RB/DEN | IR | Questionable |
+| Chimere Dike | WR/TEN | Out | IR |
+| Jadarian Price | RB/SEA | Questionable | Out |
+| Divine Deablo | LB/ATL | Doubtful | IR |
+| Jonathan Mingo | WR/DAL | Questionable | Out |
+| Abraham Lucas | OL/SEA | Questionable | Out |
+| Malcolm Rodriguez | LB/DET | Out | IR |
+| Anthony Bradford | OL/SEA | Questionable | Out |
+| Romeo Doubs | WR/NE | IR | Questionable |
+| LT Overton | DE/DAL | Questionable | Out |
+| Ale Kaho | LB/WAS | Out | IR |
+| Demetrius Knight Jr. | LB/CIN | Questionable | Out |
+| Gennings Dunker | OT/PIT | IR | (cleared) |
+| Fernando Carmona Jr. | G/TEN | IR | (cleared) |
+| Camden Brown | WR/DAL | Questionable | (cleared) |
+| DeMarcus Lawrence | DE/SEA | Questionable | (cleared) |
+| Leonard Williams | DE/SEA | Questionable | (cleared) |
+| Cooper Kupp | WR/SEA | Questionable | (cleared) |
+| Uchenna Nwosu | LB/SEA | Questionable | (cleared) |
+| Quinnen Williams | DT/DAL | Questionable | (cleared) |
+| P.J. Locke | DB/DAL | Questionable | (cleared) |
+| Dyami Brown | WR/WAS | IR | (cleared) |
+| Ernest Jones IV | LB/SEA | Questionable | (cleared) |
+| Brock Purdy | QB/SF | Questionable | (cleared) |
 
 **Full current report**
 
@@ -1673,7 +1715,7 @@ _None since last run._
 | DeAngelo Malone | DL/ATL | PUP | — | — |
 | DeMarcco Hellams | DB/ATL | Questionable | — | — |
 | Delarrin Turner-Yell | DB/ATL | IR | — | — |
-| Divine Deablo | LB/ATL | Doubtful | — | — |
+| Divine Deablo | LB/ATL | IR | — | — |
 | JD Bertrand | LB/ATL | IR | — | — |
 | Jahan Dotson | WR/ATL | Out | — | — |
 | Jalon Walker | DL/ATL | IR | — | — |
@@ -1741,7 +1783,7 @@ _None since last run._
 | Tony Fields II | LB/CHI | IR | — | — |
 | Zavier Scott | RB/CHI | IR | — | — |
 | Cashius Howell | DL/CIN | IR | — | — |
-| Demetrius Knight Jr. | LB/CIN | Questionable | — | — |
+| Demetrius Knight Jr. | LB/CIN | Out | — | — |
 | Erick All Jr. | TE/CIN | IR | — | — |
 | Ja'Sir Taylor | DB/CIN | IR | — | — |
 | Joe Burrow | QB/CIN | Questionable | — | Burrow (illness) does not have an injury designation ahead of Monday's game against the Commanders. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) |
@@ -1760,19 +1802,16 @@ _None since last run._
 | Michael Burton | FB/CLE | IR | — | — |
 | Nathaniel Watson | LB/CLE | Out | — | — |
 | Teven Jenkins | OL/CLE | IR | — | — |
-| Camden Brown | WR/DAL | Questionable | — | — |
 | DaRon Bland | DB/DAL | IR | — | — |
-| Jake Ferguson | TE/DAL | Questionable | — | Ferguson (knee/ankle) was listed as a non-participant on Monday's practice estimate, Tommy Yarrish of the Cowboys' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jake-ferguson-15947)) |
-| Jonathan Mingo | WR/DAL | Questionable | — | — |
+| Jake Ferguson | TE/DAL | Out | — | Ferguson (knee/ankle) was listed as a non-participant on Monday's practice estimate, Tommy Yarrish of the Cowboys' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jake-ferguson-15947)) |
+| Jonathan Mingo | WR/DAL | Out | — | — |
 | KaVontae Turpin | WR/DAL | Out | — | — |
 | Kelvin Gilliam | DT/DAL | IR | — | — |
-| LT Overton | DE/DAL | Questionable | — | — |
+| LT Overton | DE/DAL | Out | — | — |
 | Malachi Lawrence | DL/DAL | IR | — | — |
 | Malik Davis | RB/DAL | IR | — | The Cowboys placed Davis (hip) on injured reserve Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-davis-15828)) |
 | Matt Hennessy | OL/DAL | IR | — | — |
-| P.J. Locke | DB/DAL | Questionable | — | — |
 | Princeton Fant | TE/DAL | IR | — | — |
-| Quinnen Williams | DT/DAL | Questionable | — | — |
 | T.J. Bass | OL/DAL | Out | — | — |
 | Tyler Booker | OL/DAL | Questionable | — | The Cowboys are looking at multiple week absences for right guard Tyler Booker and cornerback DaRon Bland because of high ankle sprains, sources told ESPN. ([link](https://www.espn.com/nfl/story/_/id/50502772/sources-cowboys-rg-booker-cb-bland-high-ankle-sprains)) |
 | Tyler Goodson | RB/DAL | IR | — | — |
@@ -1786,7 +1825,7 @@ _None since last run._
 | Matt Henningsen | DE/DEN | IR | — | — |
 | Michael Deiter | OL/DEN | IR | — | — |
 | Nick Gargiulo | OL/DEN | PUP | — | — |
-| RJ Harvey | RB/DEN | IR | — | The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rj-harvey-18522)) |
+| RJ Harvey | RB/DEN | Questionable | — | The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rj-harvey-18522)) |
 | Sai'vion Jones | DE/DEN | IR | — | — |
 | Aidan Hutchinson | DL/DET | IR | — | Tests have confirmed that Hutchinson suffered a torn ACL in his right knee during Sunday's win against the Patriots in Munich, but there's no other significant damage in the knee, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aidan-hutchinson-15832)) |
 | Anthony Lucas | DL/DET | Out | — | — |
@@ -1803,7 +1842,7 @@ _None since last run._
 | Jack Campbell | LB/DET | IR | — | — |
 | Jimmy Rolder | LB/DET | IR | — | — |
 | Kendrick Law | WR/DET | IR | — | — |
-| Malcolm Rodriguez | LB/DET | Out | — | — |
+| Malcolm Rodriguez | LB/DET | IR | — | — |
 | Payton Turner | DE/DET | IR | — | — |
 | Skyler Gill-Howard | DT/DET | IR | — | — |
 | Tate Ratledge | OL/DET | Questionable | — | — |
@@ -2189,7 +2228,7 @@ _None since last run._
 | Tyquan Thornton | WR/KC | IR | — | — |
 | Alec Ingold | FB/LAC | IR | — | — |
 | Branson Taylor | OL/LAC | IR | — | — |
-| Brenen Thompson | WR/LAC | Out | — | — |
+| Brenen Thompson | WR/LAC | IR | — | — |
 | Bud Dupree | LB/LAC | Questionable | — | — |
 | Daiyan Henley | LB/LAC | Out | — | — |
 | David Njoku | TE/LAC | Questionable | — | — |
@@ -2292,7 +2331,7 @@ _None since last run._
 | Mike Onwenu | OL/NE | IR | — | — |
 | Myles Montgomery | RB/NE | IR | — | — |
 | Quintayvious Hutchins | DE/NE | IR | — | — |
-| Romeo Doubs | WR/NE | IR | — | The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/romeo-doubs-16027)) |
+| Romeo Doubs | WR/NE | Questionable | — | The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills. ([link](https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says)) |
 | TreVeyon Henderson | RB/NE | IR | — | Henderson (illness) was placed on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/treveyon-henderson-18517)) |
 | Will Campbell | OT/NE | Questionable | — | — |
 | Bryan Bresee | DT/NO | IR | — | — |
@@ -2306,7 +2345,7 @@ _None since last run._
 | Rejzohn Wright | CB/NO | IR | — | — |
 | Stone Smartt | TE/NO | Out | — | — |
 | Ty Chandler | RB/NO | IR | — | — |
-| Tyler Shough | QB/NO | Out | — | Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyler-shough-17037)) |
+| Tyler Shough | QB/NO | Out | — | Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources. ([link](https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game)) |
 | Abdul Carter | DL/NYG | Questionable | — | — |
 | Braxton Berrios | WR/NYG | IR | — | — |
 | Brian Burns | DE/NYG | IR | — | — |
@@ -2359,7 +2398,6 @@ _None since last run._
 | DeShon Elliott | DB/PIT | IR | — | — |
 | Derrick Harmon | DL/PIT | IR | — | — |
 | Donte Kent | CB/PIT | PUP | — | — |
-| Gennings Dunker | OT/PIT | IR | — | — |
 | Jack Driscoll | T/PIT | IR | — | — |
 | Jack Sawyer | DL/PIT | Out | — | — |
 | Logan Lee | DL/PIT | IR | — | — |
@@ -2368,29 +2406,23 @@ _None since last run._
 | Pat Freiermuth | TE/PIT | Questionable | — | Freiermuth (illness) was added to Saturday's injury report and is listed as questionable for Sunday's game against Cincinnati. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-freiermuth-15267)) |
 | Sebastian Joseph-Day | DT/PIT | IR | — | — |
 | Aaron Smith | LB/SEA | Questionable | — | — |
-| Abraham Lucas | OL/SEA | Questionable | — | — |
-| Anthony Bradford | OL/SEA | Questionable | — | — |
+| Abraham Lucas | OL/SEA | Out | — | — |
+| Anthony Bradford | OL/SEA | Out | — | — |
 | Bud Clark | DB/SEA | IR | — | — |
 | Chris Stoll | LS/SEA | IR | — | — |
-| Cooper Kupp | WR/SEA | Questionable | — | — |
-| DeMarcus Lawrence | DE/SEA | Questionable | — | — |
 | Drew Lock | QB/SEA | IR | — | The Seahawks placed quarterback Drew Lock on injured reserve Tuesday due to an elbow injury that has had him on the injury list since Week 6. ([link](https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury)) |
 | Elijah Arroyo | TE/SEA | IR | — | — |
-| Ernest Jones IV | LB/SEA | Questionable | — | — |
 | George Holani | RB/SEA | IR | — | Holani rushed 12 times for 42 yards in the Seahawks' 17-7 preseason loss to the Cowboys on Saturday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/george-holani-17968)) |
 | Jacardia Wright | RB/SEA | Out | — | — |
-| Jadarian Price | RB/SEA | Questionable | — | Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jadarian-price-19299)) |
+| Jadarian Price | RB/SEA | Out | — | Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice. ([link](https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl)) |
 | Jake Bobo | WR/SEA | IR | — | — |
-| Jarran Reed | DT/SEA | Questionable | — | — |
+| Jarran Reed | DT/SEA | Out | — | — |
 | Julian Neal | DB/SEA | IR | — | — |
-| Leonard Williams | DE/SEA | Questionable | — | — |
 | Mason Richman | OL/SEA | IR | — | — |
 | Robbie Ouzts | RB/SEA | IR | — | — |
 | Terrion Arnold | DB/SEA | NA | — | — |
-| Uchenna Nwosu | LB/SEA | Questionable | — | — |
 | Alfred Collins | DL/SF | IR | — | — |
 | Andrew Farmer II | LB/SF | IR | — | — |
-| Brock Purdy | QB/SF | Questionable | — | Purdy (personal) is flying to join the 49ers ahead of Sunday's game against the Giants, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-purdy-15834)) |
 | Christian Kirk | WR/SF | IR | — | The 49ers activated Kirk (calf) from injured reserve and removed his questionable designation for Sunday's game in Atlanta. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-kirk-12508)) |
 | Colton McKivitz | OL/SF | IR | — | — |
 | Darrick Forrest | DB/SF | IR | — | — |
@@ -2410,16 +2442,15 @@ _None since last run._
 | Sam Okuayinonu | DE/SF | IR | — | — |
 | Antoine Winfield Jr. | DB/TB | Out | — | — |
 | Benjamin Morrison | DB/TB | IR | — | — |
-| Jalen McMillan | WR/TB | IR | — | McMillan (calf) isn't practicing Tuesday, Jenna Laine of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jalen-mcmillan-17763)) |
+| Jalen McMillan | WR/TB | Questionable | — | McMillan (calf) isn't practicing Tuesday, Jenna Laine of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jalen-mcmillan-17763)) |
 | Josh Hayes | CB/TB | IR | — | — |
 | Kenny Gainwell | RB/TB | IR | — | Gainwell (hip) was listed as limited on Wednesday's injury report. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kenny-gainwell-15222)) |
 | Alontae Taylor | DB/TEN | Questionable | — | — |
 | Carnell Tate | WR/TEN | Questionable | — | Tate (shoulder) is listed as active for Sunday's game against the Cowboys. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carnell-tate-19268)) |
 | Chandler Zavala | G/TEN | Out | — | — |
-| Chimere Dike | WR/TEN | Out | — | — |
+| Chimere Dike | WR/TEN | IR | — | — |
 | Dan Moore Jr. | OT/TEN | Out | — | — |
 | Donnie Ernsberger | TE/TEN | Questionable | — | — |
-| Fernando Carmona Jr. | G/TEN | IR | — | — |
 | Jackson Slater | OL/TEN | IR | — | — |
 | James Williams Sr. | DB/TEN | IR | — | — |
 | Jaren Kanak | TE/TEN | IR | — | — |
@@ -2431,11 +2462,10 @@ _None since last run._
 | Tommy Townsend | P/TEN | IR | — | — |
 | Tyjae Spears | RB/TEN | IR | — | Head coach Robert Saleh said Friday that Spears (ankle) is trending in the right direction to play Sunday against the Ravens, Terry McCormick of TitanInsider.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyjae-spears-16941)) |
 | Wan'Dale Robinson | WR/TEN | IR | — | The Titans placed Robinson (ankle) on injured reserve Tuesday, Jim Wyatt of the team's official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/wandale-robinson-15838)) |
-| Ale Kaho | LB/WAS | Out | — | — |
+| Ale Kaho | LB/WAS | IR | — | — |
 | Amik Robertson | CB/WAS | Out | — | — |
 | Antonio Williams | WR/WAS | Out | — | Williams brought in nine of 11 targets for 122 yards in the Commanders' 22-20 win over the Bengals on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/antonio-williams-19237)) |
 | Daron Payne | DT/WAS | IR | — | — |
-| Dyami Brown | WR/WAS | IR | — | — |
 | Javon Kinlaw | DT/WAS | IR | — | — |
 | Javontae Jean-Baptiste | DL/WAS | IR | — | — |
 | Jaylin Lane | WR/WAS | IR | — | — |
