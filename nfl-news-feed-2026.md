@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-06 18:56 UTC_ · 1495 items total · 1482/1495 matched to a player
+_Last updated: 2026-12-06 22:59 UTC_ · 1500 items total · 1487/1500 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-06 18:56 UTC_ · 1495 items total · 1482/1495 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Devin Singletary | RB/NYG | NEWS | — | Singletary rushed eight times for 21 yards while catching both of his targets for 11 yards and a touchdown in Sunday's 33-23 loss to the 49ers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devin-singletary-13449)) | Rotowire |
+| 2026-12-06 | Kyle Pitts | TE/ATL | NEWS | — | Pitts brought in three of six targets for 44 yards in the Falcons' 20-12 loss to the Lions on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-pitts-15265)) | Rotowire |
+| 2026-12-06 | Omarion Hampton | RB/LAC | NEWS | — | Hampton carried the ball 16 times for 49 yards in Sunday's 20-12 loss to Tampa Bay. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/omarion-hampton-18445)) | Rotowire |
+| 2026-12-06 | Jameson Williams | WR/DET | INJURY | — | Williams brought in one of two targets for 28 yards in the Lions' 20-12 win over the Falcons on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameson-williams-15849)) | Rotowire |
+| 2026-12-06 | Ladd McConkey | WR/LAC | NEWS | — | McConkey caught six of nine targets for 112 yards in Sunday's 20-12 loss to the Buccaneers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ladd-mcconkey-17724)) | Rotowire |
 | 2026-12-06 | Jayden Daniels | QB/WAS | NEWS | — | Daniels (ankle) reentered Sunday's contest at Tennessee, JP Finlay of NBC Sports Washington reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jayden-daniels-17692)) | Rotowire |
 | 2026-12-06 | Drake London | WR/ATL | INJURY | — | London suffered a shoulder injury during Sunday's contest against the Lions, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-london-15868)) | Rotowire |
 | 2026-12-06 | Chris Godwin | WR/TB | INJURY | — | Godwin (shoulder) is questionable to return to Sunday's game against the Chargers, per the Pewter Report. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chris-godwin-11718)) | Rotowire |
@@ -109,6 +114,11 @@ _Last updated: 2026-12-06 18:56 UTC_ · 1495 items total · 1482/1495 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-06 | Devin Singletary | RB/NYG | NEWS | — | Singletary rushed eight times for 21 yards while catching both of his targets for 11 yards and a touchdown in Sunday's 33-23 loss to the 49ers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devin-singletary-13449)) | Rotowire |
+| 2026-12-06 | Kyle Pitts | TE/ATL | NEWS | — | Pitts brought in three of six targets for 44 yards in the Falcons' 20-12 loss to the Lions on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-pitts-15265)) | Rotowire |
+| 2026-12-06 | Omarion Hampton | RB/LAC | NEWS | — | Hampton carried the ball 16 times for 49 yards in Sunday's 20-12 loss to Tampa Bay. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/omarion-hampton-18445)) | Rotowire |
+| 2026-12-06 | Jameson Williams | WR/DET | INJURY | — | Williams brought in one of two targets for 28 yards in the Lions' 20-12 win over the Falcons on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameson-williams-15849)) | Rotowire |
+| 2026-12-06 | Ladd McConkey | WR/LAC | NEWS | — | McConkey caught six of nine targets for 112 yards in Sunday's 20-12 loss to the Buccaneers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ladd-mcconkey-17724)) | Rotowire |
 | 2026-12-06 | Jayden Daniels | QB/WAS | NEWS | — | Daniels (ankle) reentered Sunday's contest at Tennessee, JP Finlay of NBC Sports Washington reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jayden-daniels-17692)) | Rotowire |
 | 2026-12-06 | Drake London | WR/ATL | INJURY | — | London suffered a shoulder injury during Sunday's contest against the Lions, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-london-15868)) | Rotowire |
 | 2026-12-06 | Chris Godwin | WR/TB | INJURY | — | Godwin (shoulder) is questionable to return to Sunday's game against the Chargers, per the Pewter Report. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chris-godwin-11718)) | Rotowire |
@@ -1615,41 +1625,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Devin Singletary | RB/NYG | 1274715 |
-| Emanuel Wilson | RB/SEA | 1244565 |
-| Cooper Kupp | WR/SEA | 279180 |
-| AJ Barner | TE/SEA | 233070 |
-| Sean Tucker | RB/TB | 224982 |
-| Treylon Burks | WR/WAS | 172998 |
-| Jerry Jeudy | WR/CLE | 146637 |
-| Devaughn Vele | WR/NO | 142555 |
-| Romeo Doubs | WR/NE | 141448 |
-| Keenan Allen | WR/SF | 140468 |
-| Pat Bryant | WR/DEN | 136120 |
-| Chris Rodriguez Jr. | RB/JAX | 132768 |
-| Sam Roush | TE/CHI | 131719 |
-| Chase McLaughlin | K/TB | 129368 |
-| Ameer Abdullah | RB/JAX | 107832 |
+| Devin Singletary | RB/NYG | 948123 |
+| Emanuel Wilson | RB/SEA | 910053 |
+| Cooper Kupp | WR/SEA | 344466 |
+| AJ Barner | TE/SEA | 238578 |
+| Sione Vaki | RB/DET | 235746 |
+| Pat Bryant | WR/DEN | 172008 |
+| Sean Tucker | RB/TB | 155115 |
+| Keenan Allen | WR/SF | 138900 |
+| Jerry Jeudy | WR/CLE | 133218 |
+| Romeo Doubs | WR/NE | 132856 |
+| Devaughn Vele | WR/NO | 129129 |
+| Chase McLaughlin | K/TB | 120432 |
+| Treylon Burks | WR/WAS | 119651 |
+| Sam Roush | TE/CHI | 112091 |
+| Shedeur Sanders | QB/CLE | 110928 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Jadarian Price | RB/SEA | 1339371 |
-| Chimere Dike | WR/TEN | 690363 |
-| Brenton Strange | TE/JAX | 227097 |
-| Kenny Gainwell | RB/TB | 122656 |
-| Malik Washington | WR/MIA | 121968 |
-| Michael Mayer | TE/LV | 121446 |
-| Romeo Doubs | WR/NE | 117272 |
-| Deshaun Watson | QB/CLE | 108568 |
-| Tyler Shough | QB/NO | 106920 |
-| Alvin Kamara | RB/NO | 99424 |
-| Jacksonville Jaguars | DEF/JAX | 95082 |
-| Xavier Hutchinson | WR/HOU | 92449 |
-| Mark Andrews | TE/BAL | 83736 |
-| Ryan Flournoy | WR/DAL | 82040 |
-| Matt Gay | K/LV | 80510 |
+| Jadarian Price | RB/SEA | 740646 |
+| Chimere Dike | WR/TEN | 509571 |
+| Brenton Strange | TE/JAX | 205596 |
+| Michael Mayer | TE/LV | 125073 |
+| Malik Washington | WR/MIA | 120296 |
+| Romeo Doubs | WR/NE | 119760 |
+| Keon Coleman | WR/BUF | 117000 |
+| Kenny Gainwell | RB/TB | 113448 |
+| Sam Roush | TE/CHI | 108241 |
+| Tyler Shough | QB/NO | 104608 |
+| Deshaun Watson | QB/CLE | 101480 |
+| Alvin Kamara | RB/NO | 98880 |
+| Sean Tucker | RB/TB | 90270 |
+| Xavier Hutchinson | WR/HOU | 90069 |
+| Jacksonville Jaguars | DEF/JAX | 88470 |
 
 
 ---
@@ -1660,110 +1670,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| JJ Roberts | DB/TB | (unlisted) | Out |
-| Cameron Williams | OL/ATL | (unlisted) | Out |
-| Jaleel McLaughlin | RB/LAC | (unlisted) | Out |
-| Truman Jones | DE/TEN | (unlisted) | Questionable |
-| Nathan Shepherd | DT/NO | (unlisted) | Out |
-| Landon Robinson | NT/CIN | (unlisted) | Out |
-| Robert Henry Jr. | RB/WAS | (unlisted) | Out |
-| John Franklin-Myers | DT/TEN | Questionable | Out |
-| Sean Rhyan | OL/GB | (unlisted) | Questionable |
-| Parker Brailsford | C/CLE | (unlisted) | Out |
-| Justin Jefferson | LB/CLE | (unlisted) | Out |
-| Jordan McFadden | OL/CHI | (unlisted) | Out |
-| Malik Mustapha | DB/SF | (unlisted) | Questionable |
-| Jake Browning | QB/LAC | (unlisted) | Out |
-| Penei Sewell | T/DET | (unlisted) | Questionable |
-| Chris Godwin Jr. | WR/TB | (unlisted) | Questionable |
-| Noah Igbinoghene | CB/CLE | (unlisted) | Out |
-| Jordon Riley | DL/GB | (unlisted) | Out |
-| Athan Kaliakmanis | QB/WAS | (unlisted) | Out |
-| Donovan Jennings | OL/GB | (unlisted) | Out |
-| Tee Higgins | WR/CIN | Questionable | Out |
-| Jayden Loving | DT/CHI | (unlisted) | Out |
-| Case Keenum | QB/CHI | (unlisted) | Out |
-| Jalen Huskey | DB/JAX | (unlisted) | Out |
-| Theo Johnson | TE/NYG | (unlisted) | Out |
-| Robert Longerbeam | DB/ATL | (unlisted) | Out |
-| Easton Stick | QB/TB | (unlisted) | Out |
-| Jimmy Horn Jr. | WR/CLE | (unlisted) | Out |
-| Martin Emerson Jr. | DB/NO | Questionable | Out |
-| Francis Mauigoa | OT/NYG | Questionable | Out |
-| Esa Pole | OT/WAS | (unlisted) | Out |
-| Jalen Davis | CB/CIN | (unlisted) | Out |
-| Drake London | WR/ATL | (unlisted) | Questionable |
-| Ephesians Prysock | CB/SF | (unlisted) | Out |
-| Keyshaun Elliott | LB/CHI | (unlisted) | Out |
-| Jameson Williams | WR/DET | (unlisted) | Questionable |
-| Khalid Kareem | DE/SF | (unlisted) | Out |
-| Keenan Allen | WR/SF | (unlisted) | Questionable |
-| Kurtis Rourke | QB/SF | (unlisted) | Out |
-| Connor Lew | C/CIN | (unlisted) | Out |
-| Quincy Riley | CB/NO | Questionable | Out |
-| DeMonte Capehart | DT/TB | (unlisted) | Out |
-| MarShawn Lloyd | RB/GB | (unlisted) | Out |
-| Barion Brown | WR/NO | (unlisted) | Questionable |
-| Abdul Carter | DL/NYG | Questionable | Out |
-| J.C. Davis | OT/NYG | (unlisted) | Out |
-| Terrell Burgess | DB/TEN | Questionable | Out |
-| Ian Park | G/FA | (unlisted) | Out |
-| Kyler Gordon | DB/CHI | Questionable | Out |
-| Darren Hall | CB/ATL | (unlisted) | Out |
-| Jaylan Ford | LB/NO | (unlisted) | Out |
-| Bud Dupree | LB/LAC | Questionable | Out |
-| Jaylon Jones | DB/TEN | (unlisted) | Out |
-| Alontae Taylor | DB/TEN | Questionable | Out |
-| Derrick Moore | DE/DET | Questionable | Out |
-| Nick Whiteside | CB/DET | (unlisted) | Out |
-| Keith Abney II | DB/DET | (unlisted) | Out |
-| Kevin Zeitler | OG/GB | Questionable | Out |
-| Billy Schrauth | G/TB | (unlisted) | Out |
-| Asim Richards | OL/NO | (unlisted) | Out |
-| Elijah Roberts | DT/TB | (unlisted) | Out |
-| Benjamin St-Juste | DB/GB | (unlisted) | Out |
-| Mekhi Becton Sr. | OT/GB | (unlisted) | Out |
-| Taylen Green | QB/CLE | (unlisted) | Out |
-| Albert Regis | DT/JAX | (unlisted) | Out |
-| Jayden Daniels | QB/WAS | (unlisted) | Questionable |
-| Kaevon Merriweather | DB/JAX | Questionable | Out |
-| Jack Strand | QB/ATL | (unlisted) | Out |
-| Dominick Puni | OL/SF | Questionable | Out |
-| Deonte Banks | DB/NYG | Questionable | (cleared) |
-| Lukas Van Ness | DL/GB | Questionable | (cleared) |
-| Darnell Wright | OL/CHI | Questionable | (cleared) |
-| Brian Branch | DB/DET | Questionable | (cleared) |
-| Matthew Bergeron | OL/ATL | Questionable | (cleared) |
-| DeMarcco Hellams | DB/ATL | Questionable | (cleared) |
-| Jalen McMillan | WR/TB | Questionable | (cleared) |
-| Malik Nabers | WR/NYG | Questionable | (cleared) |
-| Javon Bullard | DB/GB | Questionable | (cleared) |
-| Tarheeb Still | DB/LAC | Questionable | (cleared) |
-| Matthew Golden | WR/GB | Questionable | (cleared) |
-| Tre' Harris | WR/LAC | Questionable | (cleared) |
-| Tate Ratledge | OL/DET | Questionable | (cleared) |
-| Caleb Ransaw | DB/JAX | Questionable | (cleared) |
-| Carnell Tate | WR/TEN | Questionable | (cleared) |
-| Zachariah Branch | WR/ATL | Questionable | (cleared) |
-| Denzel Boston | WR/CLE | Questionable | (cleared) |
-| Travis Burke | OT/LAC | Questionable | (cleared) |
-| Mike Evans | WR/SF | Questionable | (cleared) |
-| DeForest Buckner | DT/SF | Questionable | (cleared) |
-| Lucas Patrick | G/WAS | Questionable | (cleared) |
-| David Njoku | TE/LAC | Questionable | (cleared) |
-| Jonnu Smith | TE/GB | Questionable | (cleared) |
-| Zaire Franklin | LB/GB | Questionable | (cleared) |
-| Josh Jacobs | RB/GB | Questionable | (cleared) |
-| Patrick Mekari | OL/JAX | Questionable | (cleared) |
-| Keisean Nixon | CB/GB | Questionable | (cleared) |
-| Joe Burrow | QB/CIN | Questionable | (cleared) |
-| Justin Herbert | QB/LAC | Questionable | (cleared) |
-| DJ Wonnum | DE/DET | Questionable | (cleared) |
-| Mac Jones | QB/SF | Questionable | (cleared) |
-| Christian Watson | WR/GB | Questionable | (cleared) |
-| Cameron Thomas | DL/ATL | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -1932,7 +1839,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Giovanni Manu | OL/DET | PUP | — | — |
 | Isiah Pacheco | RB/DET | IR | — | The Lions placed Pacheco (back) on injured reserve Tuesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/isiah-pacheco-16104)) |
 | Jack Campbell | LB/DET | IR | — | — |
-| Jameson Williams | WR/DET | Questionable | — | Williams secured six of eight targets for 102 yards in the Lions' 32-26 loss to the Panthers on Sunday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameson-williams-15849)) |
+| Jameson Williams | WR/DET | Questionable | — | Williams brought in one of two targets for 28 yards in the Lions' 20-12 win over the Falcons on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameson-williams-15849)) |
 | Jimmy Rolder | LB/DET | IR | — | — |
 | Keith Abney II | DB/DET | Out | — | — |
 | Kendrick Law | WR/DET | IR | — | — |
