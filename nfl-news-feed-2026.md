@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-08 05:28 UTC_ · 1515 items total · 1502/1515 matched to a player
+_Last updated: 2026-12-08 10:13 UTC_ · 1516 items total · 1503/1516 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,7 @@ _Last updated: 2026-12-08 05:28 UTC_ · 1515 items total · 1502/1515 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Emanuel Wilson | RB/SEA | NEWS | — | Wilson rushed 14 times for 87 yards and brought in his only target for 15 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/emanuel-wilson-17593)) | Rotowire |
 | 2026-12-07 | Zach Charbonnet | RB/SEA | NEWS | — | Charbonnet rushed 23 times for 111 yards and two touchdowns and brought in both targets for 14 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. He also committed a fumble that stayed with Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zach-charbonnet-16897)) | Rotowire |
 | 2026-12-07 | Javonte Williams | RB/DAL | NEWS | — | Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/javonte-williams-15306)) | Rotowire |
 | 2026-12-07 | Dak Prescott | QB/DAL | NEWS | — | Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dak-prescott-11008)) | Rotowire |
@@ -104,6 +105,7 @@ _Last updated: 2026-12-08 05:28 UTC_ · 1515 items total · 1502/1515 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Emanuel Wilson | RB/SEA | NEWS | — | Wilson rushed 14 times for 87 yards and brought in his only target for 15 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/emanuel-wilson-17593)) | Rotowire |
 | 2026-12-07 | Zach Charbonnet | RB/SEA | NEWS | — | Charbonnet rushed 23 times for 111 yards and two touchdowns and brought in both targets for 14 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. He also committed a fumble that stayed with Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zach-charbonnet-16897)) | Rotowire |
 | 2026-12-07 | Javonte Williams | RB/DAL | NEWS | — | Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/javonte-williams-15306)) | Rotowire |
 | 2026-12-07 | Dak Prescott | QB/DAL | NEWS | — | Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dak-prescott-11008)) | Rotowire |
@@ -1630,41 +1632,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Pat Bryant | WR/DEN | 462192 |
-| Sione Vaki | RB/DET | 374703 |
-| Emanuel Wilson | RB/SEA | 185544 |
-| Shedeur Sanders | QB/CLE | 183760 |
-| Cleveland Browns | DEF/CLE | 109676 |
-| AJ Barner | TE/SEA | 72042 |
-| Eli Raridon | TE/NE | 65485 |
-| Isiah Pacheco | RB/DET | 61840 |
-| Darren Waller | TE/CAR | 52515 |
-| Keenan Allen | WR/SF | 48140 |
-| Devaughn Vele | WR/NO | 42322 |
-| Audric Estime | RB/NO | 36384 |
-| Fernando Mendoza | QB/LV | 35424 |
-| Cooper Kupp | WR/SEA | 32814 |
-| Matt Gay | K/LV | 31880 |
+| Pat Bryant | WR/DEN | 600000 |
+| Sione Vaki | RB/DET | 498862 |
+| Shedeur Sanders | QB/CLE | 226424 |
+| Cleveland Browns | DEF/CLE | 195195 |
+| Emanuel Wilson | RB/SEA | 195084 |
+| AJ Barner | TE/SEA | 86172 |
+| Isiah Pacheco | RB/DET | 80848 |
+| Darren Waller | TE/CAR | 74988 |
+| Eli Raridon | TE/NE | 74032 |
+| Matt Gay | K/LV | 73140 |
+| Audric Estime | RB/NO | 66183 |
+| Fernando Mendoza | QB/LV | 62712 |
+| Keenan Allen | WR/SF | 53120 |
+| Las Vegas Raiders | DEF/LV | 51486 |
+| Devaughn Vele | WR/NO | 50071 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sam Roush | TE/CHI | 150556 |
-| Chris Rodriguez Jr. | RB/JAX | 147429 |
-| Jadarian Price | RB/SEA | 94995 |
-| Sean Tucker | RB/TB | 91800 |
-| Devin Singletary | RB/NYG | 67761 |
-| Chimere Dike | WR/TEN | 64341 |
-| Washington Commanders | DEF/WAS | 62461 |
-| Malachi Fields | WR/NYG | 61710 |
-| Jayden Daniels | QB/WAS | 54064 |
-| Konata Mumpfield | WR/LAR | 49860 |
-| Joe Milton | QB/PHI | 48716 |
-| Brandon McManus | K/LAR | 44456 |
-| Jordyn Tyson | WR/NO | 40360 |
-| Ryan Flournoy | WR/DAL | 39696 |
-| Alvin Kamara | RB/NO | 38912 |
+| Chris Rodriguez Jr. | RB/JAX | 197649 |
+| Sam Roush | TE/CHI | 183113 |
+| Sean Tucker | RB/TB | 111132 |
+| Devin Singletary | RB/NYG | 110709 |
+| Jadarian Price | RB/SEA | 104229 |
+| Washington Commanders | DEF/WAS | 94717 |
+| Malachi Fields | WR/NYG | 78945 |
+| Chimere Dike | WR/TEN | 78363 |
+| Brandon McManus | K/LAR | 70200 |
+| Jayden Daniels | QB/WAS | 62760 |
+| Joe Milton | QB/PHI | 60604 |
+| Konata Mumpfield | WR/LAR | 57915 |
+| Ryan Flournoy | WR/DAL | 52512 |
+| Sam Darnold | QB/SEA | 52284 |
+| Jordyn Tyson | WR/NO | 49936 |
 
 
 ---
@@ -1675,7 +1677,9 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-_None since last run._
+| Player | Pos/Team | From | To |
+|---|---|---|---|
+| Otito Ogbonnia | DL/DAL | (unlisted) | Questionable |
 
 **Full current report**
 
@@ -1833,6 +1837,7 @@ _None since last run._
 | LT Overton | DE/DAL | IR | — | — |
 | Malik Davis | RB/DAL | IR | — | The Cowboys placed Davis (hip) on injured reserve Saturday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-davis-15828)) |
 | Matt Hennessy | OL/DAL | IR | — | — |
+| Otito Ogbonnia | DL/DAL | Questionable | — | — |
 | Princeton Fant | TE/DAL | IR | — | — |
 | T.J. Bass | OL/DAL | IR | — | — |
 | Tyler Goodson | RB/DAL | IR | — | — |
