@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-08 00:05 UTC_ · 1510 items total · 1497/1510 matched to a player
+_Last updated: 2026-12-08 05:28 UTC_ · 1515 items total · 1502/1515 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-08 00:05 UTC_ · 1510 items total · 1497/1510 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Zach Charbonnet | RB/SEA | NEWS | — | Charbonnet rushed 23 times for 111 yards and two touchdowns and brought in both targets for 14 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. He also committed a fumble that stayed with Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zach-charbonnet-16897)) | Rotowire |
+| 2026-12-07 | Javonte Williams | RB/DAL | NEWS | — | Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/javonte-williams-15306)) | Rotowire |
+| 2026-12-07 | Dak Prescott | QB/DAL | NEWS | — | Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dak-prescott-11008)) | Rotowire |
+| 2026-12-07 | George Pickens | WR/DAL | NEWS | — | Pickens brought in three of five targets for 23 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/george-pickens-15853)) | Rotowire |
+| 2026-12-07 | Sam Darnold | QB/SEA | NEWS | — | Darnold completed 10 of 14 passes for 137 yards with no touchdowns or interceptions and rushed once for eight yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/sam-darnold-12490)) | Rotowire |
 | 2026-12-07 | Jeremiyah Love | RB/ARI | INJURY | — | Head coach Mike LaFleur said Monday that Love is "looking good" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) | Rotowire |
 | 2026-12-07 | Jalen Hurts | QB/PHI | NEWS | — | Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed "positive progress in his recovery," including a decrease in his number of blood clots. Visit RotoWire.com for more analysis on this... ([link](https://www.rotowire.com//football/player/jalen-hurts-14416)) | Rotowire |
 | 2026-12-07 | Malik Nabers | WR/NYG | NEWS | — | In the wake of Sunday's 33-23 loss to the 49ers, a game in which the wide receiver caught just two of his six targets for 27 yards, head coach John Harbaugh acknowledged Monday that the Giants have "to get Nabers targeted more and just get the ball to him" in the coming weeks,... ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
@@ -99,6 +104,11 @@ _Last updated: 2026-12-08 00:05 UTC_ · 1510 items total · 1497/1510 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-07 | Zach Charbonnet | RB/SEA | NEWS | — | Charbonnet rushed 23 times for 111 yards and two touchdowns and brought in both targets for 14 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. He also committed a fumble that stayed with Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zach-charbonnet-16897)) | Rotowire |
+| 2026-12-07 | Javonte Williams | RB/DAL | NEWS | — | Williams rushed 14 times for 32 yards and brought in all three targets for 14 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/javonte-williams-15306)) | Rotowire |
+| 2026-12-07 | Dak Prescott | QB/DAL | NEWS | — | Prescott completed 16 of 24 passes for 193 yards with one touchdown and two interceptions and rushed four times for 21 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dak-prescott-11008)) | Rotowire |
+| 2026-12-07 | George Pickens | WR/DAL | NEWS | — | Pickens brought in three of five targets for 23 yards in the Cowboys' 36-10 loss to the Seahawks on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/george-pickens-15853)) | Rotowire |
+| 2026-12-07 | Sam Darnold | QB/SEA | NEWS | — | Darnold completed 10 of 14 passes for 137 yards with no touchdowns or interceptions and rushed once for eight yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/sam-darnold-12490)) | Rotowire |
 | 2026-12-07 | Jeremiyah Love | RB/ARI | INJURY | — | Head coach Mike LaFleur said Monday that Love is "looking good" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) | Rotowire |
 | 2026-12-07 | Jalen Hurts | QB/PHI | NEWS | — | Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed "positive progress in his recovery," including a decrease in his number of blood clots. Visit RotoWire.com for more analysis on this... ([link](https://www.rotowire.com//football/player/jalen-hurts-14416)) | Rotowire |
 | 2026-12-07 | Malik Nabers | WR/NYG | NEWS | — | In the wake of Sunday's 33-23 loss to the 49ers, a game in which the wide receiver caught just two of his six targets for 27 yards, head coach John Harbaugh acknowledged Monday that the Giants have "to get Nabers targeted more and just get the ball to him" in the coming weeks,... ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
@@ -1620,41 +1630,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Pat Bryant | WR/DEN | 337184 |
-| Sione Vaki | RB/DET | 269647 |
-| Emanuel Wilson | RB/SEA | 185859 |
-| Shedeur Sanders | QB/CLE | 148928 |
-| Cleveland Browns | DEF/CLE | 65660 |
-| Eli Raridon | TE/NE | 59262 |
-| Cooper Kupp | WR/SEA | 56004 |
-| Isiah Pacheco | RB/DET | 44592 |
-| Keenan Allen | WR/SF | 41352 |
-| Darren Waller | TE/CAR | 41139 |
-| Devaughn Vele | WR/NO | 35042 |
-| AJ Barner | TE/SEA | 32208 |
-| Kedon Slovis | QB/ARI | 30430 |
-| Devin Singletary | RB/NYG | 30384 |
-| RJ Harvey | RB/DEN | 28664 |
+| Pat Bryant | WR/DEN | 462192 |
+| Sione Vaki | RB/DET | 374703 |
+| Emanuel Wilson | RB/SEA | 185544 |
+| Shedeur Sanders | QB/CLE | 183760 |
+| Cleveland Browns | DEF/CLE | 109676 |
+| AJ Barner | TE/SEA | 72042 |
+| Eli Raridon | TE/NE | 65485 |
+| Isiah Pacheco | RB/DET | 61840 |
+| Darren Waller | TE/CAR | 52515 |
+| Keenan Allen | WR/SF | 48140 |
+| Devaughn Vele | WR/NO | 42322 |
+| Audric Estime | RB/NO | 36384 |
+| Fernando Mendoza | QB/LV | 35424 |
+| Cooper Kupp | WR/SEA | 32814 |
+| Matt Gay | K/LV | 31880 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sam Roush | TE/CHI | 133658 |
-| Chris Rodriguez Jr. | RB/JAX | 111600 |
-| Jadarian Price | RB/SEA | 90477 |
-| Sean Tucker | RB/TB | 83385 |
-| Chimere Dike | WR/TEN | 63081 |
-| Jayden Daniels | QB/WAS | 54712 |
-| Malachi Fields | WR/NYG | 54085 |
-| Devin Singletary | RB/NYG | 49338 |
-| Joe Milton | QB/PHI | 45664 |
-| Konata Mumpfield | WR/LAR | 44145 |
-| Washington Commanders | DEF/WAS | 43834 |
-| Romeo Doubs | WR/NE | 38312 |
-| Emanuel Wilson | RB/SEA | 36837 |
-| Alvin Kamara | RB/NO | 34848 |
-| Tank Dell | WR/HOU | 34504 |
+| Sam Roush | TE/CHI | 150556 |
+| Chris Rodriguez Jr. | RB/JAX | 147429 |
+| Jadarian Price | RB/SEA | 94995 |
+| Sean Tucker | RB/TB | 91800 |
+| Devin Singletary | RB/NYG | 67761 |
+| Chimere Dike | WR/TEN | 64341 |
+| Washington Commanders | DEF/WAS | 62461 |
+| Malachi Fields | WR/NYG | 61710 |
+| Jayden Daniels | QB/WAS | 54064 |
+| Konata Mumpfield | WR/LAR | 49860 |
+| Joe Milton | QB/PHI | 48716 |
+| Brandon McManus | K/LAR | 44456 |
+| Jordyn Tyson | WR/NO | 40360 |
+| Ryan Flournoy | WR/DAL | 39696 |
+| Alvin Kamara | RB/NO | 38912 |
 
 
 ---
@@ -1665,38 +1675,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| T.J. Bass | OL/DAL | Out | IR |
-| Penei Sewell | T/DET | Questionable | Out |
-| Charles Demmings | CB/MIN | (unlisted) | Questionable |
-| C.J. West | DT/SF | Questionable | Out |
-| Charles Woods | CB/NE | (unlisted) | Questionable |
-| DeMario Douglas | WR/NE | (unlisted) | Questionable |
-| Marcus Jones | DB/NE | (unlisted) | Questionable |
-| Christian Darrisaw | T/MIN | (unlisted) | Questionable |
-| Devin Moore | CB/DAL | (unlisted) | Out |
-| Rodney McGraw | DL/MIA | Questionable | Out |
-| Greg Rousseau | DE/BUF | (unlisted) | Questionable |
-| Seydou Traore | TE/MIA | Questionable | Out |
-| Matt Dickerson | DE/JAX | (unlisted) | IR |
-| Reggie Gilliam | RB/NE | (unlisted) | Questionable |
-| Omar Speights | LB/LAR | (unlisted) | Doubtful |
-| Riq Woolen | DB/PHI | (unlisted) | Questionable |
-| Christian Elliss | LB/NE | (unlisted) | Questionable |
-| Morgan Moses | OL/NE | (unlisted) | Questionable |
-| Elijah Klein | OG/DAL | (unlisted) | Out |
-| Kyren Williams | RB/LAR | (unlisted) | Questionable |
-| LT Overton | DE/DAL | Out | IR |
-| Chase Lundt | OL/SEA | (unlisted) | Out |
-| Nick Mullens | QB/SEA | (unlisted) | Out |
-| Jordan Addison | WR/MIN | (unlisted) | Questionable |
-| Jaishawn Barham | LB/DAL | (unlisted) | Out |
-| Ethan Evans | P/LAR | Questionable | Out |
-| Tyler Booker | OL/DAL | Questionable | (cleared) |
-| Malachi Lawrence | DL/DAL | IR | (cleared) |
-| Ian Park | G/FA | Out | (cleared) |
-| Ihmir Smith-Marsette | WR/FA | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
