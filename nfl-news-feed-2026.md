@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-10 06:27 UTC_ · 1532 items total · 1519/1532 matched to a player
+_Last updated: 2026-12-10 13:35 UTC_ · 1532 items total · 1519/1532 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -1644,41 +1644,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 1176644 |
-| Cleveland Browns | DEF/CLE | 875574 |
-| Pat Bryant | WR/DEN | 621568 |
-| Matt Gay | K/LV | 471410 |
-| Shedeur Sanders | QB/CLE | 422192 |
-| Darren Waller | TE/CAR | 406476 |
-| Las Vegas Raiders | DEF/LV | 385014 |
-| Audric Estime | RB/NO | 375426 |
-| Fernando Mendoza | QB/LV | 362464 |
-| Isiah Pacheco | RB/DET | 342424 |
-| Emanuel Wilson | RB/SEA | 313524 |
-| Jacksonville Jaguars | DEF/JAX | 233046 |
-| Jordan Addison | WR/MIN | 193986 |
-| Cairo Santos | K/CHI | 184436 |
-| Eli Raridon | TE/NE | 177352 |
+| Sione Vaki | RB/DET | 660443 |
+| Cleveland Browns | DEF/CLE | 523509 |
+| Pat Bryant | WR/DEN | 349264 |
+| Matt Gay | K/LV | 342725 |
+| Shedeur Sanders | QB/CLE | 286704 |
+| Las Vegas Raiders | DEF/LV | 271932 |
+| Fernando Mendoza | QB/LV | 271472 |
+| Darren Waller | TE/CAR | 265725 |
+| Isiah Pacheco | RB/DET | 252440 |
+| Audric Estime | RB/NO | 251493 |
+| Emanuel Wilson | RB/SEA | 220635 |
+| Jordan Addison | WR/MIN | 163782 |
+| Jacksonville Jaguars | DEF/JAX | 160920 |
+| Cairo Santos | K/CHI | 136360 |
+| Eli Raridon | TE/NE | 131775 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| David Montgomery | RB/HOU | 596190 |
-| Devin Singletary | RB/NYG | 522738 |
-| Chris Rodriguez Jr. | RB/JAX | 511191 |
-| Sam Roush | TE/CHI | 450093 |
-| Washington Commanders | DEF/WAS | 366590 |
-| Sean Tucker | RB/TB | 245520 |
-| Jadarian Price | RB/SEA | 214182 |
-| Brandon Aubrey | K/DAL | 210525 |
-| Chimere Dike | WR/TEN | 200691 |
-| Brandon McManus | K/LAR | 188448 |
-| Malachi Fields | WR/NYG | 175875 |
-| Ryan Flournoy | WR/DAL | 171968 |
-| Jordyn Tyson | WR/NO | 168304 |
-| Tampa Bay Buccaneers | DEF/TB | 154360 |
-| Alvin Kamara | RB/NO | 147144 |
+| David Montgomery | RB/HOU | 622626 |
+| Devin Singletary | RB/NYG | 370620 |
+| Chris Rodriguez Jr. | RB/JAX | 365607 |
+| Sam Roush | TE/CHI | 319858 |
+| Washington Commanders | DEF/WAS | 278089 |
+| Jadarian Price | RB/SEA | 175599 |
+| Brandon Aubrey | K/DAL | 172088 |
+| Sean Tucker | RB/TB | 169416 |
+| Chimere Dike | WR/TEN | 163647 |
+| Brandon McManus | K/LAR | 139048 |
+| Ryan Flournoy | WR/DAL | 135304 |
+| Jordyn Tyson | WR/NO | 124832 |
+| Malachi Fields | WR/NYG | 122120 |
+| Alvin Kamara | RB/NO | 116568 |
+| Tampa Bay Buccaneers | DEF/TB | 112365 |
 
 
 ---
@@ -1689,7 +1689,17 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-_None since last run._
+| Player | Pos/Team | From | To |
+|---|---|---|---|
+| Quenton Nelson | OL/SEA | (unlisted) | Questionable |
+| Nehemiah Pritchett | CB/SEA | (unlisted) | Questionable |
+| Irvin Charles | WR/SEA | (unlisted) | Questionable |
+| Patrick O'Connell | LB/SEA | (unlisted) | Questionable |
+| Aireontae Ersery | OL/HOU | Questionable | Doubtful |
+| Emanuel Wilson | RB/SEA | (unlisted) | Questionable |
+| Ernest Jones IV | LB/SEA | (unlisted) | Questionable |
+| Jarran Reed | DT/SEA | Questionable | (cleared) |
+| Adam Butler | DT/LV | Questionable | (cleared) |
 
 **Full current report**
 
@@ -2159,7 +2169,7 @@ _None since last run._
 | Thomas Yassmin | TE/GB | IR | — | — |
 | Warren Brinson | DL/GB | IR | — | — |
 | Zach Bako-Bewele | OL/GB | IR | — | — |
-| Aireontae Ersery | OL/HOU | Questionable | — | — |
+| Aireontae Ersery | OL/HOU | Doubtful | — | — |
 | Ali Gaye | DE/HOU | IR | — | — |
 | Azeez Al-Shaair | LB/HOU | IR | — | — |
 | British Brooks | RB/HOU | IR | — | — |
@@ -2272,7 +2282,6 @@ _None since last run._
 | Puka Nacua | WR/LAR | IR | — | Nacua (knee) is expected to be sidelined 4-to-5 months after undergoing MCL surgery, which means he likely won't be able to return to action even if the Rams advance to the Super Bowl, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/puka-nacua-16790)) |
 | Terrance Ferguson | TE/LAR | IR | — | Ferguson (ankle) was expected to return for Sunday's game against Washington, but he's been ruled out after injuring his hamstring during Friday's practice, Cameron DaSilva of USA Today reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/terrance-ferguson-18497)) |
 | Tutu Atwell | WR/LAR | Questionable | — | — |
-| Adam Butler | DT/LV | Questionable | — | — |
 | Brennan Jackson | DE/LV | IR | — | — |
 | Brock Bowers | TE/LV | Questionable | — | Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury. ([link](https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury)) |
 | Chigozie Anusiem | CB/LV | IR | — | — |
@@ -2418,13 +2427,18 @@ _None since last run._
 | Chris Stoll | LS/SEA | IR | — | — |
 | Drew Lock | QB/SEA | IR | — | The Seahawks placed quarterback Drew Lock on injured reserve Tuesday due to an elbow injury that has had him on the injury list since Week 6. ([link](https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury)) |
 | Elijah Arroyo | TE/SEA | IR | — | — |
+| Emanuel Wilson | RB/SEA | Questionable | — | Wilson rushed 14 times for 87 yards and brought in his only target for 15 yards in the Seahawks' 36-10 win over the Cowboys on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/emanuel-wilson-17593)) |
+| Ernest Jones IV | LB/SEA | Questionable | — | — |
 | George Holani | RB/SEA | IR | — | Holani rushed 12 times for 42 yards in the Seahawks' 17-7 preseason loss to the Cowboys on Saturday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/george-holani-17968)) |
+| Irvin Charles | WR/SEA | Questionable | — | — |
 | Jacardia Wright | RB/SEA | Out | — | — |
 | Jadarian Price | RB/SEA | IR | — | Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice. ([link](https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl)) |
 | Jake Bobo | WR/SEA | IR | — | — |
-| Jarran Reed | DT/SEA | Questionable | — | — |
 | Julian Neal | DB/SEA | IR | — | — |
 | Mason Richman | OL/SEA | IR | — | — |
+| Nehemiah Pritchett | CB/SEA | Questionable | — | — |
+| Patrick O'Connell | LB/SEA | Questionable | — | — |
+| Quenton Nelson | OL/SEA | Questionable | — | — |
 | Robbie Ouzts | RB/SEA | IR | — | — |
 | Terrion Arnold | DB/SEA | NA | — | — |
 | Alfred Collins | DL/SF | IR | — | — |

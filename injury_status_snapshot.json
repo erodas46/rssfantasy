@@ -356,6 +356,13 @@
     "status": "Questionable",
     "team": "FA"
   },
+  "11230": {
+    "name": "Patrick O'Connell",
+    "pos": "LB",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
+  },
   "11238": {
     "name": "Jaxson Kirkland",
     "pos": "G",
@@ -439,6 +446,13 @@
     "since": "",
     "status": "Questionable",
     "team": "JAX"
+  },
+  "11435": {
+    "name": "Emanuel Wilson",
+    "pos": "RB",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
   },
   "11469": {
     "name": "Barry Wesley",
@@ -740,6 +754,13 @@
     "since": "",
     "status": "Questionable",
     "team": "PHI"
+  },
+  "11753": {
+    "name": "Nehemiah Pritchett",
+    "pos": "CB",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
   },
   "11757": {
     "name": "Edefuan Ulofoshio",
@@ -1326,7 +1347,7 @@
     "name": "Aireontae Ersery",
     "pos": "OL",
     "since": "",
-    "status": "Questionable",
+    "status": "Doubtful",
     "team": "HOU"
   },
   "12608": {
@@ -2778,13 +2799,6 @@
     "status": "Questionable",
     "team": "FA"
   },
-  "3220": {
-    "name": "Jarran Reed",
-    "pos": "DT",
-    "since": "",
-    "status": "Questionable",
-    "team": "SEA"
-  },
   "3221": {
     "name": "Nick Martin",
     "pos": "C",
@@ -2995,13 +3009,6 @@
     "status": "Sus",
     "team": "FA"
   },
-  "4415": {
-    "name": "Adam Butler",
-    "pos": "DT",
-    "since": "",
-    "status": "Questionable",
-    "team": "LV"
-  },
   "4427": {
     "name": "Kenny Moore II",
     "pos": "CB",
@@ -3120,6 +3127,13 @@
     "since": "",
     "status": "IR",
     "team": "NYG"
+  },
+  "4970": {
+    "name": "Quenton Nelson",
+    "pos": "OL",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
   },
   "4971": {
     "name": "Derwin James Jr.",
@@ -4731,6 +4745,13 @@
     "status": "IR",
     "team": "BUF"
   },
+  "7672": {
+    "name": "Ernest Jones IV",
+    "pos": "LB",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
+  },
   "7674": {
     "name": "Patrick Jones II",
     "pos": "DE",
@@ -5451,6 +5472,13 @@
     "since": "",
     "status": "Out",
     "team": "NE"
+  },
+  "8861": {
+    "name": "Irvin Charles",
+    "pos": "WR",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
   },
   "8903": {
     "name": "Greg Long",
