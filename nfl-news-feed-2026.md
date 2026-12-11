@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-11 03:56 UTC_ · 1537 items total · 1524/1537 matched to a player
+_Last updated: 2026-12-11 08:15 UTC_ · 1542 items total · 1529/1542 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-11 03:56 UTC_ · 1537 items total · 1524/1537 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Kirk Cousins | QB/LV | NEWS | — | Cousins completed 24 of 38 passes for 266 yards with no touchdowns and two interceptions and rushed twice for minus-1 yard in the Vikings' 10-9 win over the Patriots on Thursday. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kirk-cousins-8057)) | Rotowire |
+| 2026-12-10 | Jordan Addison | WR/MIN | NEWS | — | Addison brought in four of five targets for 60 yards and rushed once for no gain in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jordan-addison-16895)) | Rotowire |
+| 2026-12-10 | Romeo Doubs | WR/NE | NEWS | — | Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/romeo-doubs-16027)) | Rotowire |
+| 2026-12-10 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson brought in five of eight targets for 48 yards in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
+| 2026-12-10 | Tommy DeVito | QB/NE | NEWS | — | DeVito completed 16 of 33 passes for 163 yards with no touchdowns and two interceptions and rushed three times for three yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
 | 2026-12-10 | Denzel Boston | WR/CLE | INJURY | — | Boston (quad) remained limited at practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
 | 2026-12-10 | KC Concepcion | WR/CLE | INJURY | — | Concepcion (hamstring) remained limited at practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kc-concepcion-19242)) | Rotowire |
 | 2026-12-10 | Kyren Williams | RB/LAR | INJURY | — | Williams (toe) upgraded to limited practice participation Thursday, Adam Caplan of SiriusXM NFL Radio reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
@@ -96,6 +101,11 @@ _Last updated: 2026-12-11 03:56 UTC_ · 1537 items total · 1524/1537 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-10 | Kirk Cousins | QB/LV | NEWS | — | Cousins completed 24 of 38 passes for 266 yards with no touchdowns and two interceptions and rushed twice for minus-1 yard in the Vikings' 10-9 win over the Patriots on Thursday. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kirk-cousins-8057)) | Rotowire |
+| 2026-12-10 | Jordan Addison | WR/MIN | NEWS | — | Addison brought in four of five targets for 60 yards and rushed once for no gain in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jordan-addison-16895)) | Rotowire |
+| 2026-12-10 | Romeo Doubs | WR/NE | NEWS | — | Doubs brought in four of seven targets for 54 yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/romeo-doubs-16027)) | Rotowire |
+| 2026-12-10 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson brought in five of eight targets for 48 yards in the Vikings' 10-9 win over the Patriots on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
+| 2026-12-10 | Tommy DeVito | QB/NE | NEWS | — | DeVito completed 16 of 33 passes for 163 yards with no touchdowns and two interceptions and rushed three times for three yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
 | 2026-12-10 | Denzel Boston | WR/CLE | INJURY | — | Boston (quad) remained limited at practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
 | 2026-12-10 | KC Concepcion | WR/CLE | INJURY | — | Concepcion (hamstring) remained limited at practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kc-concepcion-19242)) | Rotowire |
 | 2026-12-10 | Kyren Williams | RB/LAR | INJURY | — | Williams (toe) upgraded to limited practice participation Thursday, Adam Caplan of SiriusXM NFL Radio reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
@@ -1644,41 +1654,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 389018 |
-| Cleveland Browns | DEF/CLE | 324289 |
-| Isiah Pacheco | RB/DET | 299200 |
-| Matt Gay | K/LV | 273735 |
-| Fernando Mendoza | QB/LV | 204992 |
-| Las Vegas Raiders | DEF/LV | 195576 |
-| Shedeur Sanders | QB/CLE | 175736 |
-| Pat Bryant | WR/DEN | 172800 |
-| Jordan Addison | WR/MIN | 159912 |
-| Darren Waller | TE/CAR | 154746 |
-| Audric Estime | RB/NO | 141531 |
-| Cairo Santos | K/CHI | 129052 |
-| Brenton Strange | TE/JAX | 127089 |
-| Omar Cooper Jr. | WR/NYJ | 122816 |
-| Justin Tucker | K/KC | 122460 |
+| Sione Vaki | RB/DET | 368599 |
+| Isiah Pacheco | RB/DET | 303680 |
+| Cleveland Browns | DEF/CLE | 302127 |
+| Matt Gay | K/LV | 261425 |
+| Fernando Mendoza | QB/LV | 197128 |
+| Las Vegas Raiders | DEF/LV | 187746 |
+| Shedeur Sanders | QB/CLE | 165344 |
+| Pat Bryant | WR/DEN | 156432 |
+| Darren Waller | TE/CAR | 150849 |
+| Jordan Addison | WR/MIN | 146529 |
+| Brenton Strange | TE/JAX | 133110 |
+| Audric Estime | RB/NO | 131109 |
+| Cairo Santos | K/CHI | 125867 |
+| Justin Tucker | K/KC | 119928 |
+| Omar Cooper Jr. | WR/NYJ | 118784 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| David Montgomery | RB/HOU | 254874 |
-| Devin Singletary | RB/NYG | 224352 |
-| Chris Rodriguez Jr. | RB/JAX | 205119 |
-| Washington Commanders | DEF/WAS | 184814 |
-| Sam Roush | TE/CHI | 176393 |
-| Brandon Aubrey | K/DAL | 152299 |
-| Chimere Dike | WR/TEN | 119736 |
-| Jadarian Price | RB/SEA | 107883 |
-| Sean Tucker | RB/TB | 97137 |
-| Ryan Flournoy | WR/DAL | 93200 |
-| Jordyn Tyson | WR/NO | 85128 |
-| Alvin Kamara | RB/NO | 82952 |
-| Emanuel Wilson | RB/SEA | 75924 |
-| Brandon McManus | K/LAR | 75256 |
-| Romeo Doubs | WR/NE | 74616 |
+| David Montgomery | RB/HOU | 232902 |
+| Devin Singletary | RB/NYG | 213390 |
+| Chris Rodriguez Jr. | RB/JAX | 190746 |
+| Washington Commanders | DEF/WAS | 175693 |
+| Sam Roush | TE/CHI | 164815 |
+| Brandon Aubrey | K/DAL | 147308 |
+| Chimere Dike | WR/TEN | 113634 |
+| Jadarian Price | RB/SEA | 102537 |
+| Sean Tucker | RB/TB | 90009 |
+| Ryan Flournoy | WR/DAL | 88352 |
+| Jordyn Tyson | WR/NO | 80976 |
+| Alvin Kamara | RB/NO | 78672 |
+| Emanuel Wilson | RB/SEA | 72144 |
+| Kyle Pitts Sr. | TE/ATL | 70665 |
+| Brandon McManus | K/LAR | 70312 |
 
 
 ---
@@ -1689,74 +1699,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Cameron Williams | OL/ATL | (unlisted) | Questionable |
-| Justin Skule | OT/TB | (unlisted) | Questionable |
-| Eric Gregory | DT/NE | (unlisted) | Out |
-| Devin Lloyd | LB/CAR | (unlisted) | Questionable |
-| JJ Pegues | DT/LV | (unlisted) | Questionable |
-| Jakobi Meyers | WR/JAX | (unlisted) | Questionable |
-| Gavin Bartholomew | TE/MIN | (unlisted) | Out |
-| Landon Dickerson | OL/PHI | (unlisted) | Questionable |
-| Tommy Tremble | TE/CAR | (unlisted) | Questionable |
-| Jarran Reed | DT/SEA | (unlisted) | Questionable |
-| Marcus Bryant | OL/NE | (unlisted) | Out |
-| Darnell Washington | TE/PIT | (unlisted) | Questionable |
-| Quintin Morris | TE/JAX | (unlisted) | Questionable |
-| Jakobe Thomas | DB/MIN | (unlisted) | Out |
-| Tyler Nubin | DB/NYG | (unlisted) | Questionable |
-| Teair Tart | DT/LAC | (unlisted) | Questionable |
-| Cor'Dale Flott | DB/TEN | (unlisted) | Questionable |
-| Emmanuel Forbes Jr. | CB/LAR | (unlisted) | Questionable |
-| Robert Tonyan | TE/PIT | (unlisted) | Questionable |
-| Max Brosmer | QB/MIN | (unlisted) | Out |
-| Kendal Daniels | LB/ATL | (unlisted) | Questionable |
-| Antonio Johnson | DB/JAX | (unlisted) | Questionable |
-| Feleipe Franks | TE/CAR | (unlisted) | Questionable |
-| Charles Omenihu | DE/WAS | (unlisted) | Questionable |
-| Omar Speights | LB/LAR | Doubtful | Questionable |
-| Dametrious Crownover | OT/NE | (unlisted) | Out |
-| Barion Brown | WR/NO | Doubtful | Out |
-| Kayden McDonald | DL/HOU | (unlisted) | Questionable |
-| Trent Brown | OL/HOU | Questionable | Doubtful |
-| Morgan Moses | OL/NE | (unlisted) | Questionable |
-| Kyle Williams | WR/NE | (unlisted) | Out |
-| Carson Wentz | QB/MIN | (unlisted) | Out |
-| Caleb Lomu | OT/NE | (unlisted) | Questionable |
-| Drew Ogletree | TE/IND | (unlisted) | Questionable |
-| Matthew Bergeron | OL/ATL | (unlisted) | Questionable |
-| Carlton Davis III | CB/NE | (unlisted) | Questionable |
-| Channing Canada | CB/NE | (unlisted) | Out |
-| Joe Bachie | LB/DET | (unlisted) | Questionable |
-| Calijah Kancey | DL/TB | Questionable | (cleared) |
-| Patrick O'Connell | LB/SEA | Questionable | (cleared) |
-| Kaevon Merriweather | DB/JAX | Questionable | (cleared) |
-| Jayden Daniels | QB/WAS | Questionable | (cleared) |
-| Jalyx Hunt | DL/PHI | Questionable | (cleared) |
-| Demetrius Knight Jr. | LB/CIN | Questionable | (cleared) |
-| Wyatt Milum | OL/JAX | Questionable | (cleared) |
-| Quincy Riley | CB/NO | Questionable | (cleared) |
-| Jermod McCoy | DB/LV | Questionable | (cleared) |
-| Vega Ioane | OG/BAL | Questionable | (cleared) |
-| Francis Mauigoa | OT/NYG | Questionable | (cleared) |
-| Lucas Patrick | G/WAS | Questionable | (cleared) |
-| Jordan Mailata | T/PHI | Questionable | (cleared) |
-| Coleman Shelton | OL/LAR | Questionable | (cleared) |
-| Tavierre Thomas | DB/NYG | Questionable | (cleared) |
-| David Edwards | OL/NO | Questionable | (cleared) |
-| Blake Cashman | LB/MIN | Questionable | (cleared) |
-| Joe Burrow | QB/CIN | Questionable | (cleared) |
-| Tee Higgins | WR/CIN | Questionable | (cleared) |
-| Terrell Burgess | DB/TEN | Questionable | (cleared) |
-| Jaylinn Hawkins | SS/BAL | Questionable | (cleared) |
-| Kam Curl | DB/LAR | Questionable | (cleared) |
-| Tutu Atwell | WR/LAR | Questionable | (cleared) |
-| Elijah Moore | WR/PHI | Questionable | (cleared) |
-| Sam Cosmi | OL/WAS | Questionable | (cleared) |
-| Jaylon Moore | OL/KC | Questionable | (cleared) |
-| Joshua Ezeudu | OL/KC | Questionable | (cleared) |
-| Brenton Strange | TE/JAX | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
