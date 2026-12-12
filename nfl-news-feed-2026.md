@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-12 08:29 UTC_ · 1547 items total · 1534/1547 matched to a player
+_Last updated: 2026-12-12 14:01 UTC_ · 1547 items total · 1534/1547 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -1651,41 +1651,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 363112 |
-| Dylan Sampson | RB/CLE | 265310 |
-| Sione Vaki | RB/DET | 127267 |
-| Isiah Pacheco | RB/DET | 98792 |
-| Brenton Strange | TE/JAX | 72495 |
-| Cleveland Browns | DEF/CLE | 66815 |
-| Jaylen Wright | RB/MIA | 64644 |
-| Fernando Mendoza | QB/LV | 52912 |
-| Matt Gay | K/LV | 51140 |
-| Omar Cooper Jr. | WR/NYJ | 49472 |
-| Las Vegas Raiders | DEF/LV | 47166 |
-| Shedeur Sanders | QB/CLE | 45936 |
-| Audric Estime | RB/NO | 42132 |
-| Pat Bryant | WR/DEN | 40224 |
-| Konata Mumpfield | WR/LAR | 36198 |
+| Raheim Sanders | RB/CLE | 414656 |
+| Dylan Sampson | RB/CLE | 278255 |
+| Sione Vaki | RB/DET | 115332 |
+| Isiah Pacheco | RB/DET | 79376 |
+| Brenton Strange | TE/JAX | 68553 |
+| Jaylen Wright | RB/MIA | 66872 |
+| Cleveland Browns | DEF/CLE | 60284 |
+| Fernando Mendoza | QB/LV | 48584 |
+| Omar Cooper Jr. | WR/NYJ | 46264 |
+| Matt Gay | K/LV | 46235 |
+| Las Vegas Raiders | DEF/LV | 42840 |
+| Shedeur Sanders | QB/CLE | 41544 |
+| Audric Estime | RB/NO | 38274 |
+| Pat Bryant | WR/DEN | 36600 |
+| Konata Mumpfield | WR/LAR | 33471 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Devin Singletary | RB/NYG | 134676 |
-| Chris Rodriguez Jr. | RB/JAX | 85581 |
-| David Montgomery | RB/HOU | 61686 |
-| Sam Roush | TE/CHI | 58737 |
-| Washington Commanders | DEF/WAS | 40656 |
-| Emanuel Wilson | RB/SEA | 37899 |
-| Sean Tucker | RB/TB | 37773 |
-| Sione Vaki | RB/DET | 37506 |
-| Jordyn Tyson | WR/NO | 37408 |
-| Darren Waller | TE/CAR | 34272 |
-| Chimere Dike | WR/TEN | 32751 |
-| Kyle Pitts Sr. | TE/ATL | 30702 |
-| Brandon Aubrey | K/DAL | 29897 |
-| Isiah Pacheco | RB/DET | 29752 |
-| Jadarian Price | RB/SEA | 29034 |
+| Devin Singletary | RB/NYG | 136575 |
+| Chris Rodriguez Jr. | RB/JAX | 82719 |
+| David Montgomery | RB/HOU | 55668 |
+| Sam Roush | TE/CHI | 55559 |
+| Sione Vaki | RB/DET | 38087 |
+| Sean Tucker | RB/TB | 37224 |
+| Emanuel Wilson | RB/SEA | 36774 |
+| Washington Commanders | DEF/WAS | 36505 |
+| Jordyn Tyson | WR/NO | 35880 |
+| Darren Waller | TE/CAR | 34020 |
+| Isiah Pacheco | RB/DET | 30584 |
+| Chimere Dike | WR/TEN | 30501 |
+| Kyle Pitts Sr. | TE/ATL | 29085 |
+| Malachi Fields | WR/NYG | 28010 |
+| Justice Hill | RB/BAL | 27540 |
 
 
 ---
@@ -1696,7 +1696,9 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-_None since last run._
+| Player | Pos/Team | From | To |
+|---|---|---|---|
+| Colton Hood | DB/NYG | Questionable | (cleared) |
 
 **Full current report**
 
@@ -2333,7 +2335,6 @@ _None since last run._
 | Calvin Austin III | WR/NYG | IR | — | — |
 | Charlie Jones | WR/NYG | Out | — | — |
 | Chauncey Golston | DE/NYG | IR | — | — |
-| Colton Hood | DB/NYG | Questionable | — | — |
 | Greg Newsome II | CB/NYG | IR | — | — |
 | Gunner Olszewski | WR/NYG | IR | — | — |
 | Jarrick Bernard-Converse | CB/NYG | IR | — | — |
