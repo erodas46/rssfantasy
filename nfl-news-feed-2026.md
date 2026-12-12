@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-12 03:47 UTC_ · 1547 items total · 1534/1547 matched to a player
+_Last updated: 2026-12-12 08:29 UTC_ · 1547 items total · 1534/1547 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -1651,41 +1651,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 294632 |
-| Dylan Sampson | RB/CLE | 248095 |
-| Sione Vaki | RB/DET | 149618 |
-| Isiah Pacheco | RB/DET | 125184 |
-| Cleveland Browns | DEF/CLE | 81858 |
-| Brenton Strange | TE/JAX | 81648 |
-| Matt Gay | K/LV | 63355 |
-| Fernando Mendoza | QB/LV | 62872 |
-| Jaylen Wright | RB/MIA | 62670 |
-| Las Vegas Raiders | DEF/LV | 57462 |
-| Omar Cooper Jr. | WR/NYJ | 56040 |
-| Shedeur Sanders | QB/CLE | 54688 |
-| Audric Estime | RB/NO | 49782 |
-| Pat Bryant | WR/DEN | 48584 |
-| Darren Waller | TE/CAR | 44694 |
+| Raheim Sanders | RB/CLE | 363112 |
+| Dylan Sampson | RB/CLE | 265310 |
+| Sione Vaki | RB/DET | 127267 |
+| Isiah Pacheco | RB/DET | 98792 |
+| Brenton Strange | TE/JAX | 72495 |
+| Cleveland Browns | DEF/CLE | 66815 |
+| Jaylen Wright | RB/MIA | 64644 |
+| Fernando Mendoza | QB/LV | 52912 |
+| Matt Gay | K/LV | 51140 |
+| Omar Cooper Jr. | WR/NYJ | 49472 |
+| Las Vegas Raiders | DEF/LV | 47166 |
+| Shedeur Sanders | QB/CLE | 45936 |
+| Audric Estime | RB/NO | 42132 |
+| Pat Bryant | WR/DEN | 40224 |
+| Konata Mumpfield | WR/LAR | 36198 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Devin Singletary | RB/NYG | 136161 |
-| Chris Rodriguez Jr. | RB/JAX | 90684 |
-| David Montgomery | RB/HOU | 73548 |
-| Sam Roush | TE/CHI | 65520 |
-| Washington Commanders | DEF/WAS | 48762 |
-| Jordyn Tyson | WR/NO | 41096 |
-| Emanuel Wilson | RB/SEA | 40491 |
-| Sean Tucker | RB/TB | 40212 |
-| Chimere Dike | WR/TEN | 37971 |
-| Sione Vaki | RB/DET | 36428 |
-| Brandon Aubrey | K/DAL | 36372 |
-| Darren Waller | TE/CAR | 34956 |
-| Kyle Pitts Sr. | TE/ATL | 33943 |
-| Jadarian Price | RB/SEA | 33480 |
-| Ryan Flournoy | WR/DAL | 31400 |
+| Devin Singletary | RB/NYG | 134676 |
+| Chris Rodriguez Jr. | RB/JAX | 85581 |
+| David Montgomery | RB/HOU | 61686 |
+| Sam Roush | TE/CHI | 58737 |
+| Washington Commanders | DEF/WAS | 40656 |
+| Emanuel Wilson | RB/SEA | 37899 |
+| Sean Tucker | RB/TB | 37773 |
+| Sione Vaki | RB/DET | 37506 |
+| Jordyn Tyson | WR/NO | 37408 |
+| Darren Waller | TE/CAR | 34272 |
+| Chimere Dike | WR/TEN | 32751 |
+| Kyle Pitts Sr. | TE/ATL | 30702 |
+| Brandon Aubrey | K/DAL | 29897 |
+| Isiah Pacheco | RB/DET | 29752 |
+| Jadarian Price | RB/SEA | 29034 |
 
 
 ---
@@ -1696,125 +1696,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Kayshon Boutte | WR/HOU | Questionable | Out |
-| Tyler Lacy | DE/DET | Questionable | Out |
-| Truman Jones | DE/TEN | Questionable | Out |
-| Justin Skule | OT/TB | Questionable | Out |
-| Charlie Jones | WR/NYG | (unlisted) | Out |
-| Micah Robinson | CB/TEN | (unlisted) | Questionable |
-| Kimani Vidal | RB/LAC | Doubtful | Out |
-| Sean Rhyan | OL/GB | (unlisted) | Questionable |
-| Omarr Norman-Lott | DT/KC | Questionable | Out |
-| Vega Ioane | OG/BAL | (unlisted) | Questionable |
-| Will Mallory | TE/IND | Questionable | Out |
-| Taylor Rapp | DB/DEN | (unlisted) | Questionable |
-| Josh Wallace | DB/LAR | (unlisted) | Doubtful |
-| Nehemiah Pritchett | CB/SEA | Questionable | Out |
-| Patrick Jones II | DE/CAR | Questionable | Out |
-| Blake Freeland | OL/NYJ | Questionable | Out |
-| Trey Hendrickson | DE/BAL | Questionable | Out |
-| JJ Pegues | DT/LV | Questionable | Out |
-| Luke McCaffrey | WR/WAS | Questionable | Out |
-| Dan Moore Jr. | OT/TEN | Questionable | Out |
-| Billy Bowman Jr. | DB/ATL | Questionable | Out |
-| Jarran Reed | DT/SEA | Questionable | Doubtful |
-| Michael Dickson | P/SEA | (unlisted) | Questionable |
-| Martin Emerson Jr. | DB/NO | Questionable | Out |
-| Jake Hansen | LB/HOU | Questionable | Out |
-| Seth McLaughlin | OL/DET | (unlisted) | Questionable |
-| Carl Granderson | DE/NO | (unlisted) | Questionable |
-| CJ Donaldson | RB/NO | Questionable | IR |
-| Dallas Goedert | TE/PHI | Questionable | Out |
-| Ollie Gordon II | RB/MIA | Questionable | Doubtful |
-| Abraham Lucas | OL/SEA | Questionable | Out |
-| Greg Rousseau | DE/BUF | Questionable | Out |
-| Austin Jackson | T/MIA | Questionable | Doubtful |
-| Charles Omenihu | DE/WAS | Questionable | Out |
-| Omar Speights | LB/LAR | Questionable | Out |
-| Quinshon Judkins | RB/CLE | Questionable | Out |
-| Arden Key | DE/IND | Questionable | Out |
-| Riq Woolen | DB/PHI | Questionable | Out |
-| LaCale London | DT/ATL | Questionable | Out |
-| Aireontae Ersery | OL/HOU | Doubtful | Out |
-| Darrell Luter Jr. | CB/LV | Questionable | Out |
-| Daiyan Henley | LB/LAC | Questionable | Out |
-| Trent Brown | OL/HOU | Doubtful | Out |
-| Rashod Bateman | WR/BAL | Questionable | Doubtful |
-| Josh Blackwell | CB/CHI | Out | IR |
-| Dennis Gardeck | LB/JAX | (unlisted) | Questionable |
-| Kelee Ringo | DB/PHI | Questionable | Out |
-| Jeremiah Trotter Jr. | LB/PHI | Questionable | Out |
-| Skyy Moore | WR/GB | Questionable | Out |
-| Jared Wayne | WR/MIA | Questionable | Out |
-| Antoine Winfield Jr. | DB/TB | Questionable | Out |
-| Jonathan Jones | DB/PHI | Questionable | Out |
-| Beaux Collins | WR/ATL | Questionable | Out |
-| Joe Bachie | LB/DET | Questionable | Out |
-| Cameron Mitchell | DB/IND | IR | Questionable |
-| Derius Davis | WR/LAC | Questionable | (cleared) |
-| Emmanuel Forbes Jr. | CB/LAR | Questionable | (cleared) |
-| Lukas Van Ness | DL/GB | Questionable | (cleared) |
-| JuJu Brents | DB/MIA | Questionable | (cleared) |
-| Matthew Bergeron | OL/ATL | Questionable | (cleared) |
-| Byron Young | DL/PHI | Questionable | (cleared) |
-| DeMarcco Hellams | DB/ATL | Questionable | (cleared) |
-| Nikko Remigio | WR/HOU | Questionable | (cleared) |
-| Emanuel Wilson | RB/SEA | Questionable | (cleared) |
-| Malachi Corley | WR/CLE | Questionable | (cleared) |
-| Malik Nabers | WR/NYG | Questionable | (cleared) |
-| Quinyon Mitchell | CB/PHI | Questionable | (cleared) |
-| Tyler Nubin | DB/NYG | Questionable | (cleared) |
-| Cam Skattebo | RB/NYG | Questionable | (cleared) |
-| Matthew Golden | WR/GB | Questionable | (cleared) |
-| Harold Fannin Jr. | TE/CLE | Questionable | (cleared) |
-| Jihaad Campbell | LB/PHI | Questionable | (cleared) |
-| Mason Graham | DL/CLE | Questionable | (cleared) |
-| Abdul Carter | DL/NYG | Questionable | (cleared) |
-| Drew Kendall | C/PHI | Questionable | (cleared) |
-| Jackson Woodard | LB/MIA | Questionable | (cleared) |
-| KC Concepcion Jr. | WR/CLE | Questionable | (cleared) |
-| Zachariah Branch | WR/ATL | Questionable | (cleared) |
-| Denzel Boston | WR/CLE | Questionable | (cleared) |
-| Kayden McDonald | DL/HOU | Questionable | (cleared) |
-| Kendal Daniels | LB/ATL | Questionable | (cleared) |
-| Logan Taylor | G/LAC | Questionable | (cleared) |
-| Toriano Pride Jr. | CB/CLE | Questionable | (cleared) |
-| Bud Dupree | LB/LAC | Questionable | (cleared) |
-| Danielle Hunter | DE/HOU | Questionable | (cleared) |
-| David Njoku | TE/LAC | Questionable | (cleared) |
-| Derek Barnett | DE/CLE | Questionable | (cleared) |
-| Jermaine Eluemunor | OL/NYG | Questionable | (cleared) |
-| Harrison Phillips | DT/NYJ | Questionable | (cleared) |
-| Siran Neal | CB/SF | Questionable | (cleared) |
-| Frankie Luvu | LB/WAS | Questionable | (cleared) |
-| Elgton Jenkins | G/CLE | Questionable | (cleared) |
-| Tytus Howard | OL/CLE | Questionable | (cleared) |
-| Maxx Crosby | DE/LV | Questionable | (cleared) |
-| Quincy Williams | LB/CLE | Questionable | (cleared) |
-| Marcus Epps | DB/PHI | Questionable | (cleared) |
-| Jerry Jeudy | WR/CLE | Questionable | (cleared) |
-| Nnamdi Madubuike | DT/BAL | Questionable | (cleared) |
-| Amik Robertson | CB/WAS | Questionable | (cleared) |
-| Damien Lewis | G/CAR | Questionable | (cleared) |
-| Willie Gay Jr. | LB/MIA | Questionable | (cleared) |
-| Robert Hunt | OL/CAR | Questionable | (cleared) |
-| Teair Tart | DT/LAC | Questionable | (cleared) |
-| DeVonta Smith | WR/PHI | Questionable | (cleared) |
-| Mac Jones | QB/SF | Questionable | (cleared) |
-| Micah Parsons | LB/GB | Questionable | (cleared) |
-| Landon Dickerson | OL/PHI | Questionable | (cleared) |
-| Ernest Jones IV | LB/SEA | Questionable | (cleared) |
-| Tommy Tremble | TE/CAR | Questionable | (cleared) |
-| Zayne Anderson | DB/MIA | Questionable | (cleared) |
-| Jahan Dotson | WR/ATL | Questionable | (cleared) |
-| Kyren Williams | RB/LAR | Questionable | (cleared) |
-| Christian Watson | WR/GB | Questionable | (cleared) |
-| Cor'Dale Flott | DB/TEN | Questionable | (cleared) |
-| Devin Lloyd | LB/CAR | Questionable | (cleared) |
-| Irvin Charles | WR/SEA | Questionable | (cleared) |
-| Darnell Washington | TE/PIT | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
