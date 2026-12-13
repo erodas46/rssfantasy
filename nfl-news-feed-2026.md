@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-13 06:39 UTC_ · 1558 items total · 1545/1558 matched to a player
+_Last updated: 2026-12-13 12:14 UTC_ · 1563 items total · 1550/1563 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-13 06:39 UTC_ · 1558 items total · 1545/1558 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Brock Bowers | TE/LV | NEWS | — | Bowers (ankle) "is expected to make his return and play" Sunday against the Chargers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) | Rotowire |
+| 2026-12-13 | Myles Garrett | DE/LAR | INJURY | — | Garrett (hamstring/knee) is expected to play Sunday against the 49ers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/myles-garrett-11914)) | Rotowire |
+| 2026-12-13 | Mike Evans | WR/SF | NEWS | 🔥 Schefter | The 49ers are expecting Evans (Achilles) to play Sunday against the Rams, but he'll be tested pregame to make sure, per Adam Schefter of ESPN. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) | Rotowire |
+| 2026-12-13 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger/ankle) is "good to go" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-13 | Deebo Samuel | WR/SF | NEWS | 🔥 Schefter | The 49ers are expecting Samuel (shoulder) to play Sunday against the Rams, per Adam Schefter of ESPN, but the wideout is slated to be tested pregame to make sure. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
 | 2026-12-13 | Parker Washington | WR/JAX | INJURY | — | Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff. ([link](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)) | ESPN |
 | 2026-12-12 | Dallas Cowboys | DEF/DAL | TRANSACTION | — | The Cowboys cheerleaders began wearing the uniforms as early as 2012. ([link](https://www.espn.com/nfl/story/_/id/50754368/dallas-cowboys-cheerleaders-christmas-uniforms-trademark)) | ESPN |
 | 2026-12-12 | Zach Line | FB/ | TRANSACTION | — | Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team. ([link](https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects)) | ESPN |
@@ -93,6 +98,11 @@ _Last updated: 2026-12-13 06:39 UTC_ · 1558 items total · 1545/1558 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Brock Bowers | TE/LV | NEWS | — | Bowers (ankle) "is expected to make his return and play" Sunday against the Chargers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) | Rotowire |
+| 2026-12-13 | Myles Garrett | DE/LAR | INJURY | — | Garrett (hamstring/knee) is expected to play Sunday against the 49ers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/myles-garrett-11914)) | Rotowire |
+| 2026-12-13 | Mike Evans | WR/SF | NEWS | 🔥 Schefter | The 49ers are expecting Evans (Achilles) to play Sunday against the Rams, but he'll be tested pregame to make sure, per Adam Schefter of ESPN. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) | Rotowire |
+| 2026-12-13 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger/ankle) is "good to go" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-13 | Deebo Samuel | WR/SF | NEWS | 🔥 Schefter | The 49ers are expecting Samuel (shoulder) to play Sunday against the Rams, per Adam Schefter of ESPN, but the wideout is slated to be tested pregame to make sure. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
 | 2026-12-13 | Parker Washington | WR/JAX | INJURY | — | Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff. ([link](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)) | ESPN |
 | 2026-12-12 | Dallas Cowboys | DEF/DAL | TRANSACTION | — | The Cowboys cheerleaders began wearing the uniforms as early as 2012. ([link](https://www.espn.com/nfl/story/_/id/50754368/dallas-cowboys-cheerleaders-christmas-uniforms-trademark)) | ESPN |
 | 2026-12-12 | Zach Line | FB/ | TRANSACTION | — | Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team. ([link](https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects)) | ESPN |
@@ -1662,41 +1672,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 513824 |
-| Dylan Sampson | RB/CLE | 208720 |
-| Brenton Strange | TE/JAX | 87597 |
-| Isiah Pacheco | RB/DET | 69856 |
-| Cleveland Browns | DEF/CLE | 55181 |
-| Sione Vaki | RB/DET | 52227 |
-| Fernando Mendoza | QB/LV | 45120 |
-| Matt Gay | K/LV | 42155 |
-| Las Vegas Raiders | DEF/LV | 41070 |
-| Omar Cooper Jr. | WR/NYJ | 40936 |
-| Konata Mumpfield | WR/LAR | 36963 |
-| Shedeur Sanders | QB/CLE | 36952 |
-| Tre Tucker | WR/LV | 36096 |
-| Jaylen Wright | RB/MIA | 35852 |
-| Cade Otton | TE/TB | 35556 |
+| Raheim Sanders | RB/CLE | 540904 |
+| Dylan Sampson | RB/CLE | 218155 |
+| Brenton Strange | TE/JAX | 96705 |
+| Isiah Pacheco | RB/DET | 81640 |
+| Cleveland Browns | DEF/CLE | 60487 |
+| Sione Vaki | RB/DET | 58772 |
+| Fernando Mendoza | QB/LV | 49560 |
+| Matt Gay | K/LV | 46320 |
+| Las Vegas Raiders | DEF/LV | 46086 |
+| Omar Cooper Jr. | WR/NYJ | 43144 |
+| Cade Otton | TE/TB | 41664 |
+| Konata Mumpfield | WR/LAR | 40707 |
+| Shedeur Sanders | QB/CLE | 39888 |
+| Tre Tucker | WR/LV | 39744 |
+| Jaylen Wright | RB/MIA | 36602 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Devin Singletary | RB/NYG | 131463 |
-| Chris Rodriguez Jr. | RB/JAX | 75654 |
-| Sam Roush | TE/CHI | 54026 |
-| Isiah Pacheco | RB/DET | 51776 |
-| David Montgomery | RB/HOU | 46110 |
-| Darren Waller | TE/CAR | 41184 |
-| Sione Vaki | RB/DET | 38661 |
-| Sean Tucker | RB/TB | 35811 |
-| Washington Commanders | DEF/WAS | 35637 |
-| Tank Bigsby | RB/PHI | 32760 |
-| Kyle Pitts Sr. | TE/ATL | 31556 |
-| Jordyn Tyson | WR/NO | 30336 |
-| Emanuel Wilson | RB/SEA | 29907 |
-| Malachi Fields | WR/NYG | 28785 |
-| Chimere Dike | WR/TEN | 28224 |
+| Devin Singletary | RB/NYG | 141921 |
+| Chris Rodriguez Jr. | RB/JAX | 81936 |
+| Sam Roush | TE/CHI | 59864 |
+| Isiah Pacheco | RB/DET | 59304 |
+| David Montgomery | RB/HOU | 50124 |
+| Darren Waller | TE/CAR | 46503 |
+| Sione Vaki | RB/DET | 42938 |
+| Washington Commanders | DEF/WAS | 40425 |
+| Tank Bigsby | RB/PHI | 39872 |
+| Sean Tucker | RB/TB | 38988 |
+| Kyle Pitts Sr. | TE/ATL | 35308 |
+| Jordyn Tyson | WR/NO | 33384 |
+| Emanuel Wilson | RB/SEA | 32877 |
+| Malachi Fields | WR/NYG | 31530 |
+| Chimere Dike | WR/TEN | 30798 |
 
 
 ---
@@ -2151,7 +2161,7 @@ _None since last run._
 | Jayden Reed | WR/GB | IR | — | The Packers are expected to place Reed (neck) on injured reserve Wednesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jayden-reed-16977)) |
 | Johnathan Baldwin II | DB/GB | IR | — | — |
 | Jonathan Ford | DL/GB | Questionable | — | — |
-| Josh Jacobs | RB/GB | Questionable | — | Jacobs (finger) was spotted going through individual drills Thursday, while testing his grip on the football ahead of Sunday's game against the Saints, Ryan Wood of USA Today reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) |
+| Josh Jacobs | RB/GB | Questionable | — | Jacobs (finger/ankle) is "good to go" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) |
 | Josh Whyle | TE/GB | IR | — | — |
 | Luke Musgrave | TE/GB | PUP | — | — |
 | Sean Rhyan | OL/GB | Questionable | — | — |
@@ -2252,13 +2262,13 @@ _None since last run._
 | Josh Wallace | DB/LAR | Doubtful | — | — |
 | Keir Thomas | DE/LAR | Questionable | — | — |
 | Matthew Caldwell | QB/LAR | IR | — | — |
-| Myles Garrett | DE/LAR | Questionable | — | Head coach Sean McVay told reporters Tuesday that Garrett (knee) will not return to practice this week and will not play against the Cardinals on Sunday, Cameron DaSilva of USA Today reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/myles-garrett-11914)) |
+| Myles Garrett | DE/LAR | Questionable | — | Garrett (hamstring/knee) is expected to play Sunday against the 49ers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/myles-garrett-11914)) |
 | Omar Speights | LB/LAR | Out | — | — |
 | Poona Ford | DT/LAR | IR | — | — |
 | Puka Nacua | WR/LAR | IR | — | Nacua (knee) is expected to be sidelined 4-to-5 months after undergoing MCL surgery, which means he likely won't be able to return to action even if the Rams advance to the Super Bowl, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/puka-nacua-16790)) |
 | Terrance Ferguson | TE/LAR | IR | — | Ferguson (ankle) was expected to return for Sunday's game against Washington, but he's been ruled out after injuring his hamstring during Friday's practice, Cameron DaSilva of USA Today reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/terrance-ferguson-18497)) |
 | Brennan Jackson | DE/LV | IR | — | — |
-| Brock Bowers | TE/LV | Questionable | — | Raiders tight end Brock Bowers is expected to play Sunday against the Chargers despite being a limited participant in practice Wednesday because of an ankle injury. ([link](https://www.espn.com/nfl/story/_/id/50735695/raiders-brock-bowers-expected-play-vs-chargers-missing-games-ankle-injury)) |
+| Brock Bowers | TE/LV | Questionable | — | Bowers (ankle) "is expected to make his return and play" Sunday against the Chargers, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) |
 | Chigozie Anusiem | CB/LV | IR | — | — |
 | Darrell Luter Jr. | CB/LV | Out | — | — |
 | JJ Pegues | DT/LV | Out | — | — |
@@ -2418,7 +2428,7 @@ _None since last run._
 | Jake Tonges | TE/SF | IR | — | — |
 | Malik Mustapha | DB/SF | IR | — | — |
 | Mikail Kamara | DE/SF | IR | — | — |
-| Mike Evans | WR/SF | Questionable | — | Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) |
+| Mike Evans | WR/SF | Questionable | — | The 49ers are expecting Evans (Achilles) to play Sunday against the Rams, but he'll be tested pregame to make sure, per Adam Schefter of ESPN. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) |
 | Nick Martin | LB/SF | IR | — | — |
 | Nick Zakelj | OL/SF | IR | — | — |
 | Ricky Pearsall | WR/SF | IR | — | Pearsall (knee) is one of the few prominent athletes to have surgery on an isolated PCL injury, making it difficult to set expectations for rehab length or a potential return to pre-injury form, Eric Branch of the San Francisco Chronicle reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/ricky-pearsall-17761)) |
