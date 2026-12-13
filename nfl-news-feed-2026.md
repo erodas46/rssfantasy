@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-13 02:25 UTC_ · 1552 items total · 1539/1552 matched to a player
+_Last updated: 2026-12-13 06:39 UTC_ · 1558 items total · 1545/1558 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,12 @@ _Last updated: 2026-12-13 02:25 UTC_ · 1552 items total · 1539/1552 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Parker Washington | WR/JAX | INJURY | — | Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff. ([link](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)) | ESPN |
+| 2026-12-12 | Dallas Cowboys | DEF/DAL | TRANSACTION | — | The Cowboys cheerleaders began wearing the uniforms as early as 2012. ([link](https://www.espn.com/nfl/story/_/id/50754368/dallas-cowboys-cheerleaders-christmas-uniforms-trademark)) | ESPN |
+| 2026-12-12 | Zach Line | FB/ | TRANSACTION | — | Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team. ([link](https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects)) | ESPN |
+| 2026-12-12 | Greg Rousseau | DE/BUF | INJURY | — | Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury. ([link](https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers)) | ESPN |
+| 2026-12-12 | Isiah Pacheco | RB/DET | INJURY | — | Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL. ([link](https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir)) | ESPN |
+| 2026-12-12 | Parker Washington | WR/JAX | INJURY | — | Jaguars WR Parker Washington will not play Monday night because of a shoulder injury, while new RB acquisition J.K. Dobbins will see action vs. the Steelers. ([link](https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play)) | ESPN |
 | 2026-12-12 | Mike Evans | WR/SF | NEWS | — | Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) | Rotowire |
 | 2026-12-12 | Deebo Samuel | WR/SF | NEWS | — | Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
 | 2026-12-12 | Jakobi Meyers | WR/JAX | NEWS | — | Meyers (ankle) doesn't have a designation for Monday's contest against the Bears, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jakobi-meyers-13517)) | Rotowire |
@@ -87,6 +93,12 @@ _Last updated: 2026-12-13 02:25 UTC_ · 1552 items total · 1539/1552 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | Parker Washington | WR/JAX | INJURY | — | Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff. ([link](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)) | ESPN |
+| 2026-12-12 | Dallas Cowboys | DEF/DAL | TRANSACTION | — | The Cowboys cheerleaders began wearing the uniforms as early as 2012. ([link](https://www.espn.com/nfl/story/_/id/50754368/dallas-cowboys-cheerleaders-christmas-uniforms-trademark)) | ESPN |
+| 2026-12-12 | Zach Line | FB/ | TRANSACTION | — | Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team. ([link](https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects)) | ESPN |
+| 2026-12-12 | Greg Rousseau | DE/BUF | INJURY | — | Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury. ([link](https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers)) | ESPN |
+| 2026-12-12 | Isiah Pacheco | RB/DET | INJURY | — | Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL. ([link](https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir)) | ESPN |
+| 2026-12-12 | Parker Washington | WR/JAX | INJURY | — | Jaguars WR Parker Washington will not play Monday night because of a shoulder injury, while new RB acquisition J.K. Dobbins will see action vs. the Steelers. ([link](https://www.espn.com/nfl/story/_/id/50763453/jaguars-rule-parker-washington-jk-dobbins-play)) | ESPN |
 | 2026-12-12 | Mike Evans | WR/SF | NEWS | — | Evans (Achilles) is likely to play Sunday against the Rams, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) | Rotowire |
 | 2026-12-12 | Deebo Samuel | WR/SF | NEWS | — | Samuel (shoulder) is likely to play Sunday versus the Rams, Matt Zenitz of CBS Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
 | 2026-12-12 | Jakobi Meyers | WR/JAX | NEWS | — | Meyers (ankle) doesn't have a designation for Monday's contest against the Bears, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jakobi-meyers-13517)) | Rotowire |
@@ -1650,41 +1662,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 529984 |
-| Dylan Sampson | RB/CLE | 212290 |
-| Brenton Strange | TE/JAX | 79191 |
-| Isiah Pacheco | RB/DET | 58328 |
-| Sione Vaki | RB/DET | 56756 |
-| Cleveland Browns | DEF/CLE | 52164 |
-| Fernando Mendoza | QB/LV | 43168 |
-| Omar Cooper Jr. | WR/NYJ | 41024 |
-| Matt Gay | K/LV | 39385 |
-| Las Vegas Raiders | DEF/LV | 37698 |
-| Jaylen Wright | RB/MIA | 36754 |
-| Shedeur Sanders | QB/CLE | 35256 |
-| Konata Mumpfield | WR/LAR | 33786 |
-| Tre Tucker | WR/LV | 32994 |
-| Pat Bryant | WR/DEN | 31608 |
+| Raheim Sanders | RB/CLE | 513824 |
+| Dylan Sampson | RB/CLE | 208720 |
+| Brenton Strange | TE/JAX | 87597 |
+| Isiah Pacheco | RB/DET | 69856 |
+| Cleveland Browns | DEF/CLE | 55181 |
+| Sione Vaki | RB/DET | 52227 |
+| Fernando Mendoza | QB/LV | 45120 |
+| Matt Gay | K/LV | 42155 |
+| Las Vegas Raiders | DEF/LV | 41070 |
+| Omar Cooper Jr. | WR/NYJ | 40936 |
+| Konata Mumpfield | WR/LAR | 36963 |
+| Shedeur Sanders | QB/CLE | 36952 |
+| Tre Tucker | WR/LV | 36096 |
+| Jaylen Wright | RB/MIA | 35852 |
+| Cade Otton | TE/TB | 35556 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Devin Singletary | RB/NYG | 129330 |
-| Chris Rodriguez Jr. | RB/JAX | 74088 |
-| Sam Roush | TE/CHI | 50421 |
-| David Montgomery | RB/HOU | 44688 |
-| Isiah Pacheco | RB/DET | 44208 |
-| Darren Waller | TE/CAR | 37710 |
-| Sione Vaki | RB/DET | 34685 |
-| Sean Tucker | RB/TB | 34605 |
-| Washington Commanders | DEF/WAS | 32515 |
-| Jordyn Tyson | WR/NO | 29304 |
-| Kyle Pitts Sr. | TE/ATL | 29295 |
-| Emanuel Wilson | RB/SEA | 28548 |
-| Malachi Fields | WR/NYG | 27110 |
-| Chimere Dike | WR/TEN | 26793 |
-| Tank Bigsby | RB/PHI | 24374 |
+| Devin Singletary | RB/NYG | 131463 |
+| Chris Rodriguez Jr. | RB/JAX | 75654 |
+| Sam Roush | TE/CHI | 54026 |
+| Isiah Pacheco | RB/DET | 51776 |
+| David Montgomery | RB/HOU | 46110 |
+| Darren Waller | TE/CAR | 41184 |
+| Sione Vaki | RB/DET | 38661 |
+| Sean Tucker | RB/TB | 35811 |
+| Washington Commanders | DEF/WAS | 35637 |
+| Tank Bigsby | RB/PHI | 32760 |
+| Kyle Pitts Sr. | TE/ATL | 31556 |
+| Jordyn Tyson | WR/NO | 30336 |
+| Emanuel Wilson | RB/SEA | 29907 |
+| Malachi Fields | WR/NYG | 28785 |
+| Chimere Dike | WR/TEN | 28224 |
 
 
 ---
@@ -1695,30 +1707,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Parker Washington | WR/JAX | Questionable | Out |
-| Jack Sawyer | DL/PIT | Questionable | Out |
-| Eyioma Uwazurike | DL/DEN | IR | Questionable |
-| Penei Sewell | T/DET | Out | IR |
-| Isiah Pacheco | RB/DET | IR | Questionable |
-| Samson Ebukam | DE/ATL | IR | Questionable |
-| Jonathan Ford | DL/GB | IR | Questionable |
-| Luke McCaffrey | WR/WAS | Out | IR |
-| Seth McGowan | RB/IND | Questionable | Out |
-| DeAndre Carter | WR/DET | (unlisted) | Questionable |
-| Brandin Echols | CB/PIT | Questionable | Out |
-| Tyrone Tracy Jr. | RB/NYG | IR | Questionable |
-| Jacob Monk | OL/GB | IR | Questionable |
-| Tank Bigsby | RB/PHI | IR | Questionable |
-| Joe Bachie | LB/DET | Out | IR |
-| Antonio Johnson | DB/JAX | Questionable | (cleared) |
-| Keeshawn Silver | DT/FA | Questionable | (cleared) |
-| Robert Tonyan | TE/PIT | Questionable | (cleared) |
-| Dennis Gardeck | LB/JAX | Questionable | (cleared) |
-| Jakobi Meyers | WR/JAX | Questionable | (cleared) |
-| Quintin Morris | TE/JAX | Questionable | (cleared) |
-| Cole Van Lanen | OL/JAX | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -1783,7 +1772,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Tyler Loop | K/BAL | IR | — | — |
 | Vega Ioane | OG/BAL | Questionable | — | — |
 | Dorian Strong | CB/BUF | PUP | — | — |
-| Greg Rousseau | DE/BUF | Out | — | — |
+| Greg Rousseau | DE/BUF | Out | — | Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury. ([link](https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers)) |
 | Joshua Palmer | WR/BUF | IR | — | — |
 | Zane Durant | DT/BUF | IR | — | — |
 | Akayleb Evans | DB/CAR | IR | — | — |
@@ -1870,7 +1859,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Derrick Moore | DE/DET | Questionable | — | — |
 | Ennis Rakestraw Jr. | DB/DET | Questionable | — | — |
 | Giovanni Manu | OL/DET | PUP | — | — |
-| Isiah Pacheco | RB/DET | Questionable | — | Vaki has a chance to be the Lions' lead running back Sunday against the Titans with position mates Jahmyr Gibbs (ankle) and Isiah Pacheco (back, IR) listed as questionable for that contest, Tim Twentyman of the team's official site reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/sione-vaki-17760)) |
+| Isiah Pacheco | RB/DET | Questionable | — | Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL. ([link](https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir)) |
 | Jack Campbell | LB/DET | IR | — | — |
 | Jahmyr Gibbs | RB/DET | Questionable | — | Gibbs was held out of Thursday's preseason opener against the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) |
 | Jimmy Rolder | LB/DET | IR | — | — |
@@ -2215,7 +2204,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Jarrian Jones | DB/JAX | IR | — | — |
 | Matt Dickerson | DE/JAX | IR | — | — |
 | Parker Hughes | LB/JAX | IR | — | — |
-| Parker Washington | WR/JAX | Out | — | Washington (shoulder) wasn't seen at Thursday's practice, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) |
+| Parker Washington | WR/JAX | Out | — | Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff. ([link](https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active)) |
 | Sam Mustipher | OL/JAX | IR | — | — |
 | Walker Little | T/JAX | IR | — | — |
 | Zach Durfee | DE/JAX | IR | — | — |
