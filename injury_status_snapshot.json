@@ -195,13 +195,6 @@
     "status": "PUP",
     "team": "NO"
   },
-  "10974": {
-    "name": "Antonio Johnson",
-    "pos": "DB",
-    "since": "",
-    "status": "Questionable",
-    "team": "JAX"
-  },
   "10978": {
     "name": "Darrell Luter Jr.",
     "pos": "CB",
@@ -214,7 +207,7 @@
     "pos": "DB",
     "since": "",
     "status": "Questionable",
-    "team": "IND"
+    "team": "FA"
   },
   "11001": {
     "name": "Jarrick Bernard-Converse",
@@ -521,7 +514,7 @@
     "name": "Luke McCaffrey",
     "pos": "WR",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "WAS"
   },
   "11651": {
@@ -542,7 +535,7 @@
     "name": "Tyrone Tracy Jr.",
     "pos": "RB",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "NYG"
   },
   "11661": {
@@ -689,7 +682,7 @@
     "name": "Jacob Monk",
     "pos": "OL",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "GB"
   },
   "11777": {
@@ -1235,7 +1228,7 @@
     "name": "Jack Sawyer",
     "pos": "DL",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "PIT"
   },
   "12600": {
@@ -1984,7 +1977,7 @@
     "name": "Seth McGowan",
     "pos": "RB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "IND"
   },
   "13428": {
@@ -2245,13 +2238,6 @@
     "since": "",
     "status": "IR",
     "team": "LAC"
-  },
-  "13642": {
-    "name": "Keeshawn Silver",
-    "pos": "DT",
-    "since": "",
-    "status": "Questionable",
-    "team": "FA"
   },
   "13654": {
     "name": "Devon Marshall",
@@ -2638,6 +2624,13 @@
     "status": "NA",
     "team": "FA"
   },
+  "2750": {
+    "name": "DeAndre Carter",
+    "pos": "WR",
+    "since": "",
+    "status": "Questionable",
+    "team": "DET"
+  },
   "2985": {
     "name": "Kendall Lamm",
     "pos": "OT",
@@ -2838,7 +2831,7 @@
     "name": "Samson Ebukam",
     "pos": "DE",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "ATL"
   },
   "4198": {
@@ -2910,13 +2903,6 @@
     "since": "",
     "status": "PUP",
     "team": "ATL"
-  },
-  "4602": {
-    "name": "Robert Tonyan",
-    "pos": "TE",
-    "since": "",
-    "status": "Questionable",
-    "team": "PIT"
   },
   "4611": {
     "name": "Justin Hardee",
@@ -3127,13 +3113,6 @@
     "since": "",
     "status": "IR",
     "team": "NYG"
-  },
-  "5158": {
-    "name": "Dennis Gardeck",
-    "pos": "LB",
-    "since": "",
-    "status": "Questionable",
-    "team": "JAX"
   },
   "5180": {
     "name": "Danny Ezechukwu",
@@ -3554,13 +3533,6 @@
     "since": "",
     "status": "Out",
     "team": "WAS"
-  },
-  "5947": {
-    "name": "Jakobi Meyers",
-    "pos": "WR",
-    "since": "",
-    "status": "Questionable",
-    "team": "JAX"
   },
   "5956": {
     "name": "Isaiah Prince",
@@ -4077,7 +4049,7 @@
     "name": "Joe Bachie",
     "pos": "LB",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "DET"
   },
   "7021": {
@@ -4311,13 +4283,6 @@
     "status": "Questionable",
     "team": "CAR"
   },
-  "7536": {
-    "name": "Quintin Morris",
-    "pos": "TE",
-    "since": "",
-    "status": "Questionable",
-    "team": "JAX"
-  },
   "7553": {
     "name": "Kyle Pitts Sr.",
     "pos": "TE",
@@ -4413,7 +4378,7 @@
     "name": "Penei Sewell",
     "pos": "T",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "DET"
   },
   "7649": {
@@ -4542,18 +4507,11 @@
     "status": "IR",
     "team": "PIT"
   },
-  "7785": {
-    "name": "Cole Van Lanen",
-    "pos": "OL",
-    "since": "",
-    "status": "Questionable",
-    "team": "JAX"
-  },
   "7796": {
     "name": "Brandin Echols",
     "pos": "CB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "PIT"
   },
   "7813": {
@@ -4721,7 +4679,7 @@
     "name": "Isiah Pacheco",
     "pos": "RB",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "DET"
   },
   "8206": {
@@ -4847,14 +4805,14 @@
     "name": "Jonathan Ford",
     "pos": "DL",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "GB"
   },
   "8347": {
     "name": "Eyioma Uwazurike",
     "pos": "DL",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "DEN"
   },
   "8349": {
@@ -5197,7 +5155,7 @@
     "name": "Tank Bigsby",
     "pos": "RB",
     "since": "",
-    "status": "IR",
+    "status": "Questionable",
     "team": "PHI"
   },
   "9226": {
@@ -5225,7 +5183,7 @@
     "name": "Parker Washington",
     "pos": "WR",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "JAX"
   },
   "9493": {
