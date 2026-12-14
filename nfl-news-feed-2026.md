@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-14 02:12 UTC_ · 1568 items total · 1555/1568 matched to a player
+_Last updated: 2026-12-14 06:49 UTC_ · 1573 items total · 1560/1573 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-14 02:12 UTC_ · 1568 items total · 1555/1568 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | DJ Moore | WR/BUF | NEWS | — | Moore caught seven of eight targets for 98 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-8 yards and lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dj-moore-12477)) | Rotowire |
+| 2026-12-13 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger/ankle) rushed 19 times for 76 yards and a touchdown while catching all three of his targets for 15 yards in Sunday's 40-37 loss to the Bills. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-13 | Khalil Shakir | WR/BUF | NEWS | — | Shakir caught all nine of his targets for 68 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-5 yards. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/khalil-shakir-15892)) | Rotowire |
+| 2026-12-13 | Dalton Kincaid | TE/BUF | NEWS | — | Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dalton-kincaid-16697)) | Rotowire |
+| 2026-12-13 | Tucker Kraft | TE/GB | INJURY | — | Head coach Matt LaFleur said after Sunday's 40-37 loss to the Bills that Kraft didn't damage the ACL in his left knee, but the injury may be season ending considering there are four games left in the campaign, Rob Demovsky of ESPN.com reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/tucker-kraft-16649)) | Rotowire |
 | 2026-12-13 | Malik Nabers | WR/NYG | NEWS | — | Nabers tallied seven catches (on nine targets) for 66 yards during Sunday's 38-10 loss at Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
 | 2026-12-13 | Cam Skattebo | RB/NYG | NEWS | — | Skattebo rushed 11 times for 45 yards and added one catch (on one target) for seven yards during Sunday's 38-10 loss in Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/cam-skattebo-18514)) | Rotowire |
 | 2026-12-13 | Ashton Jeanty | RB/LV | NEWS | — | Jeanty had 16 carries for 54 yards, hauled in four of nine targets for 29 yards and completed his only pass for five yards during Sunday's 41-18 defeat to the Chargers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ashton-jeanty-18487)) | Rotowire |
@@ -80,6 +85,11 @@ _Last updated: 2026-12-14 02:12 UTC_ · 1568 items total · 1555/1568 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-13 | DJ Moore | WR/BUF | NEWS | — | Moore caught seven of eight targets for 98 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-8 yards and lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dj-moore-12477)) | Rotowire |
+| 2026-12-13 | Josh Jacobs | RB/GB | NEWS | — | Jacobs (finger/ankle) rushed 19 times for 76 yards and a touchdown while catching all three of his targets for 15 yards in Sunday's 40-37 loss to the Bills. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-13 | Khalil Shakir | WR/BUF | NEWS | — | Shakir caught all nine of his targets for 68 yards and a touchdown in Sunday's 40-37 win over the Packers. He also rushed once for minus-5 yards. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/khalil-shakir-15892)) | Rotowire |
+| 2026-12-13 | Dalton Kincaid | TE/BUF | NEWS | — | Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dalton-kincaid-16697)) | Rotowire |
+| 2026-12-13 | Tucker Kraft | TE/GB | INJURY | — | Head coach Matt LaFleur said after Sunday's 40-37 loss to the Bills that Kraft didn't damage the ACL in his left knee, but the injury may be season ending considering there are four games left in the campaign, Rob Demovsky of ESPN.com reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/tucker-kraft-16649)) | Rotowire |
 | 2026-12-13 | Malik Nabers | WR/NYG | NEWS | — | Nabers tallied seven catches (on nine targets) for 66 yards during Sunday's 38-10 loss at Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
 | 2026-12-13 | Cam Skattebo | RB/NYG | NEWS | — | Skattebo rushed 11 times for 45 yards and added one catch (on one target) for seven yards during Sunday's 38-10 loss in Seattle. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/cam-skattebo-18514)) | Rotowire |
 | 2026-12-13 | Ashton Jeanty | RB/LV | NEWS | — | Jeanty had 16 carries for 54 yards, hauled in four of nine targets for 29 yards and completed his only pass for five yards during Sunday's 41-18 defeat to the Chargers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ashton-jeanty-18487)) | Rotowire |
@@ -1659,41 +1669,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 1161640 |
-| Isiah Pacheco | RB/DET | 953784 |
-| Sione Vaki | RB/DET | 774277 |
-| Brenton Strange | TE/JAX | 277542 |
-| Dylan Sampson | RB/CLE | 259740 |
-| Salvon Ahmed | RB/CHI | 259245 |
-| Cade Otton | TE/TB | 216648 |
-| Kyle Monangai | RB/CHI | 186660 |
-| Las Vegas Raiders | DEF/LV | 147942 |
-| Cleveland Browns | DEF/CLE | 133406 |
-| Tyler Higbee | TE/LAR | 130113 |
-| Fernando Mendoza | QB/LV | 129416 |
-| Matt Gay | K/LV | 121310 |
-| Konata Mumpfield | WR/LAR | 112095 |
-| Shedeur Sanders | QB/CLE | 111240 |
+| Raheim Sanders | RB/CLE | 1168400 |
+| Isiah Pacheco | RB/DET | 963128 |
+| Sione Vaki | RB/DET | 766192 |
+| Brenton Strange | TE/JAX | 269910 |
+| Salvon Ahmed | RB/CHI | 259847 |
+| Cade Otton | TE/TB | 242622 |
+| Dylan Sampson | RB/CLE | 217765 |
+| Kyle Monangai | RB/CHI | 185802 |
+| Las Vegas Raiders | DEF/LV | 137160 |
+| Tyler Higbee | TE/LAR | 128700 |
+| Cleveland Browns | DEF/CLE | 121583 |
+| Fernando Mendoza | QB/LV | 118880 |
+| Shedeur Sanders | QB/CLE | 112552 |
+| Matt Gay | K/LV | 111995 |
+| Konata Mumpfield | WR/LAR | 104706 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Darren Waller | TE/CAR | 589050 |
-| Devin Singletary | RB/NYG | 298611 |
-| Chris Rodriguez Jr. | RB/JAX | 216441 |
-| Sam Roush | TE/CHI | 140777 |
-| Sione Vaki | RB/DET | 131607 |
-| David Montgomery | RB/HOU | 119784 |
-| Tank Bigsby | RB/PHI | 109431 |
-| Isiah Pacheco | RB/DET | 106648 |
-| Emmett Johnson | RB/KC | 106443 |
-| Washington Commanders | DEF/WAS | 102739 |
-| Emanuel Wilson | RB/SEA | 99450 |
-| Ryan Flournoy | WR/DAL | 97672 |
-| Michael Mayer | TE/LV | 96075 |
-| Brandon Aubrey | K/DAL | 92561 |
-| Alvin Kamara | RB/NO | 89360 |
+| Darren Waller | TE/CAR | 589491 |
+| Devin Singletary | RB/NYG | 280593 |
+| Chris Rodriguez Jr. | RB/JAX | 210402 |
+| Sione Vaki | RB/DET | 165648 |
+| Sam Roush | TE/CHI | 136556 |
+| David Montgomery | RB/HOU | 114384 |
+| Emmett Johnson | RB/KC | 113652 |
+| Tank Bigsby | RB/PHI | 102130 |
+| Michael Mayer | TE/LV | 98910 |
+| Emanuel Wilson | RB/SEA | 96939 |
+| Isiah Pacheco | RB/DET | 96696 |
+| Ryan Flournoy | WR/DAL | 96320 |
+| Washington Commanders | DEF/WAS | 94003 |
+| Brandon Aubrey | K/DAL | 89257 |
+| Alvin Kamara | RB/NO | 88368 |
 
 
 ---
@@ -1704,205 +1714,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Toriano Pride Jr. | CB/CLE | (unlisted) | Out |
-| Aaron Stinnie | G/NYG | (unlisted) | Out |
-| Cameron Williams | OL/ATL | Questionable | Out |
-| Jacob Cowing | WR/SF | (unlisted) | Out |
-| Jaleel McLaughlin | RB/LAC | (unlisted) | Out |
-| Adam Randall | RB/BAL | (unlisted) | Out |
-| Devontez Walker | WR/BAL | (unlisted) | Questionable |
-| Dalton Johnson | DB/LV | (unlisted) | Out |
-| Josh Kelly | WR/HOU | (unlisted) | Out |
-| Nathan Shepherd | DT/NO | (unlisted) | Out |
-| Landon Robinson | NT/CIN | (unlisted) | Out |
-| Deven Eastern | DT/SEA | (unlisted) | Out |
-| Robert Henry Jr. | RB/WAS | (unlisted) | Out |
-| Kage Casey | OT/DEN | (unlisted) | Out |
-| Harrison Butker | K/KC | (unlisted) | Out |
-| Parker Brailsford | C/CLE | (unlisted) | Out |
-| Brandin Cooks | WR/SF | (unlisted) | Out |
-| Justin Jefferson | LB/CLE | (unlisted) | Out |
-| Luke Wattenberg | OL/DEN | (unlisted) | Questionable |
-| Justin Strnad | LB/DEN | (unlisted) | Questionable |
-| Jordan McFadden | OL/CHI | (unlisted) | Out |
-| D'Andre Swift | RB/CHI | Questionable | Out |
-| Jake Browning | QB/LAC | (unlisted) | Out |
-| Vega Ioane | OG/BAL | Questionable | Out |
-| Sam Ehlinger | QB/DEN | (unlisted) | Out |
-| Chris Godwin Jr. | WR/TB | Questionable | Out |
-| Ennis Rakestraw Jr. | DB/DET | Questionable | Out |
-| Athan Kaliakmanis | QB/WAS | (unlisted) | Out |
-| Donovan Jennings | OL/GB | (unlisted) | Out |
-| Jager Burton | C/GB | (unlisted) | Out |
-| Taylor Rapp | DB/DEN | Questionable | Out |
-| Sam Hecht | C/CAR | (unlisted) | Out |
-| Devin Lloyd | LB/CAR | (unlisted) | Questionable |
-| Tavierre Thomas | DB/NYG | (unlisted) | Out |
-| Wanya Morris | OL/IND | (unlisted) | Out |
-| Patrick Mahomes | QB/KC | (unlisted) | Questionable |
-| Josh Wallace | DB/LAR | Doubtful | Out |
-| Dyami Brown | WR/WAS | (unlisted) | Out |
-| Jalyx Hunt | DL/PHI | (unlisted) | Questionable |
-| Case Keenum | QB/CHI | (unlisted) | Out |
-| Tre' Harris | WR/LAC | Questionable | Out |
-| Sam Cosmi | OL/WAS | (unlisted) | Questionable |
-| Jonathon Cooper | DL/DEN | (unlisted) | Questionable |
-| Cam Lewis | CB/CHI | (unlisted) | Questionable |
-| Caleb Douglas | WR/MIA | (unlisted) | Questionable |
-| JC Latham | OL/TEN | (unlisted) | Questionable |
-| Theo Johnson | TE/NYG | (unlisted) | Out |
-| Jarran Reed | DT/SEA | Doubtful | Out |
-| Blake Fisher | OL/HOU | (unlisted) | Questionable |
-| Robert Longerbeam | DB/ATL | (unlisted) | Out |
-| Thomas Booker IV | DL/LV | (unlisted) | Out |
-| Haynes King | QB/CAR | (unlisted) | Out |
-| Easton Stick | QB/TB | (unlisted) | Out |
-| Kapena Gushiken | DB/IND | (unlisted) | Out |
-| Irvin Charles | WR/SEA | (unlisted) | Questionable |
-| Tim Patrick | WR/NYJ | (unlisted) | Out |
-| Garrett Dellinger | OG/TEN | (unlisted) | Out |
-| DeAndre Carter | WR/DET | Questionable | Out |
-| Aaron Banks | OL/GB | Questionable | Out |
-| Seth McLaughlin | OL/DET | Questionable | Out |
-| Tyler Onyedim | DT/DEN | (unlisted) | Out |
-| Marlin Klein | TE/HOU | (unlisted) | Questionable |
-| Brandon Cisse | DB/GB | (unlisted) | Questionable |
-| Aeneas Peebles | DT/BAL | (unlisted) | Out |
-| Marcellas Dial Jr. | DB/MIA | (unlisted) | Out |
-| Wyatt Teller | G/HOU | (unlisted) | Out |
-| Dorian Mausi | LB/TEN | (unlisted) | Out |
-| Ollie Gordon II | RB/MIA | Doubtful | Out |
-| Jalen Carter | DL/PHI | (unlisted) | Questionable |
-| Jude Bowry | OT/BUF | (unlisted) | Out |
-| Esa Pole | OT/WAS | (unlisted) | Out |
-| Jalen Davis | CB/CIN | (unlisted) | Out |
-| Fabian Moreau | CB/WAS | (unlisted) | Out |
-| Pete Werner | LB/NO | (unlisted) | Questionable |
-| Tommy DeVito | QB/NE | (unlisted) | Questionable |
-| Shane Buechele | QB/IND | (unlisted) | Out |
-| Michael Carter II | CB/PHI | (unlisted) | Questionable |
-| Alex Harkey | OT/LAC | (unlisted) | Out |
-| Jamal Hill | LB/ATL | (unlisted) | Out |
-| Ephesians Prysock | CB/SF | (unlisted) | Out |
-| Jahmyr Gibbs | RB/DET | Questionable | Out |
-| Austin Booker | DL/CHI | (unlisted) | Questionable |
-| Jack Bech | WR/LV | (unlisted) | Questionable |
-| Brevin Jordan | TE/HOU | (unlisted) | Out |
-| Keyshaun Elliott | LB/CHI | (unlisted) | Out |
-| Darnell Mooney | WR/NYG | (unlisted) | Questionable |
-| Austin Jackson | T/MIA | Doubtful | Out |
-| Khalid Kareem | DE/SF | (unlisted) | Out |
-| Kahlil Benson | T/KC | (unlisted) | Out |
-| Kurtis Rourke | QB/SF | (unlisted) | Out |
-| Connor Lew | C/CIN | (unlisted) | Out |
-| Christian Braswell | DB/NO | (unlisted) | Out |
-| Ty Simpson | QB/LAR | (unlisted) | Out |
-| Dont'e Thornton Jr. | WR/LV | (unlisted) | Out |
-| Bryce Lance | WR/NO | (unlisted) | Out |
-| Landon Jackson | DL/BUF | (unlisted) | Out |
-| Ty Okada | DB/SEA | (unlisted) | Questionable |
-| Tyreke Smith | DL/KC | (unlisted) | Out |
-| DeMonte Capehart | DT/TB | (unlisted) | Out |
-| MarShawn Lloyd | RB/GB | (unlisted) | Out |
-| C.J. Okoye | DL/NYG | (unlisted) | Out |
-| Blake Miller | OT/DET | (unlisted) | Questionable |
-| Jaylin Simpson | DB/MIA | (unlisted) | Questionable |
-| John Jenkins | DT/BAL | (unlisted) | Out |
-| Desjuan Johnson | DT/LAR | (unlisted) | Out |
-| J.C. Davis | OT/NYG | (unlisted) | Out |
-| Jelani Woods | TE/NYJ | (unlisted) | Out |
-| Rashod Bateman | WR/BAL | Doubtful | Out |
-| Ian Park | G/FA | (unlisted) | Out |
-| Sauce Gardner | DB/IND | (unlisted) | Questionable |
-| Dallen Bentley | TE/DEN | (unlisted) | Out |
-| Trevin Wallace | LB/NYJ | (unlisted) | Out |
-| Sione Vaki | RB/DET | (unlisted) | Out |
-| Anthony Campbell | DT/GB | (unlisted) | Out |
-| Bud Dupree | LB/LAC | (unlisted) | Out |
-| Garrett Nussmeier | QB/KC | (unlisted) | Out |
-| Jaylon Jones | DB/TEN | (unlisted) | Out |
-| Corey Thornton | CB/TEN | (unlisted) | Out |
-| Isaiah Bond | WR/CLE | (unlisted) | Out |
-| TeRah Edwards | DL/CAR | (unlisted) | Out |
-| Denzel Boston | WR/CLE | (unlisted) | Out |
-| Spencer Burford | OL/LV | (unlisted) | Questionable |
-| Chandler Rivers | CB/BAL | (unlisted) | Out |
-| Chukwuebuka Godrick | OL/MIA | (unlisted) | Questionable |
-| Carter Runyon | TE/LV | (unlisted) | Out |
-| Chase Lundt | OL/SEA | (unlisted) | Out |
-| Enrique Cruz Jr. | OL/SF | (unlisted) | Out |
-| Keith Abney II | DB/DET | (unlisted) | Out |
-| Skyler Bell | WR/BUF | (unlisted) | Out |
-| Chuma Edoga | OT/BAL | (unlisted) | Questionable |
-| Diego Pounds | OT/KC | (unlisted) | Out |
-| Asim Richards | OL/NO | (unlisted) | Out |
-| Will Kacmarek | TE/MIA | (unlisted) | Questionable |
-| Benjamin St-Juste | DB/GB | (unlisted) | Out |
-| Ajani Cornelius | OL/PHI | (unlisted) | Out |
-| Jarvis Brownlee Jr. | DB/NYJ | (unlisted) | Out |
-| Larrell Murchison | DT/LAR | (unlisted) | Out |
-| Erick Hallett II | DB/TEN | (unlisted) | Out |
-| Nick Mullens | QB/SEA | (unlisted) | Out |
-| Brennan Presley | WR/LAR | (unlisted) | Out |
-| Malik Benson | WR/LV | (unlisted) | Out |
-| Darren Waller | TE/CAR | Questionable | Out |
-| Bryson Eason | DL/KC | (unlisted) | Out |
-| Stephen Carlson | TE/CHI | (unlisted) | Doubtful |
-| Taylen Green | QB/CLE | (unlisted) | Out |
-| Tony Adams | DB/TEN | (unlisted) | Questionable |
-| Keagen Trost | OL/LAR | (unlisted) | Out |
-| Nate Wiggins | CB/BAL | (unlisted) | Questionable |
-| Jack Strand | QB/ATL | (unlisted) | Out |
-| Jack Heflin | DT/NYJ | (unlisted) | Out |
-| Jalen Cropper | WR/NO | (unlisted) | Out |
-| Ed Ingram | G/HOU | (unlisted) | Questionable |
-| Jalon Kilgore | CB/BUF | (unlisted) | Out |
-| Dillon Bell | WR/CLE | (unlisted) | Out |
-| Keyon Martin | CB/BAL | (unlisted) | Questionable |
-| Mitch Tinsley | WR/CIN | (unlisted) | Out |
-| Jaylinn Hawkins | SS/BAL | (unlisted) | Questionable |
-| Ashton Dulin | WR/IND | (unlisted) | Questionable |
-| Christian Haynes | OL/MIA | (unlisted) | Out |
-| Devin Bush | LB/CHI | (unlisted) | Questionable |
-| Gervon Dexter Sr. | DL/ATL | Questionable | (cleared) |
-| Cody Mauch | T/TB | Questionable | (cleared) |
-| Sydney Brown | DB/ATL | Questionable | (cleared) |
-| Chandler Zavala | G/TEN | Questionable | (cleared) |
-| Brock Bowers | TE/LV | Questionable | (cleared) |
-| Charlie Smyth | K/NO | Questionable | (cleared) |
-| Tyrone Tracy Jr. | RB/NYG | Questionable | (cleared) |
-| Mike Hall Jr. | DT/CLE | Questionable | (cleared) |
-| Dominick Puni | OL/SF | Questionable | (cleared) |
-| Jacob Monk | OL/GB | Questionable | (cleared) |
-| Jordan Magee | LB/WAS | Questionable | (cleared) |
-| Upton Stout | CB/SF | Questionable | (cleared) |
-| Malachi Moore | DB/NYJ | Questionable | (cleared) |
-| Dante Trader Jr. | DB/MIA | Questionable | (cleared) |
-| Micah Robinson | CB/TEN | Questionable | (cleared) |
-| Derrick Moore | DE/DET | Questionable | (cleared) |
-| Travis Burke | OT/LAC | Questionable | (cleared) |
-| Mike Evans | WR/SF | Questionable | (cleared) |
-| Myles Garrett | DE/LAR | Questionable | (cleared) |
-| Samson Ebukam | DE/ATL | Questionable | (cleared) |
-| Kenny Moore II | CB/PHI | Questionable | (cleared) |
-| Quenton Nelson | OL/SEA | Questionable | (cleared) |
-| Michael Dickson | P/SEA | Questionable | (cleared) |
-| John Franklin-Myers | DT/TEN | Questionable | (cleared) |
-| Josh Jacobs | RB/GB | Questionable | (cleared) |
-| Deebo Samuel Sr. | WR/SF | Questionable | (cleared) |
-| Carl Granderson | DE/NO | Questionable | (cleared) |
-| Feleipe Franks | TE/CAR | Questionable | (cleared) |
-| Kyle Pitts Sr. | TE/ATL | Questionable | (cleared) |
-| Jamien Sherwood | LB/NYJ | Questionable | (cleared) |
-| Isiah Pacheco | RB/DET | Questionable | (cleared) |
-| Jonathan Ford | DL/GB | Questionable | (cleared) |
-| Eyioma Uwazurike | DL/DEN | Questionable | (cleared) |
-| Sean Rhyan | OL/GB | Questionable | (cleared) |
-| Drew Ogletree | TE/IND | Questionable | (cleared) |
-| Tank Bigsby | RB/PHI | Questionable | (cleared) |
-| Tank Dell | WR/HOU | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
