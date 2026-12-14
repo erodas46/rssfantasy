@@ -223,6 +223,13 @@
     "status": "Questionable",
     "team": "FA"
   },
+  "11009": {
+    "name": "Karl Brooks",
+    "pos": "DT",
+    "since": "",
+    "status": "Out",
+    "team": "GB"
+  },
   "11018": {
     "name": "Christian Braswell",
     "pos": "DB",
@@ -2187,7 +2194,7 @@
     "name": "Brandon Cisse",
     "pos": "DB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "GB"
   },
   "13370": {
@@ -4101,6 +4108,13 @@
     "status": "NA",
     "team": "FA"
   },
+  "5913": {
+    "name": "Connor McGovern",
+    "pos": "G",
+    "since": "",
+    "status": "Questionable",
+    "team": "BUF"
+  },
   "5921": {
     "name": "Kris Boyd",
     "pos": "CB",
@@ -5305,6 +5319,13 @@
     "status": "Questionable",
     "team": "ATL"
   },
+  "8104": {
+    "name": "Dee Alford",
+    "pos": "DB",
+    "since": "",
+    "status": "Out",
+    "team": "BUF"
+  },
   "8107": {
     "name": "Nikola Kalinic",
     "pos": "TE",
@@ -5919,6 +5940,13 @@
     "pos": "TE",
     "since": "",
     "status": "PUP",
+    "team": "GB"
+  },
+  "9484": {
+    "name": "Tucker Kraft",
+    "pos": "TE",
+    "since": "",
+    "status": "Out",
     "team": "GB"
   },
   "9486": {

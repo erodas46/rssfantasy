@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-14 06:49 UTC_ · 1573 items total · 1560/1573 matched to a player
+_Last updated: 2026-12-14 13:01 UTC_ · 1573 items total · 1560/1573 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -1669,41 +1669,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 1168400 |
-| Isiah Pacheco | RB/DET | 963128 |
-| Sione Vaki | RB/DET | 766192 |
-| Brenton Strange | TE/JAX | 269910 |
-| Salvon Ahmed | RB/CHI | 259847 |
-| Cade Otton | TE/TB | 242622 |
-| Dylan Sampson | RB/CLE | 217765 |
-| Kyle Monangai | RB/CHI | 185802 |
-| Las Vegas Raiders | DEF/LV | 137160 |
-| Tyler Higbee | TE/LAR | 128700 |
-| Cleveland Browns | DEF/CLE | 121583 |
-| Fernando Mendoza | QB/LV | 118880 |
-| Shedeur Sanders | QB/CLE | 112552 |
-| Matt Gay | K/LV | 111995 |
-| Konata Mumpfield | WR/LAR | 104706 |
+| Raheim Sanders | RB/CLE | 1127616 |
+| Isiah Pacheco | RB/DET | 953376 |
+| Sione Vaki | RB/DET | 746137 |
+| Brenton Strange | TE/JAX | 257778 |
+| Salvon Ahmed | RB/CHI | 257236 |
+| Cade Otton | TE/TB | 245676 |
+| Dylan Sampson | RB/CLE | 189440 |
+| Kyle Monangai | RB/CHI | 181578 |
+| Las Vegas Raiders | DEF/LV | 128850 |
+| Tyler Higbee | TE/LAR | 125838 |
+| Cleveland Browns | DEF/CLE | 112574 |
+| Fernando Mendoza | QB/LV | 111056 |
+| Shedeur Sanders | QB/CLE | 110224 |
+| Matt Gay | K/LV | 104830 |
+| Xavier Hutchinson | WR/HOU | 99617 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Darren Waller | TE/CAR | 589491 |
-| Devin Singletary | RB/NYG | 280593 |
-| Chris Rodriguez Jr. | RB/JAX | 210402 |
-| Sione Vaki | RB/DET | 165648 |
-| Sam Roush | TE/CHI | 136556 |
-| David Montgomery | RB/HOU | 114384 |
-| Emmett Johnson | RB/KC | 113652 |
-| Tank Bigsby | RB/PHI | 102130 |
-| Michael Mayer | TE/LV | 98910 |
-| Emanuel Wilson | RB/SEA | 96939 |
-| Isiah Pacheco | RB/DET | 96696 |
-| Ryan Flournoy | WR/DAL | 96320 |
-| Washington Commanders | DEF/WAS | 94003 |
-| Brandon Aubrey | K/DAL | 89257 |
-| Alvin Kamara | RB/NO | 88368 |
+| Darren Waller | TE/CAR | 584091 |
+| Devin Singletary | RB/NYG | 262656 |
+| Chris Rodriguez Jr. | RB/JAX | 200268 |
+| Sione Vaki | RB/DET | 176316 |
+| Sam Roush | TE/CHI | 129185 |
+| Emmett Johnson | RB/KC | 113184 |
+| David Montgomery | RB/HOU | 108024 |
+| Michael Mayer | TE/LV | 96957 |
+| Tank Bigsby | RB/PHI | 94325 |
+| Ryan Flournoy | WR/DAL | 92776 |
+| Emanuel Wilson | RB/SEA | 92511 |
+| Isiah Pacheco | RB/DET | 87464 |
+| Washington Commanders | DEF/WAS | 86814 |
+| Brandon Aubrey | K/DAL | 85897 |
+| Alvin Kamara | RB/NO | 85208 |
 
 
 ---
@@ -1714,7 +1714,13 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-_None since last run._
+| Player | Pos/Team | From | To |
+|---|---|---|---|
+| Tucker Kraft | TE/GB | (unlisted) | Out |
+| Brandon Cisse | DB/GB | Questionable | Out |
+| Dee Alford | DB/BUF | (unlisted) | Out |
+| Connor McGovern | G/BUF | (unlisted) | Questionable |
+| Karl Brooks | DT/GB | (unlisted) | Out |
 
 **Full current report**
 
@@ -1786,6 +1792,8 @@ _None since last run._
 | Tyler Huntley | QB/BAL | IR | — | Ravens head coach Jesse Minter said Tuesday that Huntley (toe) could be a candidate for injured reserve, Sam Cohn of The Baltimore Sunreports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyler-huntley-14563)) |
 | Tyler Loop | K/BAL | IR | — | — |
 | Vega Ioane | OG/BAL | Out | — | — |
+| Connor McGovern | G/BUF | Questionable | — | — |
+| Dee Alford | DB/BUF | Out | — | — |
 | Dorian Strong | CB/BUF | PUP | — | — |
 | Greg Rousseau | DE/BUF | Out | — | Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury. ([link](https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers)) |
 | Jalon Kilgore | CB/BUF | Out | — | — |
@@ -2194,7 +2202,7 @@ _None since last run._
 | Aaron Banks | OL/GB | Out | — | — |
 | Anthony Campbell | DT/GB | Out | — | — |
 | Benjamin St-Juste | DB/GB | Out | — | — |
-| Brandon Cisse | DB/GB | Questionable | — | — |
+| Brandon Cisse | DB/GB | Out | — | — |
 | Collin Oliver | DE/GB | IR | — | — |
 | Donovan Jennings | OL/GB | Out | — | — |
 | Edgerrin Cooper | LB/GB | IR | — | — |
@@ -2203,10 +2211,12 @@ _None since last run._
 | Jayden Reed | WR/GB | IR | — | The Packers are expected to place Reed (neck) on injured reserve Wednesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jayden-reed-16977)) |
 | Johnathan Baldwin II | DB/GB | IR | — | — |
 | Josh Whyle | TE/GB | IR | — | — |
+| Karl Brooks | DT/GB | Out | — | — |
 | Luke Musgrave | TE/GB | PUP | — | — |
 | MarShawn Lloyd | RB/GB | Out | — | Johnson could serve as the Packers' lead option on the ground in Sunday's game against the Vikings with Josh Jacobs (finger) expected to miss multiple weeks and with the status of MarShawn Lloyd (knee) uncertain, Matt Schneidman of The Athletic reports. Visit RotoWire.com for... ([link](https://www.rotowire.com//football/player/kaleb-johnson-18515)) |
 | Skyy Moore | WR/GB | Out | — | — |
 | Thomas Yassmin | TE/GB | IR | — | — |
+| Tucker Kraft | TE/GB | Out | — | Head coach Matt LaFleur said after Sunday's 40-37 loss to the Bills that Kraft didn't damage the ACL in his left knee, but the injury may be season ending considering there are four games left in the campaign, Rob Demovsky of ESPN.com reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/tucker-kraft-16649)) |
 | Warren Brinson | DL/GB | IR | — | — |
 | Zach Bako-Bewele | OL/GB | IR | — | — |
 | Aireontae Ersery | OL/HOU | Out | — | — |
