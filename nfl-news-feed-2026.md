@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-15 13:04 UTC_ · 1585 items total · 1571/1585 matched to a player
+_Last updated: 2026-12-15 18:51 UTC_ · 1589 items total · 1575/1589 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,10 @@ _Last updated: 2026-12-15 13:04 UTC_ · 1585 items total · 1571/1585 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Jahmyr Gibbs | RB/DET | NEWS | — | Lions head coach Dan Campbell said Tuesday that the "early plan" is for Gibbs (ankle) "to be back this week," Justin Rogers of DetroitFootball.net reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) | Rotowire |
+| 2026-12-15 | TreVeyon Henderson | RB/NE | INJURY | — | Henderson (illness) won't practice Tuesday, and Patriots head coach Mike Vrabel was non-committal on the running back being designated for return from injured reserve in Week 15, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/treveyon-henderson-18517)) | Rotowire |
+| 2026-12-15 | Tommy DeVito | QB/NE | NEWS | — | Patriots head coach Mike Vrabel said that DeVito (rib) won't participate in Tuesday's bonus practice, Mark Daniels of MassLive.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
+| 2026-12-15 | Joe Milton | QB/DAL | ROLE/DEPTH CHART | — | Head coach Nick Sirianni said Tuesday that Milton remains the Eagles' starting quarterback heading into a Week 15 matchup with the Seahawks, Dave Zangaro of NBC Sports Philadelphia reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-milton-17830)) | Rotowire |
 | 2026-12-15 | Sauce Gardner | DB/IND | INJURY | — | Colts cornerback Sauce Gardner's season is over following the neck injury that he suffered on Sunday, sources told NFL Network's Ian Rapoport. ([link](https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season)) | ESPN |
 | 2026-12-15 | Lamar Jackson | QB/BAL | INJURY | — | The Ravens haven't made a decision on whether to shut down injured quarterback Lamar Jackson for the season despite having bleak playoff odds. ([link](https://www.espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds)) | ESPN |
 | 2026-12-15 | Blake Cashman | LB/MIN | TRANSACTION | — | Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is "frustrated" that he hasn't received one yet, with his deal set to expire after this season. ([link](https://www.espn.com/nfl/story/_/id/50783904/minnesota-vikings-blake-cashman-frustrated-contract-situation)) | ESPN |
@@ -86,6 +90,10 @@ _Last updated: 2026-12-15 13:04 UTC_ · 1585 items total · 1571/1585 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-15 | Jahmyr Gibbs | RB/DET | NEWS | — | Lions head coach Dan Campbell said Tuesday that the "early plan" is for Gibbs (ankle) "to be back this week," Justin Rogers of DetroitFootball.net reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) | Rotowire |
+| 2026-12-15 | TreVeyon Henderson | RB/NE | INJURY | — | Henderson (illness) won't practice Tuesday, and Patriots head coach Mike Vrabel was non-committal on the running back being designated for return from injured reserve in Week 15, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/treveyon-henderson-18517)) | Rotowire |
+| 2026-12-15 | Tommy DeVito | QB/NE | NEWS | — | Patriots head coach Mike Vrabel said that DeVito (rib) won't participate in Tuesday's bonus practice, Mark Daniels of MassLive.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
+| 2026-12-15 | Joe Milton | QB/DAL | ROLE/DEPTH CHART | — | Head coach Nick Sirianni said Tuesday that Milton remains the Eagles' starting quarterback heading into a Week 15 matchup with the Seahawks, Dave Zangaro of NBC Sports Philadelphia reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-milton-17830)) | Rotowire |
 | 2026-12-15 | Sauce Gardner | DB/IND | INJURY | — | Colts cornerback Sauce Gardner's season is over following the neck injury that he suffered on Sunday, sources told NFL Network's Ian Rapoport. ([link](https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season)) | ESPN |
 | 2026-12-15 | Lamar Jackson | QB/BAL | INJURY | — | The Ravens haven't made a decision on whether to shut down injured quarterback Lamar Jackson for the season despite having bleak playoff odds. ([link](https://www.espn.com/nfl/story/_/id/50783520/ravens-not-ruling-qb-jackson-long-postseason-odds)) | ESPN |
 | 2026-12-15 | Blake Cashman | LB/MIN | TRANSACTION | — | Vikings linebacker Blake Cashman said Monday he believes he deserves a contract extension and is "frustrated" that he hasn't received one yet, with his deal set to expire after this season. ([link](https://www.espn.com/nfl/story/_/id/50783904/minnesota-vikings-blake-cashman-frustrated-contract-situation)) | ESPN |
@@ -1682,41 +1690,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 519448 |
-| Cade Otton | TE/TB | 280314 |
-| Ted Hurst III | WR/TB | 207684 |
-| Tommy Tremble | TE/CAR | 136356 |
-| Isiah Pacheco | RB/DET | 131152 |
-| Jason Sanders | K/NYJ | 125930 |
-| Quentin Johnston | WR/LAC | 120932 |
-| Xavier Hutchinson | WR/HOU | 76118 |
-| Pat Bryant | WR/DEN | 72928 |
-| Tyler Higbee | TE/LAR | 71037 |
-| Washington Commanders | DEF/WAS | 66402 |
-| Tampa Bay Buccaneers | DEF/TB | 61355 |
-| Shedeur Sanders | QB/CLE | 53168 |
-| Spencer Rattler | QB/NO | 42608 |
-| Justice Hill | RB/BAL | 41283 |
+| Raheim Sanders | RB/CLE | 796744 |
+| Sean Tucker | RB/TB | 457695 |
+| Cade Otton | TE/TB | 442314 |
+| Ted Hurst III | WR/TB | 351414 |
+| Tommy Tremble | TE/CAR | 240672 |
+| Jason Sanders | K/NYJ | 235035 |
+| Washington Commanders | DEF/WAS | 188258 |
+| Quentin Johnston | WR/LAC | 184345 |
+| Isiah Pacheco | RB/DET | 160600 |
+| Josh Williams | RB/TB | 142596 |
+| Tyler Higbee | TE/LAR | 139059 |
+| Pat Bryant | WR/DEN | 129040 |
+| Tampa Bay Buccaneers | DEF/TB | 116880 |
+| Xavier Hutchinson | WR/HOU | 105630 |
+| Shedeur Sanders | QB/CLE | 84416 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 337778 |
-| Chris Rodriguez Jr. | RB/JAX | 239031 |
-| Tucker Kraft | TE/GB | 179504 |
-| Las Vegas Raiders | DEF/LV | 95466 |
-| Cleveland Browns | DEF/CLE | 86919 |
-| Brenton Strange | TE/JAX | 86841 |
-| Fernando Mendoza | QB/LV | 85136 |
-| Joe Milton | QB/PHI | 71132 |
-| Devin Singletary | RB/NYG | 68193 |
-| Darren Waller | TE/CAR | 60885 |
-| AJ Barner | TE/SEA | 58800 |
-| Audric Estime | RB/NO | 56034 |
-| Sam Roush | TE/CHI | 55328 |
-| Jacksonville Jaguars | DEF/JAX | 51138 |
-| Emmett Johnson | RB/KC | 51129 |
+| Sione Vaki | RB/DET | 632478 |
+| Chris Rodriguez Jr. | RB/JAX | 374481 |
+| Tucker Kraft | TE/GB | 282008 |
+| Las Vegas Raiders | DEF/LV | 187260 |
+| Cleveland Browns | DEF/CLE | 181279 |
+| Brenton Strange | TE/JAX | 159309 |
+| Fernando Mendoza | QB/LV | 141592 |
+| Devin Singletary | RB/NYG | 127233 |
+| Joe Milton | QB/PHI | 121808 |
+| Jacksonville Jaguars | DEF/JAX | 116154 |
+| Darren Waller | TE/CAR | 104391 |
+| AJ Barner | TE/SEA | 99780 |
+| Isiah Pacheco | RB/DET | 98464 |
+| Sam Roush | TE/CHI | 97972 |
+| Audric Estime | RB/NO | 96861 |
 
 
 ---
@@ -1727,7 +1735,13 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-_None since last run._
+| Player | Pos/Team | From | To |
+|---|---|---|---|
+| Devin Cochran | OL/DET | Questionable | Out |
+| Jalen McLeod | DE/JAX | (unlisted) | Questionable |
+| Dee Alford | DB/BUF | Out | IR |
+| DeMonte Capehart | DT/TB | Out | (cleared) |
+| Bud Dupree | LB/LAC | Out | (cleared) |
 
 **Full current report**
 
@@ -1800,7 +1814,7 @@ _None since last run._
 | Tyler Loop | K/BAL | IR | — | — |
 | Vega Ioane | OG/BAL | Out | — | — |
 | Connor McGovern | G/BUF | Questionable | — | — |
-| Dee Alford | DB/BUF | Out | — | — |
+| Dee Alford | DB/BUF | IR | — | — |
 | Dorian Strong | CB/BUF | PUP | — | — |
 | Greg Rousseau | DE/BUF | Out | — | Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury. ([link](https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers)) |
 | Jalon Kilgore | CB/BUF | Out | — | — |
@@ -1918,11 +1932,11 @@ _None since last run._
 | Chuck Clark | DB/DET | Sus | — | — |
 | Damone Clark | LB/DET | IR | — | — |
 | DeAndre Carter | WR/DET | Out | — | — |
-| Devin Cochran | OL/DET | Questionable | — | — |
+| Devin Cochran | OL/DET | Out | — | — |
 | Ennis Rakestraw Jr. | DB/DET | Out | — | — |
 | Giovanni Manu | OL/DET | PUP | — | — |
 | Jack Campbell | LB/DET | IR | — | — |
-| Jahmyr Gibbs | RB/DET | Out | — | Gibbs was held out of Thursday's preseason opener against the Bengals. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) |
+| Jahmyr Gibbs | RB/DET | Out | — | Lions head coach Dan Campbell said Tuesday that the "early plan" is for Gibbs (ankle) "to be back this week," Justin Rogers of DetroitFootball.net reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) |
 | Jimmy Rolder | LB/DET | IR | — | — |
 | Joe Bachie | LB/DET | IR | — | — |
 | Keith Abney II | DB/DET | Out | — | — |
@@ -2279,6 +2293,7 @@ _None since last run._
 | Eric Murray | DB/JAX | IR | — | — |
 | Garrett DiGiorgio | G/JAX | IR | — | — |
 | Jalen Huskey | DB/JAX | Out | — | — |
+| Jalen McLeod | DE/JAX | Questionable | — | — |
 | Jared Bartlett | LB/JAX | IR | — | — |
 | Jarrian Jones | DB/JAX | IR | — | — |
 | Kaevon Merriweather | DB/JAX | Out | — | — |
@@ -2313,7 +2328,6 @@ _None since last run._
 | Alex Harkey | OT/LAC | Out | — | — |
 | Branson Taylor | OL/LAC | IR | — | — |
 | Brenen Thompson | WR/LAC | IR | — | — |
-| Bud Dupree | LB/LAC | Out | — | — |
 | Daiyan Henley | LB/LAC | Out | — | — |
 | David Njoku | TE/LAC | Questionable | — | — |
 | Deane Leonard | DB/LAC | IR | — | — |
@@ -2427,8 +2441,8 @@ _None since last run._
 | Myles Montgomery | RB/NE | IR | — | — |
 | Quintayvious Hutchins | DE/NE | IR | — | — |
 | Tanner Conner | TE/NE | Out | — | — |
-| Tommy DeVito | QB/NE | Questionable | — | DeVito completed 16 of 33 passes for 163 yards with no touchdowns and two interceptions and rushed three times for three yards in the Patriots' 10-9 loss to the Vikings on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) |
-| TreVeyon Henderson | RB/NE | IR | — | Henderson (illness) was placed on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/treveyon-henderson-18517)) |
+| Tommy DeVito | QB/NE | Questionable | — | Patriots head coach Mike Vrabel said that DeVito (rib) won't participate in Tuesday's bonus practice, Mark Daniels of MassLive.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) |
+| TreVeyon Henderson | RB/NE | IR | — | Henderson (illness) won't practice Tuesday, and Patriots head coach Mike Vrabel was non-committal on the running back being designated for return from injured reserve in Week 15, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/treveyon-henderson-18517)) |
 | Asim Richards | OL/NO | Out | — | — |
 | Barion Brown | WR/NO | Out | — | — |
 | Bryan Bresee | DT/NO | IR | — | — |
@@ -2574,7 +2588,6 @@ _None since last run._
 | Antoine Winfield Jr. | DB/TB | Out | — | — |
 | Benjamin Morrison | DB/TB | IR | — | — |
 | Chris Godwin Jr. | WR/TB | Out | — | — |
-| DeMonte Capehart | DT/TB | Out | — | — |
 | Easton Stick | QB/TB | Out | — | — |
 | Justin Skule | OT/TB | Out | — | — |
 | Kenny Gainwell | RB/TB | IR | — | Gainwell (hip) was listed as limited on Wednesday's injury report. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kenny-gainwell-15222)) |

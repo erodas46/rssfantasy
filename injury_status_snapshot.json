@@ -1658,6 +1658,13 @@
     "status": "IR",
     "team": "HOU"
   },
+  "12708": {
+    "name": "Jalen McLeod",
+    "pos": "DE",
+    "since": "",
+    "status": "Questionable",
+    "team": "JAX"
+  },
   "12711": {
     "name": "Tyler Loop",
     "pos": "K",
@@ -2610,13 +2617,6 @@
     "status": "Out",
     "team": "BAL"
   },
-  "13519": {
-    "name": "DeMonte Capehart",
-    "pos": "DT",
-    "since": "",
-    "status": "Out",
-    "team": "TB"
-  },
   "1352": {
     "name": "Robert Woods",
     "pos": "WR",
@@ -3239,13 +3239,6 @@
     "since": "",
     "status": "Questionable",
     "team": "FA"
-  },
-  "2327": {
-    "name": "Bud Dupree",
-    "pos": "LB",
-    "since": "",
-    "status": "Out",
-    "team": "LAC"
   },
   "2340": {
     "name": "Mario Edwards Jr.",
@@ -5505,7 +5498,7 @@
     "name": "Dee Alford",
     "pos": "DB",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "BUF"
   },
   "8107": {
@@ -6051,7 +6044,7 @@
     "name": "Devin Cochran",
     "pos": "OL",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "DET"
   },
   "8800": {
