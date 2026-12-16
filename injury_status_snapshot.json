@@ -153,6 +153,13 @@
     "status": "Out",
     "team": "ARI"
   },
+  "10954": {
+    "name": "Clark Phillips III",
+    "pos": "CB",
+    "since": "",
+    "status": "Questionable",
+    "team": "CHI"
+  },
   "10958": {
     "name": "Dylan Horton",
     "pos": "DL",
@@ -171,7 +178,7 @@
     "name": "Blake Freeland",
     "pos": "OL",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "NYJ"
   },
   "10962": {
@@ -216,12 +223,12 @@
     "status": "Out",
     "team": "LV"
   },
-  "10988": {
-    "name": "Cameron Mitchell",
-    "pos": "DB",
+  "10994": {
+    "name": "Scott Matlock",
+    "pos": "DT",
     "since": "",
     "status": "Questionable",
-    "team": "FA"
+    "team": "LAC"
   },
   "11001": {
     "name": "Jarrick Bernard-Converse",
@@ -381,7 +388,7 @@
     "name": "Ty Okada",
     "pos": "DB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "SEA"
   },
   "11238": {
@@ -689,7 +696,7 @@
     "name": "Blake Fisher",
     "pos": "OL",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "HOU"
   },
   "11687": {
@@ -717,7 +724,7 @@
     "name": "Jalyx Hunt",
     "pos": "DL",
     "since": "",
-    "status": "Questionable",
+    "status": "IR",
     "team": "PHI"
   },
   "11704": {
@@ -1385,6 +1392,13 @@
     "status": "IR",
     "team": "ARI"
   },
+  "12566": {
+    "name": "Jihaad Campbell",
+    "pos": "LB",
+    "since": "",
+    "status": "Questionable",
+    "team": "PHI"
+  },
   "12568": {
     "name": "Jalon Walker",
     "pos": "DL",
@@ -1454,6 +1468,13 @@
     "since": "",
     "status": "Out",
     "team": "HOU"
+  },
+  "12606": {
+    "name": "Ozzy Trapilo",
+    "pos": "OL",
+    "since": "",
+    "status": "Questionable",
+    "team": "CHI"
   },
   "12608": {
     "name": "Tyler Batty",
@@ -1546,6 +1567,13 @@
     "status": "Questionable",
     "team": "FA"
   },
+  "12663": {
+    "name": "Drew Kendall",
+    "pos": "C",
+    "since": "",
+    "status": "Questionable",
+    "team": "PHI"
+  },
   "12664": {
     "name": "Jackson Slater",
     "pos": "OL",
@@ -1634,7 +1662,7 @@
     "name": "Gavin Bartholomew",
     "pos": "TE",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "MIN"
   },
   "12703": {
@@ -1749,6 +1777,13 @@
     "status": "Out",
     "team": "NE"
   },
+  "12765": {
+    "name": "Keleki Latu",
+    "pos": "TE",
+    "since": "",
+    "status": "Questionable",
+    "team": "BUF"
+  },
   "12775": {
     "name": "Max Brosmer",
     "pos": "QB",
@@ -1787,13 +1822,6 @@
   "12857": {
     "name": "Bruce Harmon",
     "pos": "CB",
-    "since": "",
-    "status": "Questionable",
-    "team": "FA"
-  },
-  "12860": {
-    "name": "Theo Wease Jr.",
-    "pos": "WR",
     "since": "",
     "status": "Questionable",
     "team": "FA"
@@ -1980,6 +2008,13 @@
     "status": "Questionable",
     "team": "SEA"
   },
+  "13150": {
+    "name": "Darius Cooper",
+    "pos": "WR",
+    "since": "",
+    "status": "Questionable",
+    "team": "PHI"
+  },
   "13157": {
     "name": "Reuben Lowery",
     "pos": "DB",
@@ -2134,18 +2169,18 @@
     "status": "Questionable",
     "team": "FA"
   },
-  "13312": {
-    "name": "Josh Kattus",
-    "pos": "TE",
-    "since": "",
-    "status": "Questionable",
-    "team": "FA"
-  },
   "13315": {
     "name": "Dean Connors",
     "pos": "RB",
     "since": "",
     "status": "IR",
+    "team": "LAR"
+  },
+  "13321": {
+    "name": "Dan Villari",
+    "pos": "TE",
+    "since": "",
+    "status": "Out",
     "team": "LAR"
   },
   "13326": {
@@ -3191,6 +3226,13 @@
     "status": "NA",
     "team": "FA"
   },
+  "2064": {
+    "name": "DeMarcus Lawrence",
+    "pos": "DE",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
+  },
   "2098": {
     "name": "Morgan Moses",
     "pos": "OL",
@@ -3681,6 +3723,13 @@
     "status": "IR",
     "team": "NYG"
   },
+  "4970": {
+    "name": "Quenton Nelson",
+    "pos": "OL",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
+  },
   "4971": {
     "name": "Derwin James Jr.",
     "pos": "DB",
@@ -3813,13 +3862,6 @@
     "since": "",
     "status": "Questionable",
     "team": "SF"
-  },
-  "5113": {
-    "name": "Cedrick Wilson",
-    "pos": "WR",
-    "since": "",
-    "status": "Questionable",
-    "team": "FA"
   },
   "5121": {
     "name": "Braxton Berrios",
@@ -4140,7 +4182,7 @@
     "name": "Devin Bush",
     "pos": "LB",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "CHI"
   },
   "5854": {
@@ -4392,7 +4434,7 @@
     "name": "Andrew Van Ginkel",
     "pos": "LB",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "MIN"
   },
   "6185": {
@@ -4483,7 +4525,7 @@
     "name": "Stephen Carlson",
     "pos": "TE",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "CHI"
   },
   "6453": {
@@ -4758,6 +4800,13 @@
     "since": "",
     "status": "IR",
     "team": "SF"
+  },
+  "6900": {
+    "name": "Jonathan Greenard",
+    "pos": "DE",
+    "since": "",
+    "status": "IR",
+    "team": "PHI"
   },
   "6904": {
     "name": "Jalen Hurts",
@@ -5997,6 +6046,13 @@
     "since": "",
     "status": "IR",
     "team": "NYJ"
+  },
+  "8676": {
+    "name": "Rashid Shaheed",
+    "pos": "WR",
+    "since": "",
+    "status": "Questionable",
+    "team": "SEA"
   },
   "8683": {
     "name": "Joey Blount",
