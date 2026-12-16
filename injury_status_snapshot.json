@@ -277,7 +277,7 @@
     "pos": "WR",
     "since": "",
     "status": "Questionable",
-    "team": "MIA"
+    "team": "FA"
   },
   "11058": {
     "name": "Blake Grupe",
@@ -454,6 +454,13 @@
     "status": "Out",
     "team": "NE"
   },
+  "11584": {
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "since": "",
+    "status": "Questionable",
+    "team": "TB"
+  },
   "11589": {
     "name": "Trey Benson",
     "pos": "RB",
@@ -566,6 +573,13 @@
     "status": "NA",
     "team": "SEA"
   },
+  "11665": {
+    "name": "Jared Verse",
+    "pos": "DL",
+    "since": "",
+    "status": "Questionable",
+    "team": "CLE"
+  },
   "11672": {
     "name": "JC Latham",
     "pos": "OL",
@@ -591,7 +605,7 @@
     "name": "Blake Fisher",
     "pos": "OL",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "HOU"
   },
   "11687": {
@@ -956,7 +970,7 @@
     "pos": "DB",
     "since": "",
     "status": "Questionable",
-    "team": "NE"
+    "team": "FA"
   },
   "12124": {
     "name": "Isaiah Johnson",
@@ -1088,7 +1102,7 @@
     "name": "Ollie Gordon II",
     "pos": "RB",
     "since": "",
-    "status": "Doubtful",
+    "status": "Questionable",
     "team": "MIA"
   },
   "12505": {
@@ -2694,6 +2708,13 @@
     "status": "IR",
     "team": "FA"
   },
+  "3236": {
+    "name": "Maliek Collins",
+    "pos": "DT",
+    "since": "",
+    "status": "Questionable",
+    "team": "CLE"
+  },
   "3256": {
     "name": "Javon Hargrave",
     "pos": "DT",
@@ -2763,13 +2784,6 @@
     "since": "",
     "status": "Questionable",
     "team": "LAC"
-  },
-  "4037": {
-    "name": "Chris Godwin Jr.",
-    "pos": "WR",
-    "since": "",
-    "status": "Questionable",
-    "team": "TB"
   },
   "4046": {
     "name": "Patrick Mahomes",
@@ -3415,6 +3429,13 @@
     "status": "IR",
     "team": "CHI"
   },
+  "5844": {
+    "name": "T.J. Hockenson",
+    "pos": "TE",
+    "since": "",
+    "status": "Questionable",
+    "team": "MIN"
+  },
   "5854": {
     "name": "Drew Lock",
     "pos": "QB",
@@ -3449,6 +3470,13 @@
     "since": "",
     "status": "NA",
     "team": "FA"
+  },
+  "5877": {
+    "name": "Elgton Jenkins",
+    "pos": "G",
+    "since": "",
+    "status": "Questionable",
+    "team": "CLE"
   },
   "5880": {
     "name": "Parris Campbell",
@@ -3491,6 +3519,13 @@
     "since": "",
     "status": "IR",
     "team": "DEN"
+  },
+  "5901": {
+    "name": "Tytus Howard",
+    "pos": "OL",
+    "since": "",
+    "status": "Questionable",
+    "team": "CLE"
   },
   "5903": {
     "name": "Will Grier",
@@ -4854,7 +4889,7 @@
     "name": "Sauce Gardner",
     "pos": "DB",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "IND"
   },
   "8293": {
