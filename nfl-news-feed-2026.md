@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-16 04:52 UTC_ · 1594 items total · 1580/1594 matched to a player
+_Last updated: 2026-12-16 07:48 UTC_ · 1594 items total · 1580/1594 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -1694,41 +1694,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sean Tucker | RB/TB | 3471894 |
-| Raheim Sanders | RB/CLE | 1229600 |
-| Josh Williams | RB/TB | 1025676 |
-| Ted Hurst III | WR/TB | 658362 |
-| Cade Otton | TE/TB | 648750 |
-| Tommy Tremble | TE/CAR | 400492 |
-| Jason Sanders | K/NYJ | 372695 |
-| Quentin Johnston | WR/LAC | 364182 |
-| Washington Commanders | DEF/WAS | 341096 |
-| Tyler Higbee | TE/LAR | 203805 |
-| Pat Bryant | WR/DEN | 191008 |
-| Tampa Bay Buccaneers | DEF/TB | 186620 |
-| Isiah Pacheco | RB/DET | 183312 |
-| Xavier Hutchinson | WR/HOU | 171759 |
-| Jonnu Smith | TE/GB | 148435 |
+| Sean Tucker | RB/TB | 4593330 |
+| Josh Williams | RB/TB | 1370331 |
+| Raheim Sanders | RB/CLE | 1319168 |
+| Ted Hurst III | WR/TB | 737136 |
+| Cade Otton | TE/TB | 678648 |
+| Tommy Tremble | TE/CAR | 432424 |
+| Quentin Johnston | WR/LAC | 406903 |
+| Jason Sanders | K/NYJ | 390805 |
+| Washington Commanders | DEF/WAS | 367038 |
+| Tyler Higbee | TE/LAR | 206109 |
+| Pat Bryant | WR/DEN | 198600 |
+| Tampa Bay Buccaneers | DEF/TB | 194335 |
+| Isiah Pacheco | RB/DET | 188000 |
+| Xavier Hutchinson | WR/HOU | 184261 |
+| Jonnu Smith | TE/GB | 170177 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 1189944 |
-| Chris Rodriguez Jr. | RB/JAX | 547038 |
-| Tucker Kraft | TE/GB | 361280 |
-| Cleveland Browns | DEF/CLE | 328230 |
-| Las Vegas Raiders | DEF/LV | 290640 |
-| Brenton Strange | TE/JAX | 266211 |
-| Devin Singletary | RB/NYG | 254124 |
-| Fernando Mendoza | QB/LV | 233496 |
-| Jacksonville Jaguars | DEF/JAX | 213576 |
-| Isiah Pacheco | RB/DET | 207072 |
-| Joe Milton | QB/PHI | 194732 |
-| Audric Estime | RB/NO | 186498 |
-| Sam Roush | TE/CHI | 176645 |
-| AJ Barner | TE/SEA | 172086 |
-| Darren Waller | TE/CAR | 169101 |
+| Sione Vaki | RB/DET | 1292046 |
+| Chris Rodriguez Jr. | RB/JAX | 604323 |
+| Tucker Kraft | TE/GB | 367892 |
+| Cleveland Browns | DEF/CLE | 351995 |
+| Las Vegas Raiders | DEF/LV | 299628 |
+| Devin Singletary | RB/NYG | 281340 |
+| Brenton Strange | TE/JAX | 279360 |
+| Fernando Mendoza | QB/LV | 247008 |
+| Jacksonville Jaguars | DEF/JAX | 231072 |
+| Isiah Pacheco | RB/DET | 229024 |
+| Audric Estime | RB/NO | 205644 |
+| Joe Milton | QB/PHI | 203884 |
+| Sam Roush | TE/CHI | 192353 |
+| AJ Barner | TE/SEA | 184626 |
+| Darren Waller | TE/CAR | 181503 |
 
 
 ---
@@ -1739,32 +1739,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| DeMarcus Lawrence | DE/SEA | (unlisted) | Questionable |
-| Quenton Nelson | OL/SEA | (unlisted) | Questionable |
-| Jalyx Hunt | DL/PHI | Questionable | IR |
-| Blake Freeland | OL/NYJ | Out | IR |
-| Andrew Van Ginkel | LB/MIN | Out | IR |
-| Gavin Bartholomew | TE/MIN | Out | IR |
-| Blake Fisher | OL/HOU | Questionable | Out |
-| Dan Villari | TE/LAR | (unlisted) | Out |
-| Keleki Latu | TE/BUF | (unlisted) | Questionable |
-| Rashid Shaheed | WR/SEA | (unlisted) | Questionable |
-| Jonathan Greenard | DE/PHI | (unlisted) | IR |
-| Ty Okada | DB/SEA | Questionable | Out |
-| Clark Phillips III | CB/CHI | (unlisted) | Questionable |
-| Scott Matlock | DT/LAC | (unlisted) | Questionable |
-| Darius Cooper | WR/PHI | (unlisted) | Questionable |
-| Drew Kendall | C/PHI | (unlisted) | Questionable |
-| Stephen Carlson | TE/CHI | Out | IR |
-| Jihaad Campbell | LB/PHI | (unlisted) | Questionable |
-| Ozzy Trapilo | OL/CHI | (unlisted) | Questionable |
-| Devin Bush | LB/CHI | Out | IR |
-| Cameron Mitchell | DB/FA | Questionable | (cleared) |
-| Theo Wease Jr. | WR/FA | Questionable | (cleared) |
-| Josh Kattus | TE/FA | Questionable | (cleared) |
-| Cedrick Wilson | WR/FA | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
