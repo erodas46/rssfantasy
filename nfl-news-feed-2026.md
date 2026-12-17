@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-17 16:58 UTC_ · 1619 items total · 1603/1619 matched to a player
+_Last updated: 2026-12-17 20:51 UTC_ · 1630 items total · 1613/1630 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,17 @@ _Last updated: 2026-12-17 16:58 UTC_ · 1619 items total · 1603/1619 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Brennan Eagles | WR/ | TRANSACTION | — | The team initially filed the application in December 2023. ([link](https://www.espn.com/nfl/story/_/id/50810863/philadelphia-eagles-trademark-tush-push-abandon)) | ESPN |
+| 2026-12-17 | — | — | TRANSACTION | — | With the fantasy regular season behind us, many in dynasty leagues are left looking ahead to next season and how to improve their team. ([link](https://www.espn.com/fantasy/football/story/_/id/50800222/fantasy-football-dynasty-league-trade)) | ESPN |
+| 2026-12-17 | Anthony Richardson | QB/IND | INJURY | — | Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win. ([link](https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury)) | ESPN |
+| 2026-12-17 | Bryan Hudson | OL/NYG | INJURY | — | Giants center Bryan Hudson will miss the rest of the season with an ankle injury, sources told ESPN, with John Michael Schmitz returning to the starting role. ([link](https://www.espn.com/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season)) | ESPN |
+| 2026-12-17 | D'Andre Swift | RB/CHI | INJURY | — | Bears running back D'Andre Swift will be back in the lineup Saturday against the Bills after missing last week's win over the Dolphins. ([link](https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills)) | ESPN |
+| 2026-12-17 | Patrick Mahomes | QB/KC | INJURY | — | Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring. ([link](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)) | ESPN |
+| 2026-12-17 | Tony Pollard | RB/TEN | NEWS | — | Pollard (ankle) was spotted on the field for the start of Thursday's practice, Turron Davenport of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tony-pollard-13590)) | Rotowire |
+| 2026-12-17 | Ollie Gordon | RB/MIA | NEWS | — | Gordon (ankle) said Thursday that he plans to play Sunday against the Packers, Joe Schad of The Palm Beach Post reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
+| 2026-12-17 | Kyle Pitts | TE/ATL | INJURY | — | Atlanta listed Pitts (foot) as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-pitts-15265)) | Rotowire |
+| 2026-12-17 | Jeremiyah Love | RB/ARI | NEWS | — | Love (ankle) is practicing Thursday for a second straight day, according to Bo Brack of GoPHNX.com. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) | Rotowire |
+| 2026-12-17 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson (illness/chest) returned to practice Thursday, Kevin Seifert of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
 | 2026-12-17 | Parker Washington | WR/JAX | NEWS | — | Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Parker Washington | WR/JAX | INJURY | — | Washington (shoulder) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Trevor Lawrence | QB/JAX | INJURY | — | Lawrence (concussion) was listed as a non-participant in practice Wednesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
@@ -108,6 +119,17 @@ _Last updated: 2026-12-17 16:58 UTC_ · 1619 items total · 1603/1619 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Brennan Eagles | WR/ | TRANSACTION | — | The team initially filed the application in December 2023. ([link](https://www.espn.com/nfl/story/_/id/50810863/philadelphia-eagles-trademark-tush-push-abandon)) | ESPN |
+| 2026-12-17 | — | — | TRANSACTION | — | With the fantasy regular season behind us, many in dynasty leagues are left looking ahead to next season and how to improve their team. ([link](https://www.espn.com/fantasy/football/story/_/id/50800222/fantasy-football-dynasty-league-trade)) | ESPN |
+| 2026-12-17 | Anthony Richardson | QB/IND | INJURY | — | Just over a year ago, Colts QB Anthony Richardson wasn't sure he'd play again, and now he's looking for his second straight win. ([link](https://www.espn.com/nfl/story/_/id/50803041/colts-anthony-richardson-sr-eye-injury)) | ESPN |
+| 2026-12-17 | Bryan Hudson | OL/NYG | INJURY | — | Giants center Bryan Hudson will miss the rest of the season with an ankle injury, sources told ESPN, with John Michael Schmitz returning to the starting role. ([link](https://www.espn.com/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season)) | ESPN |
+| 2026-12-17 | D'Andre Swift | RB/CHI | INJURY | — | Bears running back D'Andre Swift will be back in the lineup Saturday against the Bills after missing last week's win over the Dolphins. ([link](https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills)) | ESPN |
+| 2026-12-17 | Patrick Mahomes | QB/KC | INJURY | — | Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring. ([link](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)) | ESPN |
+| 2026-12-17 | Tony Pollard | RB/TEN | NEWS | — | Pollard (ankle) was spotted on the field for the start of Thursday's practice, Turron Davenport of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tony-pollard-13590)) | Rotowire |
+| 2026-12-17 | Ollie Gordon | RB/MIA | NEWS | — | Gordon (ankle) said Thursday that he plans to play Sunday against the Packers, Joe Schad of The Palm Beach Post reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
+| 2026-12-17 | Kyle Pitts | TE/ATL | INJURY | — | Atlanta listed Pitts (foot) as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-pitts-15265)) | Rotowire |
+| 2026-12-17 | Jeremiyah Love | RB/ARI | NEWS | — | Love (ankle) is practicing Thursday for a second straight day, according to Bo Brack of GoPHNX.com. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) | Rotowire |
+| 2026-12-17 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson (illness/chest) returned to practice Thursday, Kevin Seifert of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
 | 2026-12-17 | Parker Washington | WR/JAX | NEWS | — | Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Parker Washington | WR/JAX | INJURY | — | Washington (shoulder) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Trevor Lawrence | QB/JAX | INJURY | — | Lawrence (concussion) was listed as a non-participant in practice Wednesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
@@ -1738,41 +1760,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Josh Williams | RB/TB | 1276569 |
-| Sean Tucker | RB/TB | 1182186 |
-| Cade Otton | TE/TB | 300564 |
-| Washington Commanders | DEF/WAS | 245147 |
-| Ted Hurst III | WR/TB | 214278 |
-| Raheim Sanders | RB/CLE | 208792 |
-| Jason Sanders | K/NYJ | 185715 |
-| Quentin Johnston | WR/LAC | 125237 |
-| Tommy Tremble | TE/CAR | 119880 |
-| Tyler Higbee | TE/LAR | 87057 |
-| Pat Bryant | WR/DEN | 76464 |
-| Tampa Bay Buccaneers | DEF/TB | 72475 |
-| Shedeur Sanders | QB/CLE | 68472 |
-| Konata Mumpfield | WR/LAR | 67032 |
-| Matthew Stafford | QB/LAR | 60453 |
+| Josh Williams | RB/TB | 942831 |
+| Sean Tucker | RB/TB | 743616 |
+| Cade Otton | TE/TB | 263916 |
+| Washington Commanders | DEF/WAS | 200865 |
+| Ted Hurst III | WR/TB | 171240 |
+| Raheim Sanders | RB/CLE | 165656 |
+| Jason Sanders | K/NYJ | 162755 |
+| Tommy Tremble | TE/CAR | 105836 |
+| Quentin Johnston | WR/LAC | 98056 |
+| Tyler Higbee | TE/LAR | 74196 |
+| Pat Bryant | WR/DEN | 65576 |
+| Konata Mumpfield | WR/LAR | 60732 |
+| Tampa Bay Buccaneers | DEF/TB | 58770 |
+| Shedeur Sanders | QB/CLE | 57512 |
+| Jonnu Smith | TE/GB | 50421 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 359303 |
-| Chris Rodriguez Jr. | RB/JAX | 253692 |
-| Tucker Kraft | TE/GB | 159000 |
-| Cleveland Browns | DEF/CLE | 151389 |
-| Isiah Pacheco | RB/DET | 133424 |
-| Devin Singletary | RB/NYG | 128376 |
-| Jacksonville Jaguars | DEF/JAX | 106938 |
-| Emmett Johnson | RB/KC | 104724 |
-| Las Vegas Raiders | DEF/LV | 104412 |
-| Fernando Mendoza | QB/LV | 86424 |
-| Raheim Sanders | RB/CLE | 84176 |
-| Detroit Lions | DEF/DET | 83079 |
-| Brenton Strange | TE/JAX | 82719 |
-| Joe Milton | QB/PHI | 78200 |
-| Darren Waller | TE/CAR | 78156 |
+| Sione Vaki | RB/DET | 269395 |
+| Chris Rodriguez Jr. | RB/JAX | 192222 |
+| Tucker Kraft | TE/GB | 133216 |
+| Cleveland Browns | DEF/CLE | 116501 |
+| Devin Singletary | RB/NYG | 102726 |
+| Isiah Pacheco | RB/DET | 102536 |
+| Jacksonville Jaguars | DEF/JAX | 85752 |
+| Las Vegas Raiders | DEF/LV | 79836 |
+| Emmett Johnson | RB/KC | 79488 |
+| Detroit Lions | DEF/DET | 67563 |
+| Fernando Mendoza | QB/LV | 66560 |
+| Raheim Sanders | RB/CLE | 65336 |
+| Joe Milton | QB/PHI | 63392 |
+| Brenton Strange | TE/JAX | 63270 |
+| Darren Waller | TE/CAR | 63072 |
 
 
 ---
@@ -1783,10 +1805,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Zach Frazier | OL/PIT | Doubtful | Questionable |
-| Dell Pettus | DB/FA | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -1800,7 +1819,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Gardner Minshew II | QB/ARI | IR | — | — |
 | Jalen Brooks | WR/ARI | IR | — | — |
 | James Conner | RB/ARI | IR | — | — |
-| Jeremiyah Love | RB/ARI | IR | — | Love (ankle) practiced in a limited fashion Wednesday, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) |
+| Jeremiyah Love | RB/ARI | IR | — | Love (ankle) is practicing Thursday for a second straight day, according to Bo Brack of GoPHNX.com. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) |
 | Joey Blount | DB/ARI | IR | — | — |
 | Jon Gaines II | OL/ARI | Questionable | — | — |
 | Jordan Burch | DL/ARI | IR | — | — |
@@ -2322,7 +2341,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | L'Jarius Sneed | CB/KC | IR | — | — |
 | Melvin Smith Jr. | DB/KC | IR | — | — |
 | Omarr Norman-Lott | DT/KC | Questionable | — | — |
-| Patrick Mahomes | QB/KC | Questionable | — | Mahomes completed 16 of 29 passes for 174 yards with no touchdowns or interceptions and rushed three times for two yards in the Chiefs' 13-10 loss to the Bills on Thursday. He also fumbled twice but recovered on each occasion. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/patrick-mahomes-11839)) |
+| Patrick Mahomes | QB/KC | Questionable | — | Chiefs QB Patrick Mahomes expects to play vs. the Patriots, and he said he doesn't anticipate that he'll have any limitations despite straining his hamstring. ([link](https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots)) |
 | Tyquan Thornton | WR/KC | IR | — | — |
 | Alec Ingold | FB/LAC | IR | — | — |
 | Branson Taylor | OL/LAC | IR | — | — |
@@ -2409,7 +2428,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Michael Briscoe | WR/MIN | Out | — | — |
 | Myles Price | WR/MIN | Questionable | — | — |
 | Nick Samac | C/MIN | IR | — | — |
-| T.J. Hockenson | TE/MIN | Questionable | — | Head coach Kevin O'Connell said Hockenson (illness/chest) won't practice Wednesday, but he's hopeful the tight end will return to drills Thursday, Ben Goessling of The Minnesota Star Tribune reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) |
+| T.J. Hockenson | TE/MIN | Questionable | — | Hockenson (illness/chest) returned to practice Thursday, Kevin Seifert of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) |
 | Tyler Batty | DL/MIN | IR | — | — |
 | A.J. Brown | WR/NE | IR | — | The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aj-brown-13432)) |
 | Caleb Lomu | OT/NE | Doubtful | — | — |
@@ -2446,7 +2465,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Tyler Shough | QB/NO | Out | — | Saints QB Tyler Shough said his shoulder has been responding well to treatment but it's too early to say if he can avoid getting season-ending surgery. ([link](https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return)) |
 | Braxton Berrios | WR/NYG | IR | — | — |
 | Brian Burns | DE/NYG | IR | — | — |
-| Bryan Hudson | OL/NYG | Doubtful | — | — |
+| Bryan Hudson | OL/NYG | Doubtful | — | Giants center Bryan Hudson will miss the rest of the season with an ankle injury, sources told ESPN, with John Michael Schmitz returning to the starting role. ([link](https://www.espn.com/nfl/story/_/id/50811093/sources-giants-lose-center-bryan-hudson-rest-season)) |
 | Calvin Austin III | WR/NYG | IR | — | — |
 | Charlie Jones | WR/NYG | Out | — | — |
 | Chauncey Golston | DE/NYG | IR | — | — |
@@ -2567,7 +2586,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Peter Skoronski | OL/TEN | IR | — | — |
 | Tommy Townsend | P/TEN | IR | — | — |
 | Tony Adams | DB/TEN | Questionable | — | — |
-| Tony Pollard | RB/TEN | Questionable | — | Pollard rushed 20 times for 75 yards and brought in all five targets for 17 yards in the Titans' 37-20 loss to the Jaguars on Sunday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tony-pollard-13590)) |
+| Tony Pollard | RB/TEN | Questionable | — | Pollard (ankle) was spotted on the field for the start of Thursday's practice, Turron Davenport of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tony-pollard-13590)) |
 | Truman Jones | DE/TEN | Questionable | — | — |
 | Tyjae Spears | RB/TEN | IR | — | Head coach Robert Saleh said Friday that Spears (ankle) is trending in the right direction to play Sunday against the Ravens, Terry McCormick of TitanInsider.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyjae-spears-16941)) |
 | Wan'Dale Robinson | WR/TEN | IR | — | The Titans placed Robinson (ankle) on injured reserve Tuesday, Jim Wyatt of the team's official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/wandale-robinson-15838)) |
