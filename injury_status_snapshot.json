@@ -689,7 +689,7 @@
     "name": "Zach Frazier",
     "pos": "OL",
     "since": "",
-    "status": "Doubtful",
+    "status": "Questionable",
     "team": "PIT"
   },
   "11693": {
@@ -1062,13 +1062,6 @@
     "since": "",
     "status": "IR",
     "team": "GB"
-  },
-  "12115": {
-    "name": "Dell Pettus",
-    "pos": "DB",
-    "since": "",
-    "status": "Questionable",
-    "team": "FA"
   },
   "12124": {
     "name": "Isaiah Johnson",

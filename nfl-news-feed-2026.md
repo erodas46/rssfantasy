@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-17 05:01 UTC_ · 1618 items total · 1602/1618 matched to a player
+_Last updated: 2026-12-17 16:58 UTC_ · 1619 items total · 1603/1619 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,7 @@ _Last updated: 2026-12-17 05:01 UTC_ · 1618 items total · 1602/1618 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Parker Washington | WR/JAX | NEWS | — | Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Parker Washington | WR/JAX | INJURY | — | Washington (shoulder) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Trevor Lawrence | QB/JAX | INJURY | — | Lawrence (concussion) was listed as a non-participant in practice Wednesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
 | 2026-12-16 | Bhayshul Tuten | RB/JAX | INJURY | — | Tuten (ankle/foot) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bhayshul-tuten-18524)) | Rotowire |
@@ -107,6 +108,7 @@ _Last updated: 2026-12-17 05:01 UTC_ · 1618 items total · 1602/1618 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-17 | Parker Washington | WR/JAX | NEWS | — | Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Parker Washington | WR/JAX | INJURY | — | Washington (shoulder) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) | Rotowire |
 | 2026-12-16 | Trevor Lawrence | QB/JAX | INJURY | — | Lawrence (concussion) was listed as a non-participant in practice Wednesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
 | 2026-12-16 | Bhayshul Tuten | RB/JAX | INJURY | — | Tuten (ankle/foot) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bhayshul-tuten-18524)) | Rotowire |
@@ -1736,41 +1738,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sean Tucker | RB/TB | 3769146 |
-| Josh Williams | RB/TB | 2428272 |
-| Raheim Sanders | RB/CLE | 572712 |
-| Ted Hurst III | WR/TB | 492942 |
-| Cade Otton | TE/TB | 492918 |
-| Washington Commanders | DEF/WAS | 455959 |
-| Jason Sanders | K/NYJ | 334045 |
-| Quentin Johnston | WR/LAC | 314839 |
-| Tommy Tremble | TE/CAR | 253976 |
-| Tyler Higbee | TE/LAR | 158238 |
-| Tampa Bay Buccaneers | DEF/TB | 148625 |
-| Pat Bryant | WR/DEN | 130504 |
-| Jonnu Smith | TE/GB | 124705 |
-| Isiah Pacheco | RB/DET | 116096 |
-| Shedeur Sanders | QB/CLE | 110048 |
+| Josh Williams | RB/TB | 1276569 |
+| Sean Tucker | RB/TB | 1182186 |
+| Cade Otton | TE/TB | 300564 |
+| Washington Commanders | DEF/WAS | 245147 |
+| Ted Hurst III | WR/TB | 214278 |
+| Raheim Sanders | RB/CLE | 208792 |
+| Jason Sanders | K/NYJ | 185715 |
+| Quentin Johnston | WR/LAC | 125237 |
+| Tommy Tremble | TE/CAR | 119880 |
+| Tyler Higbee | TE/LAR | 87057 |
+| Pat Bryant | WR/DEN | 76464 |
+| Tampa Bay Buccaneers | DEF/TB | 72475 |
+| Shedeur Sanders | QB/CLE | 68472 |
+| Konata Mumpfield | WR/LAR | 67032 |
+| Matthew Stafford | QB/LAR | 60453 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 923552 |
-| Chris Rodriguez Jr. | RB/JAX | 564858 |
-| Cleveland Browns | DEF/CLE | 328202 |
-| Tucker Kraft | TE/GB | 283192 |
-| Isiah Pacheco | RB/DET | 269984 |
-| Devin Singletary | RB/NYG | 252108 |
-| Las Vegas Raiders | DEF/LV | 233250 |
-| Jacksonville Jaguars | DEF/JAX | 216060 |
-| Brenton Strange | TE/JAX | 196668 |
-| Emmett Johnson | RB/KC | 189261 |
-| Fernando Mendoza | QB/LV | 185608 |
-| Michael Mayer | TE/LV | 157950 |
-| Joe Milton | QB/PHI | 155972 |
-| Konata Mumpfield | WR/LAR | 151650 |
-| Darren Waller | TE/CAR | 150759 |
+| Sione Vaki | RB/DET | 359303 |
+| Chris Rodriguez Jr. | RB/JAX | 253692 |
+| Tucker Kraft | TE/GB | 159000 |
+| Cleveland Browns | DEF/CLE | 151389 |
+| Isiah Pacheco | RB/DET | 133424 |
+| Devin Singletary | RB/NYG | 128376 |
+| Jacksonville Jaguars | DEF/JAX | 106938 |
+| Emmett Johnson | RB/KC | 104724 |
+| Las Vegas Raiders | DEF/LV | 104412 |
+| Fernando Mendoza | QB/LV | 86424 |
+| Raheim Sanders | RB/CLE | 84176 |
+| Detroit Lions | DEF/DET | 83079 |
+| Brenton Strange | TE/JAX | 82719 |
+| Joe Milton | QB/PHI | 78200 |
+| Darren Waller | TE/CAR | 78156 |
 
 
 ---
@@ -1783,95 +1785,8 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 | Player | Pos/Team | From | To |
 |---|---|---|---|
-| Kyle Pitts Sr. | TE/ATL | (unlisted) | Questionable |
-| John Franklin-Myers | DT/TEN | (unlisted) | Questionable |
-| Rachaad White | RB/WAS | (unlisted) | Questionable |
-| Anthony Nelson | LB/TB | (unlisted) | Questionable |
-| Isaiah McGuire | DL/CLE | (unlisted) | Questionable |
-| Kimani Vidal | RB/LAC | Doubtful | Out |
-| Naquan Jones | DT/HOU | (unlisted) | Questionable |
-| Brandon Dorlus | DE/ATL | (unlisted) | Questionable |
-| Jalen Nailor | WR/LV | (unlisted) | Questionable |
-| Josh Uche | LB/MIA | (unlisted) | Questionable |
-| Tucker Kraft | TE/GB | Out | IR |
-| Amik Robertson | CB/WAS | (unlisted) | Questionable |
-| Kelvin Banks Jr. | OL/NO | (unlisted) | Questionable |
-| Logan Hall | DL/HOU | (unlisted) | Questionable |
-| Chop Robinson | DE/MIA | (unlisted) | Questionable |
-| Myles Garrett | DE/LAR | (unlisted) | Questionable |
-| Tony Pollard | RB/TEN | (unlisted) | Questionable |
-| Isaiah Stalbird | LB/NO | (unlisted) | Questionable |
-| Francis Mauigoa | OT/NYG | (unlisted) | Questionable |
-| Jordan Magee | LB/WAS | (unlisted) | Questionable |
-| Antonio Johnson | DB/JAX | (unlisted) | Questionable |
-| Bhayshul Tuten | RB/JAX | (unlisted) | Questionable |
-| Chris Boswell | K/PIT | (unlisted) | Questionable |
-| Devon Key | DB/DEN | (unlisted) | Questionable |
-| B.J. Hill | DT/CIN | (unlisted) | Questionable |
-| Micah Parsons | LB/GB | (unlisted) | Questionable |
-| Feleipe Franks | TE/CAR | (unlisted) | Questionable |
-| Charlie Smyth | K/NO | (unlisted) | Questionable |
-| Melvin Smith Jr. | DB/KC | (unlisted) | IR |
-| Quincy Riley | CB/NO | (unlisted) | Questionable |
-| Konata Mumpfield | WR/LAR | (unlisted) | Questionable |
-| Bryan Hudson | OL/NYG | Questionable | Doubtful |
-| Warren McClendon Jr. | OL/LAR | Out | IR |
-| Daiyan Henley | LB/LAC | Questionable | Out |
-| Lucas Patrick | G/WAS | (unlisted) | Questionable |
-| Xavier Gipson | WR/NYG | (unlisted) | Questionable |
-| Xavier Hutchinson | WR/HOU | (unlisted) | Questionable |
-| Derrick Brown | DT/CAR | (unlisted) | Questionable |
-| Kyren Williams | RB/LAR | (unlisted) | Questionable |
-| Reed Blankenship | DB/HOU | (unlisted) | Questionable |
-| Kaden Elliss | LB/NO | (unlisted) | Questionable |
-| Colson Yankoff | TE/WAS | (unlisted) | Questionable |
-| Cole Holcomb | LB/PIT | (unlisted) | Questionable |
-| Dennis Gardeck | LB/JAX | (unlisted) | Questionable |
-| Adonai Mitchell | WR/NYJ | (unlisted) | Questionable |
-| Zach Frazier | OL/PIT | (unlisted) | Doubtful |
-| K'Lavon Chaisson | LB/WAS | (unlisted) | Questionable |
-| Harrison Phillips | DT/NYJ | (unlisted) | Questionable |
-| Deommodore Lenoir | DB/SF | Questionable | Out |
-| Zay Flowers | WR/BAL | (unlisted) | Questionable |
-| Greg Dulcich | TE/MIA | (unlisted) | Questionable |
-| Harold Fannin Jr. | TE/CLE | (unlisted) | Questionable |
-| Drew Ogletree | TE/IND | (unlisted) | Questionable |
-| Damien Lewis | G/CAR | (unlisted) | Questionable |
-| Travis Homer | RB/PIT | Questionable | IR |
-| Zayne Anderson | DB/MIA | (unlisted) | Questionable |
-| C.J. Henderson | CB/ATL | (unlisted) | Questionable |
-| Tank Dell | WR/HOU | (unlisted) | Questionable |
-| Dante Trader Jr. | DB/MIA | (unlisted) | Questionable |
-| Josh Jacobs | RB/GB | (unlisted) | Questionable |
-| Brock Bowers | TE/LV | (unlisted) | Questionable |
-| Gervon Dexter Sr. | DL/ATL | (unlisted) | Questionable |
-| Trent McDuffie | DB/LAR | (unlisted) | Questionable |
-| Lukas Van Ness | DL/GB | (unlisted) | Questionable |
-| Scott Matlock | DT/LAC | Questionable | (cleared) |
-| Cameron Williams | OL/ATL | Questionable | (cleared) |
-| Upton Stout | CB/SF | Questionable | (cleared) |
-| JJ Pegues | DT/LV | Questionable | (cleared) |
-| Dorian Mausi | LB/TEN | Questionable | (cleared) |
-| Vega Ioane | OG/BAL | Questionable | (cleared) |
-| DeAndre Carter | WR/DET | Questionable | (cleared) |
-| Jarran Reed | DT/SEA | Questionable | (cleared) |
-| David Njoku | TE/LAC | Questionable | (cleared) |
-| Siran Neal | CB/SF | Questionable | (cleared) |
-| Luke Gifford | LB/SF | Questionable | (cleared) |
-| CeeDee Lamb | WR/DAL | Questionable | (cleared) |
-| Austin Jackson | T/MIA | Questionable | (cleared) |
-| Isaiah Rodgers | CB/MIN | Questionable | (cleared) |
-| Mac Jones | QB/SF | Questionable | (cleared) |
-| Rashod Bateman | WR/BAL | Questionable | (cleared) |
-| Javonte Williams | RB/DAL | Questionable | (cleared) |
-| Garret Wallow | LB/SF | Questionable | (cleared) |
-| Michael Carter II | CB/PHI | Questionable | (cleared) |
-| Shane Zylstra | TE/FA | Questionable | (cleared) |
-| Raheem Blackshear | RB/FA | Questionable | (cleared) |
-| Otito Ogbonnia | DL/DAL | Questionable | (cleared) |
-| Abraham Lucas | OL/SEA | Questionable | (cleared) |
-| Rashid Shaheed | WR/SEA | Questionable | (cleared) |
-| Kayshon Boutte | WR/HOU | Questionable | (cleared) |
+| Zach Frazier | OL/PIT | Doubtful | Questionable |
+| Dell Pettus | DB/FA | Questionable | (cleared) |
 
 **Full current report**
 
@@ -2118,7 +2033,6 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | David Woodward | LB/FA | NA | — | — |
 | De'Chavon Hayes | CB/FA | Out | — | — |
 | De'Shawn Rucker | CB/FA | Questionable | — | — |
-| Dell Pettus | DB/FA | Questionable | — | — |
 | Demetrius Flannigan-Fowles | LB/FA | Questionable | — | — |
 | Dennis Allen | —/FA | NA | — | — |
 | Dennis Houston | WR/FA | Questionable | — | — |
@@ -2390,7 +2304,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Jarrian Jones | DB/JAX | IR | — | — |
 | Matt Dickerson | DE/JAX | IR | — | — |
 | Parker Hughes | LB/JAX | IR | — | — |
-| Parker Washington | WR/JAX | Questionable | — | Washington (shoulder) was listed as a limited participant on Wednesday's injury report for the Jaguars. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) |
+| Parker Washington | WR/JAX | Questionable | — | Washington (shoulder) is on track to play Sunday against the Texans, Michael DiRocco of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/parker-washington-16690)) |
 | Sam Mustipher | OL/JAX | IR | — | — |
 | Trevor Lawrence | QB/JAX | Questionable | — | Lawrence (concussion) was listed as a non-participant in practice Wednesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) |
 | Walker Little | T/JAX | IR | — | — |
@@ -2592,7 +2506,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Sean Murphy-Bunting | CB/PIT | Questionable | — | — |
 | Sebastian Joseph-Day | DT/PIT | IR | — | — |
 | Travis Homer | RB/PIT | IR | — | — |
-| Zach Frazier | OL/PIT | Doubtful | — | — |
+| Zach Frazier | OL/PIT | Questionable | — | — |
 | Aaron Smith | LB/SEA | Questionable | — | — |
 | Anthony Bradford | OL/SEA | IR | — | — |
 | Bud Clark | DB/SEA | IR | — | — |
