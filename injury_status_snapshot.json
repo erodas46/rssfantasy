@@ -3709,6 +3709,13 @@
     "status": "IR",
     "team": "NYG"
   },
+  "5872": {
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "since": "",
+    "status": "Questionable",
+    "team": "SF"
+  },
   "5874": {
     "name": "Kaleb McGary",
     "pos": "T",
@@ -4651,7 +4658,7 @@
     "name": "Trevor Lawrence",
     "pos": "QB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "JAX"
   },
   "7531": {
