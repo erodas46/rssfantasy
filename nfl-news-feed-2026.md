@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-18 16:30 UTC_ · 1642 items total · 1625/1642 matched to a player
+_Last updated: 2026-12-18 20:51 UTC_ · 1647 items total · 1630/1647 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-18 16:30 UTC_ · 1642 items total · 1625/1642 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | T.J. Hockenson | TE/MIN | INJURY | — | Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
+| 2026-12-18 | Joe Burrow | QB/CIN | INJURY | — | Burrow (ribs) doesn't have an injury designation for Sunday's game against the Panthers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) | Rotowire |
+| 2026-12-18 | Mike Evans | WR/SF | INJURY | — | Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers "doesn't seem as bad" as his previous right Achilles issue, Matt Barrows of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) | Rotowire |
+| 2026-12-18 | Zay Flowers | WR/BAL | INJURY | — | Flowers (foot) doesn't have an injury designation for Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zay-flowers-16919)) | Rotowire |
+| 2026-12-18 | Brock Bowers | TE/LV | ROLE/DEPTH CHART | — | Coach Klint Kubiak noted Friday that Bowers (ankle) is in line to play more snaps Sunday against the Broncos than he did in his return to action versus the Chargers in Week 14, Ryan McFadden of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) | Rotowire |
 | 2026-12-18 | Trevor Lawrence | QB/JAX | INJURY | — | According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
 | 2026-12-18 | Ollie Gordon | RB/MIA | INJURY | — | Gordon (ankle) will be limited at Friday's practice, per coach Jeff Hafley, C. Isaiah Smalls II of the Miami Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
 | 2026-12-18 | Quinn Ewers | QB/MIA | NEWS | — | Ewers will start Sunday's game against the Texans, Michael DiRocco of ESPN.com Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/quinn-ewers-18505)) | Rotowire |
@@ -117,6 +122,11 @@ _Last updated: 2026-12-18 16:30 UTC_ · 1642 items total · 1625/1642 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | T.J. Hockenson | TE/MIN | INJURY | — | Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
+| 2026-12-18 | Joe Burrow | QB/CIN | INJURY | — | Burrow (ribs) doesn't have an injury designation for Sunday's game against the Panthers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) | Rotowire |
+| 2026-12-18 | Mike Evans | WR/SF | INJURY | — | Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers "doesn't seem as bad" as his previous right Achilles issue, Matt Barrows of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) | Rotowire |
+| 2026-12-18 | Zay Flowers | WR/BAL | INJURY | — | Flowers (foot) doesn't have an injury designation for Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zay-flowers-16919)) | Rotowire |
+| 2026-12-18 | Brock Bowers | TE/LV | ROLE/DEPTH CHART | — | Coach Klint Kubiak noted Friday that Bowers (ankle) is in line to play more snaps Sunday against the Broncos than he did in his return to action versus the Chargers in Week 14, Ryan McFadden of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) | Rotowire |
 | 2026-12-18 | Trevor Lawrence | QB/JAX | INJURY | — | According to head coach Liam Coen, Lawrence (concussion) will be ruled out for Sunday's game against the Texans, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
 | 2026-12-18 | Ollie Gordon | RB/MIA | INJURY | — | Gordon (ankle) will be limited at Friday's practice, per coach Jeff Hafley, C. Isaiah Smalls II of the Miami Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
 | 2026-12-18 | Quinn Ewers | QB/MIA | NEWS | — | Ewers will start Sunday's game against the Texans, Michael DiRocco of ESPN.com Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/quinn-ewers-18505)) | Rotowire |
@@ -1770,41 +1780,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Josh Williams | RB/TB | 610623 |
-| Tommy Tremble | TE/CAR | 395936 |
-| Sean Tucker | RB/TB | 278973 |
-| Washington Commanders | DEF/WAS | 193893 |
-| Cade Otton | TE/TB | 177318 |
-| Jason Sanders | K/NYJ | 148490 |
-| Raheim Sanders | RB/CLE | 123616 |
-| Emanuel Wilson | RB/SEA | 112338 |
-| Ted Hurst III | WR/TB | 111726 |
-| Konata Mumpfield | WR/LAR | 82368 |
-| Quinn Ewers | QB/JAX | 79533 |
-| Shedeur Sanders | QB/CLE | 74048 |
-| Quentin Johnston | WR/LAC | 69594 |
-| Matthew Stafford | QB/LAR | 62937 |
-| Tyler Higbee | TE/LAR | 56997 |
+| Josh Williams | RB/TB | 503901 |
+| Tommy Tremble | TE/CAR | 454120 |
+| Raheim Sanders | RB/CLE | 217312 |
+| Sean Tucker | RB/TB | 214686 |
+| Washington Commanders | DEF/WAS | 164129 |
+| Cade Otton | TE/TB | 135564 |
+| Emanuel Wilson | RB/SEA | 131436 |
+| Jason Sanders | K/NYJ | 127020 |
+| Quinn Ewers | QB/JAX | 121086 |
+| Ted Hurst III | WR/TB | 97386 |
+| Konata Mumpfield | WR/LAR | 83034 |
+| Shedeur Sanders | QB/CLE | 78600 |
+| Matthew Stafford | QB/LAR | 65880 |
+| Geno Smith | QB/NYJ | 55588 |
+| Quentin Johnston | WR/LAC | 52605 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 200697 |
-| Darren Waller | TE/CAR | 164817 |
-| Chris Rodriguez Jr. | RB/JAX | 154845 |
-| Isiah Pacheco | RB/DET | 114616 |
-| Tucker Kraft | TE/GB | 97764 |
-| Cleveland Browns | DEF/CLE | 93639 |
-| Devin Singletary | RB/NYG | 85320 |
-| Jacksonville Jaguars | DEF/JAX | 77322 |
-| Las Vegas Raiders | DEF/LV | 71394 |
-| Brenton Strange | TE/JAX | 66996 |
-| Detroit Lions | DEF/DET | 66591 |
-| Emmett Johnson | RB/KC | 60093 |
-| Raheim Sanders | RB/CLE | 57656 |
-| Joe Milton | QB/PHI | 56244 |
-| Fernando Mendoza | QB/LV | 54144 |
+| Sione Vaki | RB/DET | 178493 |
+| Darren Waller | TE/CAR | 170451 |
+| Chris Rodriguez Jr. | RB/JAX | 134685 |
+| Isiah Pacheco | RB/DET | 117184 |
+| Tucker Kraft | TE/GB | 85068 |
+| Cleveland Browns | DEF/CLE | 78554 |
+| Devin Singletary | RB/NYG | 74340 |
+| Jacksonville Jaguars | DEF/JAX | 66678 |
+| Brenton Strange | TE/JAX | 65430 |
+| Las Vegas Raiders | DEF/LV | 59910 |
+| Detroit Lions | DEF/DET | 57222 |
+| Emmett Johnson | RB/KC | 54540 |
+| Joe Milton | QB/PHI | 48768 |
+| Raheim Sanders | RB/CLE | 48384 |
+| Fernando Mendoza | QB/LV | 47408 |
 
 
 ---
@@ -1815,10 +1825,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Deebo Samuel Sr. | WR/SF | (unlisted) | Questionable |
-| Trevor Lawrence | QB/JAX | Questionable | Out |
+_None since last run._
 
 **Full current report**
 
@@ -1892,7 +1899,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Trey Hendrickson | DE/BAL | Questionable | — | — |
 | Tyler Huntley | QB/BAL | IR | — | Ravens head coach Jesse Minter said Tuesday that Huntley (toe) could be a candidate for injured reserve, Sam Cohn of The Baltimore Sunreports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyler-huntley-14563)) |
 | Tyler Loop | K/BAL | IR | — | — |
-| Zay Flowers | WR/BAL | Questionable | — | Flowers (foot) was a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zay-flowers-16919)) |
+| Zay Flowers | WR/BAL | Questionable | — | Flowers (foot) doesn't have an injury designation for Sunday's game against the Steelers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/zay-flowers-16919)) |
 | Dee Alford | DB/BUF | IR | — | — |
 | Dorian Strong | CB/BUF | PUP | — | — |
 | Greg Rousseau | DE/BUF | Questionable | — | Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury. ([link](https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers)) |
@@ -1939,7 +1946,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Cashius Howell | DL/CIN | IR | — | — |
 | Erick All Jr. | TE/CIN | IR | — | — |
 | Ja'Sir Taylor | DB/CIN | IR | — | — |
-| Joe Burrow | QB/CIN | Questionable | — | Burrow (illness) does not have an injury designation ahead of Monday's game against the Commanders. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) |
+| Joe Burrow | QB/CIN | Questionable | — | Burrow (ribs) doesn't have an injury designation for Sunday's game against the Panthers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) |
 | Oren Burks | LB/CIN | IR | — | — |
 | Samaje Perine | RB/CIN | Questionable | — | — |
 | Tanner Hudson | TE/CIN | IR | — | — |
@@ -2409,7 +2416,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Trent McDuffie | DB/LAR | Questionable | — | — |
 | Warren McClendon Jr. | OL/LAR | IR | — | — |
 | Brennan Jackson | DE/LV | IR | — | — |
-| Brock Bowers | TE/LV | Questionable | — | Bowers (ankle) was a limited participant in Wednesday's practice, Ryan McFadden of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) |
+| Brock Bowers | TE/LV | Questionable | — | Coach Klint Kubiak noted Friday that Bowers (ankle) is in line to play more snaps Sunday against the Broncos than he did in his return to action versus the Chargers in Week 14, Ryan McFadden of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) |
 | Chigozie Anusiem | CB/LV | IR | — | — |
 | Connor Heyward | RB/LV | Questionable | — | — |
 | Darrell Luter Jr. | CB/LV | Questionable | — | — |
@@ -2450,7 +2457,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Michael Briscoe | WR/MIN | Out | — | — |
 | Myles Price | WR/MIN | Questionable | — | — |
 | Nick Samac | C/MIN | IR | — | — |
-| T.J. Hockenson | TE/MIN | Questionable | — | Hockenson (illness/chest) returned to practice Thursday, Kevin Seifert of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) |
+| T.J. Hockenson | TE/MIN | Questionable | — | Hockenson (chest/illness) is listed as questionable for Sunday's game against the Lions. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) |
 | Tyler Batty | DL/MIN | IR | — | — |
 | A.J. Brown | WR/NE | IR | — | The Patriots placed Brown (hamstring) on injured reserve Saturday, Mike Reiss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aj-brown-13432)) |
 | Caleb Lomu | OT/NE | Doubtful | — | — |
@@ -2591,7 +2598,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Kurtis Rourke | QB/SF | Out | — | — |
 | Malik Mustapha | DB/SF | IR | — | — |
 | Mikail Kamara | DE/SF | IR | — | — |
-| Mike Evans | WR/SF | Out | — | Evans (Achilles) is listed as active Thursday at the Chargers, Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) |
+| Mike Evans | WR/SF | Out | — | Head coach Kyle Shanahan said Friday that the left Achilles injury suffered by Evans during Thursday's win at the Chargers "doesn't seem as bad" as his previous right Achilles issue, Matt Barrows of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) |
 | Nick Martin | LB/SF | IR | — | — |
 | Nick Zakelj | OL/SF | IR | — | — |
 | Ricky Pearsall | WR/SF | IR | — | Pearsall (knee) is one of the few prominent athletes to have surgery on an isolated PCL injury, making it difficult to set expectations for rehab length or a potential return to pre-injury form, Eric Branch of the San Francisco Chronicle reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/ricky-pearsall-17761)) |
