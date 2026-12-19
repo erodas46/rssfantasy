@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-19 04:22 UTC_ · 1652 items total · 1635/1652 matched to a player
+_Last updated: 2026-12-19 15:37 UTC_ · 1652 items total · 1635/1652 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -1785,41 +1785,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 309968 |
-| Tommy Tremble | TE/CAR | 304220 |
-| Josh Williams | RB/TB | 282015 |
-| Quinn Ewers | QB/JAX | 136764 |
-| Sean Tucker | RB/TB | 113022 |
-| Emanuel Wilson | RB/SEA | 101763 |
-| Washington Commanders | DEF/WAS | 76853 |
-| Jason Sanders | K/NYJ | 73605 |
-| Ted Hurst III | WR/TB | 65142 |
-| Shedeur Sanders | QB/CLE | 64040 |
-| Cade Otton | TE/TB | 60606 |
-| Konata Mumpfield | WR/LAR | 53856 |
-| Matthew Stafford | QB/LAR | 47304 |
-| Geno Smith | QB/NYJ | 39628 |
-| Dylan Sampson | RB/CLE | 36185 |
+| Raheim Sanders | RB/CLE | 388056 |
+| Tommy Tremble | TE/CAR | 247732 |
+| Josh Williams | RB/TB | 207000 |
+| Quinn Ewers | QB/JAX | 149103 |
+| Sean Tucker | RB/TB | 88974 |
+| Emanuel Wilson | RB/SEA | 81864 |
+| Shedeur Sanders | QB/CLE | 60424 |
+| Jason Sanders | K/NYJ | 59460 |
+| Washington Commanders | DEF/WAS | 57967 |
+| Ted Hurst III | WR/TB | 54528 |
+| Cade Otton | TE/TB | 47976 |
+| Matthew Stafford | QB/LAR | 40797 |
+| Konata Mumpfield | WR/LAR | 40185 |
+| Dylan Sampson | RB/CLE | 37550 |
+| Seth McGowan | RB/IND | 35600 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Sione Vaki | RB/DET | 142247 |
-| Isiah Pacheco | RB/DET | 141672 |
-| Darren Waller | TE/CAR | 84510 |
-| Chris Rodriguez Jr. | RB/JAX | 79965 |
-| Brenton Strange | TE/JAX | 46143 |
-| Devin Singletary | RB/NYG | 42282 |
-| Tucker Kraft | TE/GB | 40932 |
-| Cleveland Browns | DEF/CLE | 40635 |
-| Jacksonville Jaguars | DEF/JAX | 36066 |
-| Emmett Johnson | RB/KC | 35856 |
-| Josh Williams | RB/TB | 30276 |
-| AJ Barner | TE/SEA | 28968 |
-| Detroit Lions | DEF/DET | 28881 |
-| Michael Mayer | TE/LV | 28629 |
-| Fernando Mendoza | QB/LV | 27688 |
+| Isiah Pacheco | RB/DET | 147272 |
+| Sione Vaki | RB/DET | 129479 |
+| Chris Rodriguez Jr. | RB/JAX | 66726 |
+| Darren Waller | TE/CAR | 60696 |
+| Brenton Strange | TE/JAX | 41553 |
+| Devin Singletary | RB/NYG | 36207 |
+| Cleveland Browns | DEF/CLE | 31612 |
+| Tucker Kraft | TE/GB | 30856 |
+| Emmett Johnson | RB/KC | 30330 |
+| Josh Williams | RB/TB | 29844 |
+| Jacksonville Jaguars | DEF/JAX | 29166 |
+| AJ Barner | TE/SEA | 23826 |
+| Emanuel Wilson | RB/SEA | 23760 |
+| Michael Mayer | TE/LV | 23328 |
+| Samaje Perine | RB/CIN | 22684 |
 
 
 ---
@@ -1830,118 +1830,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Bucky Irving | RB/TB | Questionable | Out |
-| Devontez Walker | WR/BAL | Questionable | Out |
-| Tyler Lacy | DE/DET | Questionable | Out |
-| Truman Jones | DE/TEN | Questionable | Out |
-| Justin Skule | OT/TB | Questionable | Out |
-| Jack Sawyer | DL/PIT | Questionable | Out |
-| Will Mallory | TE/IND | Questionable | Out |
-| Isiah Pacheco | RB/DET | Questionable | Out |
-| Josh Wallace | DB/LAR | Questionable | Out |
-| Patrick Jones II | DE/CAR | Questionable | Out |
-| Trey Hendrickson | DE/BAL | Questionable | IR |
-| JJ Pegues | DT/LV | (unlisted) | Questionable |
-| Jonathon Cooper | DL/DEN | Questionable | Out |
-| Billy Bowman Jr. | DB/ATL | Questionable | Out |
-| Jalen McLeod | DE/JAX | Questionable | Out |
-| Sean Murphy-Bunting | CB/PIT | Questionable | Out |
-| Martin Emerson Jr. | DB/NO | Questionable | Out |
-| Marlin Klein | TE/HOU | Questionable | Out |
-| Francis Mauigoa | OT/NYG | Questionable | Out |
-| Teagan Quitoriano | TE/ARI | (unlisted) | Questionable |
-| Pete Werner | LB/NO | Questionable | Out |
-| Feleipe Franks | TE/CAR | Questionable | Out |
-| Darnell Mooney | WR/NYG | Questionable | Out |
-| Charles Omenihu | DE/WAS | Questionable | Out |
-| Omar Speights | LB/LAR | Doubtful | Out |
-| Quinshon Judkins | RB/CLE | Questionable | Out |
-| Arden Key | DE/IND | Questionable | Out |
-| Jaydn Ott | RB/KC | (unlisted) | Questionable |
-| Mike Hall Jr. | DT/CLE | Questionable | Out |
-| Sione Vaki | RB/DET | Questionable | Out |
-| Jaylon Moore | OL/KC | (unlisted) | Questionable |
-| Kamal Hadden | DB/GB | (unlisted) | Questionable |
-| Drew Ogletree | TE/IND | Questionable | Out |
-| Johnathan Edwards | DB/IND | (unlisted) | Questionable |
-| Zayne Anderson | DB/MIA | (unlisted) | Questionable |
-| Karl Brooks | DT/GB | Doubtful | Out |
-| Dante Trader Jr. | DB/MIA | Questionable | Doubtful |
-| Antoine Winfield Jr. | DB/TB | Questionable | Out |
-| Kaevon Merriweather | DB/JAX | (unlisted) | Questionable |
-| Nate Wiggins | CB/BAL | Questionable | Out |
-| Ed Ingram | G/HOU | Questionable | Out |
-| Keyon Martin | CB/BAL | Questionable | Out |
-| Justin Walley | CB/IND | (unlisted) | Questionable |
-| Xavier Hutchinson | WR/HOU | Questionable | (cleared) |
-| Jonathan Mingo | WR/DAL | Questionable | (cleared) |
-| Lukas Van Ness | DL/GB | Questionable | (cleared) |
-| Gervon Dexter Sr. | DL/ATL | Questionable | (cleared) |
-| Sydney Brown | DB/ATL | Questionable | (cleared) |
-| Zach Harrison | DE/ATL | Questionable | (cleared) |
-| Jon Gaines II | OL/ARI | Questionable | (cleared) |
-| Antonio Johnson | DB/JAX | Questionable | (cleared) |
-| Xavier Gipson | WR/NYG | Questionable | (cleared) |
-| Eku Leota | LB/ARI | Questionable | (cleared) |
-| Cory Durden | DT/NE | Questionable | (cleared) |
-| Brock Bowers | TE/LV | Questionable | (cleared) |
-| Charlie Smyth | K/NO | Questionable | (cleared) |
-| Zach Frazier | OL/PIT | Questionable | (cleared) |
-| Max Melton | DB/ARI | Questionable | (cleared) |
-| Tykee Smith | DB/TB | Questionable | (cleared) |
-| Brandon Dorlus | DE/ATL | Questionable | (cleared) |
-| Jordan Magee | LB/WAS | Questionable | (cleared) |
-| Colson Yankoff | TE/WAS | Questionable | (cleared) |
-| Isaiah Johnson | DB/FA | Questionable | (cleared) |
-| Bhayshul Tuten | RB/JAX | Questionable | (cleared) |
-| Harold Fannin Jr. | TE/CLE | Questionable | (cleared) |
-| Kelvin Banks Jr. | OL/NO | Questionable | (cleared) |
-| Seth McLaughlin | OL/DET | Questionable | (cleared) |
-| Quincy Riley | CB/NO | Questionable | (cleared) |
-| Cody Simon | LB/ARI | Questionable | (cleared) |
-| Beaux Collins | WR/ATL | Questionable | (cleared) |
-| Myles Price | WR/MIN | Questionable | (cleared) |
-| Zachariah Branch | WR/ATL | Questionable | (cleared) |
-| Will Kacmarek | TE/MIA | Questionable | (cleared) |
-| Kendal Daniels | LB/ATL | Questionable | (cleared) |
-| Maliek Collins | DT/CLE | Questionable | (cleared) |
-| Lucas Patrick | G/WAS | Questionable | (cleared) |
-| Alvin Kamara | RB/NO | Questionable | (cleared) |
-| Jermaine Eluemunor | OL/NYG | Questionable | (cleared) |
-| B.J. Hill | DT/CIN | Questionable | (cleared) |
-| Harrison Phillips | DT/NYJ | Questionable | (cleared) |
-| Dennis Gardeck | LB/JAX | Questionable | (cleared) |
-| Josh Jacobs | RB/GB | Questionable | (cleared) |
-| Elgton Jenkins | G/CLE | Questionable | (cleared) |
-| Taylor Rapp | DB/DEN | Questionable | (cleared) |
-| Tytus Howard | OL/CLE | Questionable | (cleared) |
-| Chuma Edoga | OT/BAL | Questionable | (cleared) |
-| Joe Burrow | QB/CIN | Questionable | (cleared) |
-| Derrick Brown | DT/CAR | Questionable | (cleared) |
-| C.J. Henderson | CB/ATL | Questionable | (cleared) |
-| K'Lavon Chaisson | LB/WAS | Questionable | (cleared) |
-| Brandon Aiyuk | WR/WAS | Questionable | (cleared) |
-| Nnamdi Madubuike | DT/BAL | Questionable | (cleared) |
-| Amik Robertson | CB/WAS | Questionable | (cleared) |
-| J.R. Reed | DB/FA | IR | (cleared) |
-| Kyle Pitts Sr. | TE/ATL | Questionable | (cleared) |
-| Micah Parsons | LB/GB | Questionable | (cleared) |
-| Jevón Holland | DB/NYG | Questionable | (cleared) |
-| Dan Moore Jr. | OT/TEN | Questionable | (cleared) |
-| Naquan Jones | DT/HOU | Questionable | (cleared) |
-| Zonovan Knight | RB/ARI | Questionable | (cleared) |
-| Greg Dulcich | TE/MIA | Questionable | (cleared) |
-| Jalen Nailor | WR/LV | Questionable | (cleared) |
-| Connor Heyward | RB/LV | Questionable | (cleared) |
-| Marcus Jones | DB/NE | Questionable | (cleared) |
-| Trent McDuffie | DB/LAR | Questionable | (cleared) |
-| Cameron Thomas | DL/ATL | Questionable | (cleared) |
-| Spencer Burford | OL/LV | Questionable | (cleared) |
-| Jahmyr Gibbs | RB/DET | Questionable | (cleared) |
-| Tank Dell | WR/HOU | Questionable | (cleared) |
-| Zay Flowers | WR/BAL | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
