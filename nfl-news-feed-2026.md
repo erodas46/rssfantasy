@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-19 15:37 UTC_ · 1652 items total · 1635/1652 matched to a player
+_Last updated: 2026-12-19 19:58 UTC_ · 1657 items total · 1640/1657 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-19 15:37 UTC_ · 1652 items total · 1635/1652 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Malik Willis | QB/MIA | INJURY | — | Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) | Rotowire |
+| 2026-12-19 | Tommy DeVito | QB/NE | INJURY | — | DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
+| 2026-12-19 | Malik Willis | QB/MIA | INJURY | — | The Dolphins activated Willis (groin) from injured reserve Saturday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) | Rotowire |
+| 2026-12-19 | Denzel Boston | WR/CLE | INJURY | — | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
+| 2026-12-19 | Patrick Mahomes | QB/KC | INJURY | — | Head coach Andy Reid said Saturday that Mahomes (knee/hamstring) "will be able to do everything" against the Patriots on Monday, Sam McDowell of The Kansas City Star reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/patrick-mahomes-11839)) | Rotowire |
 | 2026-12-18 | Tommy DeVito | QB/NE | INJURY | — | DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
 | 2026-12-18 | Harold Fannin | TE/CLE | INJURY | — | Fannin (groin) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/harold-fannin-18472)) | Rotowire |
 | 2026-12-18 | Deebo Samuel | WR/SF | NEWS | — | Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
@@ -122,6 +127,11 @@ _Last updated: 2026-12-19 15:37 UTC_ · 1652 items total · 1635/1652 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-19 | Malik Willis | QB/MIA | INJURY | — | Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) | Rotowire |
+| 2026-12-19 | Tommy DeVito | QB/NE | INJURY | — | DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
+| 2026-12-19 | Malik Willis | QB/MIA | INJURY | — | The Dolphins activated Willis (groin) from injured reserve Saturday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) | Rotowire |
+| 2026-12-19 | Denzel Boston | WR/CLE | INJURY | — | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
+| 2026-12-19 | Patrick Mahomes | QB/KC | INJURY | — | Head coach Andy Reid said Saturday that Mahomes (knee/hamstring) "will be able to do everything" against the Patriots on Monday, Sam McDowell of The Kansas City Star reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/patrick-mahomes-11839)) | Rotowire |
 | 2026-12-18 | Tommy DeVito | QB/NE | INJURY | — | DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
 | 2026-12-18 | Harold Fannin | TE/CLE | INJURY | — | Fannin (groin) was a full participant in Friday's practice and doesn't have an injury designation for Sunday's game against the Giants, Chris Easterling of the Akron Beacon Journal reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/harold-fannin-18472)) | Rotowire |
 | 2026-12-18 | Deebo Samuel | WR/SF | NEWS | — | Samuel (shoulder) and Mike Evans (Achilles) aren't expected to require long-term absences after making early exits from Thursday's 31-21 win over the Chargers, Nick Wagoner of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
@@ -1785,41 +1795,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 388056 |
-| Tommy Tremble | TE/CAR | 247732 |
-| Josh Williams | RB/TB | 207000 |
-| Quinn Ewers | QB/JAX | 149103 |
-| Sean Tucker | RB/TB | 88974 |
-| Emanuel Wilson | RB/SEA | 81864 |
-| Shedeur Sanders | QB/CLE | 60424 |
-| Jason Sanders | K/NYJ | 59460 |
-| Washington Commanders | DEF/WAS | 57967 |
-| Ted Hurst III | WR/TB | 54528 |
-| Cade Otton | TE/TB | 47976 |
-| Matthew Stafford | QB/LAR | 40797 |
-| Konata Mumpfield | WR/LAR | 40185 |
-| Dylan Sampson | RB/CLE | 37550 |
-| Seth McGowan | RB/IND | 35600 |
+| Raheim Sanders | RB/CLE | 367664 |
+| Tommy Tremble | TE/CAR | 221884 |
+| Josh Williams | RB/TB | 129141 |
+| Quinn Ewers | QB/JAX | 77949 |
+| Sean Tucker | RB/TB | 72072 |
+| Emanuel Wilson | RB/SEA | 68868 |
+| Washington Commanders | DEF/WAS | 57610 |
+| Jason Sanders | K/NYJ | 57170 |
+| Ted Hurst III | WR/TB | 45684 |
+| Cade Otton | TE/TB | 43716 |
+| Shedeur Sanders | QB/CLE | 39128 |
+| Seth McGowan | RB/IND | 34584 |
+| Konata Mumpfield | WR/LAR | 30312 |
+| Pat Bryant | WR/DEN | 23064 |
+| Dylan Sampson | RB/CLE | 22920 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Isiah Pacheco | RB/DET | 147272 |
-| Sione Vaki | RB/DET | 129479 |
-| Chris Rodriguez Jr. | RB/JAX | 66726 |
-| Darren Waller | TE/CAR | 60696 |
-| Brenton Strange | TE/JAX | 41553 |
-| Devin Singletary | RB/NYG | 36207 |
-| Cleveland Browns | DEF/CLE | 31612 |
-| Tucker Kraft | TE/GB | 30856 |
-| Emmett Johnson | RB/KC | 30330 |
-| Josh Williams | RB/TB | 29844 |
-| Jacksonville Jaguars | DEF/JAX | 29166 |
-| AJ Barner | TE/SEA | 23826 |
-| Emanuel Wilson | RB/SEA | 23760 |
-| Michael Mayer | TE/LV | 23328 |
-| Samaje Perine | RB/CIN | 22684 |
+| Isiah Pacheco | RB/DET | 147480 |
+| Sione Vaki | RB/DET | 117656 |
+| Chris Rodriguez Jr. | RB/JAX | 59733 |
+| Darren Waller | TE/CAR | 51543 |
+| Brenton Strange | TE/JAX | 41697 |
+| Devin Singletary | RB/NYG | 31716 |
+| Cleveland Browns | DEF/CLE | 29505 |
+| Josh Williams | RB/TB | 27603 |
+| Jacksonville Jaguars | DEF/JAX | 27432 |
+| Tucker Kraft | TE/GB | 26964 |
+| Emmett Johnson | RB/KC | 25317 |
+| Samaje Perine | RB/CIN | 24164 |
+| Emanuel Wilson | RB/SEA | 21870 |
+| AJ Barner | TE/SEA | 21522 |
+| Detroit Lions | DEF/DET | 20529 |
 
 
 ---
@@ -1938,7 +1948,7 @@ _None since last run._
 | Alex Wright | DL/CLE | IR | — | — |
 | Carson Schwesinger | LB/CLE | IR | — | — |
 | Damarri Mathis | DB/CLE | IR | — | — |
-| Denzel Boston | WR/CLE | Questionable | — | Boston (quad) remained limited at practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) |
+| Denzel Boston | WR/CLE | Questionable | — | Boston (quadriceps) has cleared the league's concussion protocol but remains questionable for Sunday's game against the Giants. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) |
 | Deshaun Watson | QB/CLE | IR | — | Watson who suffered a fractured left tibial plateau and lateral ligament damage during Sunday night's loss to the Raiders, also suffered a torn left ACL, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deshaun-watson-11712)) |
 | Jeremiah Owusu-Koramoah | LB/CLE | PUP | — | — |
 | Joe Royer | TE/CLE | PUP | — | — |
@@ -2404,7 +2414,7 @@ _None since last run._
 | De'Von Achane | RB/MIA | IR | — | The Dolphins placed Achane (knee) on injured reserve Monday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devon-achane-16661)) |
 | Jordan Phillips | DL/MIA | IR | — | — |
 | Malik Washington | WR/MIA | IR | — | Washington sustained a knee injury during Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-washington-17863)) |
-| Malik Willis | QB/MIA | IR | — | Willis (groin) was limited in practice Wednesday, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) |
+| Malik Willis | QB/MIA | IR | — | Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) |
 | Ollie Gordon II | RB/MIA | Questionable | — | — |
 | Rene Konga | DL/MIA | IR | — | — |
 | Rodney McGraw | DL/MIA | IR | — | — |
@@ -2441,7 +2451,7 @@ _None since last run._
 | Reggie Gilliam | RB/NE | Questionable | — | — |
 | Rhamondre Stevenson | RB/NE | Questionable | — | Stevenson went to the locker room in the second quarter of Thursday's game against the Vikings, per Chris Mason of MassLive, but was able to return to the game. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rhamondre-stevenson-15372)) |
 | Tanner Conner | TE/NE | Out | — | — |
-| Tommy DeVito | QB/NE | Questionable | — | DeVito (chest) remained a limited participant on Friday's injury report, according to Matt McMullen of the Chiefs' official site. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) |
+| Tommy DeVito | QB/NE | Questionable | — | DeVito (chest) is questionable for Monday's game against the Chiefs, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) |
 | TreVeyon Henderson | RB/NE | IR | — | Patriots RB TreVeyon Henderson was designated to return from IR, which means WR A.J. Brown's potential return will have to wait until the playoffs if the team makes it that far. ([link](https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs)) |
 | Will Campbell | OT/NE | Questionable | — | — |
 | Barion Brown | WR/NO | Out | — | — |
