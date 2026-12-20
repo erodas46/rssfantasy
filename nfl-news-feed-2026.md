@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-20 15:53 UTC_ · 1667 items total · 1650/1667 matched to a player
+_Last updated: 2026-12-20 20:20 UTC_ · 1672 items total · 1655/1672 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-20 15:53 UTC_ · 1667 items total · 1650/1667 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | Jaylen Wright | RB/MIA | NEWS | — | Wright (shoulder) has returned to Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaylen-wright-17800)) | Rotowire |
+| 2026-12-20 | Jacory Croskey-Merritt | RB/WAS | INJURY | — | Croskey-Merritt was evaluated for a concussion and cleared to return to Sunday's game against the Falcons, John Keim of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jacory-croskey-merritt-18811)) | Rotowire |
+| 2026-12-20 | Carnell Tate | WR/TEN | INJURY | — | Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carnell-tate-19268)) | Rotowire |
+| 2026-12-20 | Jake Ferguson | TE/DAL | NEWS | — | Ferguson (knee/ankle) is listed as inactive Sunday at the Rams, Nick Harris of the Fort Worth Star-Telegram reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jake-ferguson-15947)) | Rotowire |
+| 2026-12-20 | Jack Bech | WR/LV | INJURY | — | Bech (concussion/neck) is inactive for Sunday's game against the Broncos. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jack-bech-18457)) | Rotowire |
 | 2026-12-20 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
 | 2026-12-20 | Ollie Gordon | RB/MIA | NEWS | — | Gordon (ankle) isn't expected to play Sunday against the Packers, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
 | 2026-12-20 | Antonio Williams | WR/WAS | NEWS | — | Williams (knee) is considered "likely to play" Sunday against the Falcons, according to Ian Rapoport of NFL Network. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/antonio-williams-19237)) | Rotowire |
@@ -127,6 +132,11 @@ _Last updated: 2026-12-20 15:53 UTC_ · 1667 items total · 1650/1667 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | Jaylen Wright | RB/MIA | NEWS | — | Wright (shoulder) has returned to Sunday's game against the Packers, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaylen-wright-17800)) | Rotowire |
+| 2026-12-20 | Jacory Croskey-Merritt | RB/WAS | INJURY | — | Croskey-Merritt was evaluated for a concussion and cleared to return to Sunday's game against the Falcons, John Keim of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jacory-croskey-merritt-18811)) | Rotowire |
+| 2026-12-20 | Carnell Tate | WR/TEN | INJURY | — | Tate (ankle) has been ruled out for the rest of Sunday's game against the Colts, Paul Kuharsky of PaulKuharsky.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carnell-tate-19268)) | Rotowire |
+| 2026-12-20 | Jake Ferguson | TE/DAL | NEWS | — | Ferguson (knee/ankle) is listed as inactive Sunday at the Rams, Nick Harris of the Fort Worth Star-Telegram reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jake-ferguson-15947)) | Rotowire |
+| 2026-12-20 | Jack Bech | WR/LV | INJURY | — | Bech (concussion/neck) is inactive for Sunday's game against the Broncos. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jack-bech-18457)) | Rotowire |
 | 2026-12-20 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
 | 2026-12-20 | Ollie Gordon | RB/MIA | NEWS | — | Gordon (ankle) isn't expected to play Sunday against the Packers, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
 | 2026-12-20 | Antonio Williams | WR/WAS | NEWS | — | Williams (knee) is considered "likely to play" Sunday against the Falcons, according to Ian Rapoport of NFL Network. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/antonio-williams-19237)) | Rotowire |
@@ -1805,41 +1815,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 309168 |
-| Tommy Tremble | TE/CAR | 213396 |
-| Emanuel Wilson | RB/SEA | 144810 |
-| Josh Williams | RB/TB | 83322 |
-| Washington Commanders | DEF/WAS | 79842 |
-| Jason Sanders | K/NYJ | 67840 |
-| Sean Tucker | RB/TB | 60516 |
-| Quinn Ewers | QB/JAX | 58176 |
-| Ted Hurst III | WR/TB | 51330 |
-| Shedeur Sanders | QB/CLE | 50744 |
-| Cade Otton | TE/TB | 47778 |
-| Brandon McManus | K/LAR | 36264 |
-| Seth McGowan | RB/IND | 32752 |
-| Konata Mumpfield | WR/LAR | 29448 |
-| Caleb Douglas | WR/MIA | 27112 |
+| Raheim Sanders | RB/CLE | 341080 |
+| Tommy Tremble | TE/CAR | 249500 |
+| Emanuel Wilson | RB/SEA | 167796 |
+| Jason Sanders | K/NYJ | 124340 |
+| Brandon McManus | K/LAR | 102464 |
+| Josh Williams | RB/TB | 96120 |
+| Washington Commanders | DEF/WAS | 90090 |
+| Sean Tucker | RB/TB | 69588 |
+| Shedeur Sanders | QB/CLE | 63896 |
+| Quinn Ewers | QB/JAX | 63117 |
+| Ted Hurst III | WR/TB | 61956 |
+| Cade Otton | TE/TB | 55296 |
+| Trey Smack | K/GB | 43184 |
+| Tyler Higbee | TE/LAR | 42966 |
+| Seth McGowan | RB/IND | 37792 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Isiah Pacheco | RB/DET | 109624 |
-| Sione Vaki | RB/DET | 102823 |
-| Chris Rodriguez Jr. | RB/JAX | 73575 |
-| Darren Waller | TE/CAR | 66933 |
-| Brenton Strange | TE/JAX | 52083 |
-| Devin Singletary | RB/NYG | 44289 |
-| Josh Williams | RB/TB | 41670 |
-| Jacksonville Jaguars | DEF/JAX | 41352 |
-| Cleveland Browns | DEF/CLE | 38192 |
-| Tucker Kraft | TE/GB | 37836 |
-| Detroit Lions | DEF/DET | 30159 |
-| Emmett Johnson | RB/KC | 30105 |
-| Jake Bates | K/DET | 29656 |
-| Brian Robinson Jr. | RB/ATL | 29370 |
-| Malik Willis | QB/MIA | 28084 |
+| Isiah Pacheco | RB/DET | 125664 |
+| Sione Vaki | RB/DET | 122668 |
+| Chris Boswell | K/PIT | 122052 |
+| Darren Waller | TE/CAR | 89046 |
+| Chris Rodriguez Jr. | RB/JAX | 85104 |
+| Josh Williams | RB/TB | 61830 |
+| Brenton Strange | TE/JAX | 58311 |
+| Devin Singletary | RB/NYG | 54495 |
+| Tucker Kraft | TE/GB | 51092 |
+| Jacksonville Jaguars | DEF/JAX | 47808 |
+| Cleveland Browns | DEF/CLE | 45710 |
+| Brian Robinson Jr. | RB/ATL | 40206 |
+| Detroit Lions | DEF/DET | 39861 |
+| Emmett Johnson | RB/KC | 37476 |
+| Jake Bates | K/DET | 36232 |
 
 
 ---
@@ -1850,9 +1860,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Jeremy Chinn | DB/LV | (unlisted) | Questionable |
+_None since last run._
 
 **Full current report**
 
@@ -1979,7 +1987,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Quinshon Judkins | RB/CLE | Out | — | Judkins rushed 12 times for 42 yards and caught both of his targets for 24 yards in Sunday's 16-13 loss to the Raiders. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/quinshon-judkins-18516)) |
 | Teven Jenkins | OL/CLE | IR | — | — |
 | DaRon Bland | DB/DAL | IR | — | — |
-| Jake Ferguson | TE/DAL | Questionable | — | Ferguson (knee/ankle) "is not a slam dunk" to play Sunday against the Rams, according to Jeremy Fowler of ESPN.com. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jake-ferguson-15947)) |
+| Jake Ferguson | TE/DAL | Questionable | — | Ferguson (knee/ankle) is listed as inactive Sunday at the Rams, Nick Harris of the Fort Worth Star-Telegram reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jake-ferguson-15947)) |
 | KaVontae Turpin | WR/DAL | Questionable | — | — |
 | Kelvin Gilliam | DT/DAL | IR | — | — |
 | LT Overton | DE/DAL | IR | — | — |
@@ -2418,7 +2426,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Chigozie Anusiem | CB/LV | IR | — | — |
 | Darrell Luter Jr. | CB/LV | Questionable | — | — |
 | JJ Pegues | DT/LV | Questionable | — | — |
-| Jack Bech | WR/LV | Questionable | — | — |
+| Jack Bech | WR/LV | Questionable | — | Bech (concussion/neck) is inactive for Sunday's game against the Broncos. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jack-bech-18457)) |
 | Jackson Powers-Johnson | OL/LV | IR | — | — |
 | Jeremy Chinn | DB/LV | Questionable | — | — |
 | Justin Pickett | G/LV | IR | — | — |
