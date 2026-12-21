@@ -90,6 +90,13 @@
     "status": "IR",
     "team": "ARI"
   },
+  "10901": {
+    "name": "Keeanu Benton",
+    "pos": "NT",
+    "since": "",
+    "status": "Questionable",
+    "team": "PIT"
+  },
   "10914": {
     "name": "Daiyan Henley",
     "pos": "LB",
@@ -713,6 +720,13 @@
     "status": "Out",
     "team": "CLE"
   },
+  "11696": {
+    "name": "Roger Rosengarten",
+    "pos": "OL",
+    "since": "",
+    "status": "Questionable",
+    "team": "BAL"
+  },
   "11703": {
     "name": "Jalyx Hunt",
     "pos": "DL",
@@ -1018,7 +1032,7 @@
     "name": "Kameron Johnson",
     "pos": "WR",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "TB"
   },
   "12030": {
@@ -4038,13 +4052,6 @@
     "status": "Questionable",
     "team": "FA"
   },
-  "5652": {
-    "name": "Ian Park",
-    "pos": "G",
-    "since": "",
-    "status": "Out",
-    "team": "FA"
-  },
   "5691": {
     "name": "Mike Ford Jr.",
     "pos": "DB",
@@ -4444,6 +4451,13 @@
     "status": "Questionable",
     "team": "FA"
   },
+  "6214": {
+    "name": "Quincy Williams",
+    "pos": "LB",
+    "since": "",
+    "status": "Questionable",
+    "team": "CLE"
+  },
   "6218": {
     "name": "E.J. Speed",
     "pos": "LB",
@@ -4696,6 +4710,13 @@
     "status": "IR",
     "team": "WAS"
   },
+  "6793": {
+    "name": "Tristan Wirfs",
+    "pos": "T",
+    "since": "",
+    "status": "Questionable",
+    "team": "TB"
+  },
   "6798": {
     "name": "Jalen Reagor",
     "pos": "WR",
@@ -4870,6 +4891,13 @@
     "since": "",
     "status": "NA",
     "team": "FA"
+  },
+  "6980": {
+    "name": "Jon Runyan Jr.",
+    "pos": "G",
+    "since": "",
+    "status": "Questionable",
+    "team": "NYG"
   },
   "6987": {
     "name": "Hakeem Adeniji",
@@ -5372,7 +5400,7 @@
     "name": "Cole Van Lanen",
     "pos": "OL",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "JAX"
   },
   "7813": {
