@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-21 19:58 UTC_ · 1682 items total · 1665/1682 matched to a player
+_Last updated: 2026-12-21 23:19 UTC_ · 1687 items total · 1670/1687 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-21 19:58 UTC_ · 1682 items total · 1665/1682 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Amon-Ra St. Brown | WR/DET | INJURY | — | Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week 16 matchup with the Giants has yet to be determined, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for... ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
+| 2026-12-21 | Carson Beck | QB/ARI | NEWS | — | Head coach Mike LaFleur confirmed Monday that Beck will start the Cardinals' Week 16 game against the Saints, Darren Urban of the team's official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carson-beck-19287)) | Rotowire |
+| 2026-12-21 | Jeremiyah Love | RB/ARI | INJURY | — | Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) | Rotowire |
+| 2026-12-21 | Kedon Slovis | QB/ARI | ROLE/DEPTH CHART | — | Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kedon-slovis-17979)) | Rotowire |
+| 2026-12-21 | Amon-Ra St. Brown | WR/DET | INJURY | — | St. Brown received good news regarding tests on his injured ribs, according to Ian Rapoport of NFL Network, who indicates "there's even a chance" that the star wideout is able to play next Monday against the Giants. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
 | 2026-12-21 | Bijan Robinson | RB/ATL | INJURY | — | Head coach Kevin Stefanski said Monday that "there is nothing structurally wrong, nothing torn" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered "day-to-day," Tori McElhaney of the Falcons' official site reports.... ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) | Rotowire |
 | 2026-12-21 | Trevor Lawrence | QB/JAX | INJURY | — | Coach Liam Coen said Monday that Lawrence remains in the NFL's concussion protocol, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
 | 2026-12-21 | Drake London | WR/ATL | INJURY | — | Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-london-15868)) | Rotowire |
@@ -126,6 +131,11 @@ _Last updated: 2026-12-21 19:58 UTC_ · 1682 items total · 1665/1682 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | Amon-Ra St. Brown | WR/DET | INJURY | — | Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week 16 matchup with the Giants has yet to be determined, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for... ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
+| 2026-12-21 | Carson Beck | QB/ARI | NEWS | — | Head coach Mike LaFleur confirmed Monday that Beck will start the Cardinals' Week 16 game against the Saints, Darren Urban of the team's official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carson-beck-19287)) | Rotowire |
+| 2026-12-21 | Jeremiyah Love | RB/ARI | INJURY | — | Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) | Rotowire |
+| 2026-12-21 | Kedon Slovis | QB/ARI | ROLE/DEPTH CHART | — | Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kedon-slovis-17979)) | Rotowire |
+| 2026-12-21 | Amon-Ra St. Brown | WR/DET | INJURY | — | St. Brown received good news regarding tests on his injured ribs, according to Ian Rapoport of NFL Network, who indicates "there's even a chance" that the star wideout is able to play next Monday against the Giants. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
 | 2026-12-21 | Bijan Robinson | RB/ATL | INJURY | — | Head coach Kevin Stefanski said Monday that "there is nothing structurally wrong, nothing torn" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered "day-to-day," Tori McElhaney of the Falcons' official site reports.... ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) | Rotowire |
 | 2026-12-21 | Trevor Lawrence | QB/JAX | INJURY | — | Coach Liam Coen said Monday that Lawrence remains in the NFL's concussion protocol, Ryan O'Halloran of The Florida Times-Union reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/trevor-lawrence-15357)) | Rotowire |
 | 2026-12-21 | Drake London | WR/ATL | INJURY | — | Head coach Kevin Stefanski said Monday that London is in the concussion protocol following Sunday's 22-21 win at Washington, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-london-15868)) | Rotowire |
@@ -1819,41 +1829,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Emanuel Wilson | RB/SEA | 217917 |
-| Tommy Tremble | TE/CAR | 141936 |
-| Brian Robinson Jr. | RB/ATL | 107334 |
-| Fernando Mendoza | QB/LV | 90368 |
-| Elic Ayomanor | WR/TEN | 80244 |
-| Gunnar Helm | TE/TEN | 77133 |
-| New Orleans Saints | DEF/NO | 75625 |
-| Raheim Sanders | RB/CLE | 58120 |
-| Jordan Addison | WR/MIN | 48744 |
-| Sean Tucker | RB/TB | 40869 |
-| Pat Bryant | WR/DEN | 40264 |
-| Detroit Lions | DEF/DET | 39960 |
-| Khalil Shakir | WR/BUF | 38286 |
-| Houston Texans | DEF/HOU | 28485 |
-| Matt Gay | K/LV | 28380 |
+| Emanuel Wilson | RB/SEA | 249543 |
+| Tommy Tremble | TE/CAR | 121724 |
+| Brian Robinson Jr. | RB/ATL | 107460 |
+| Fernando Mendoza | QB/LV | 99112 |
+| New Orleans Saints | DEF/NO | 83180 |
+| Elic Ayomanor | WR/TEN | 81652 |
+| Gunnar Helm | TE/TEN | 78267 |
+| Will Howard | QB/PIT | 57370 |
+| Jordan Addison | WR/MIN | 50706 |
+| Raheim Sanders | RB/CLE | 45328 |
+| Pat Bryant | WR/DEN | 41296 |
+| Detroit Lions | DEF/DET | 39654 |
+| Matt Gay | K/LV | 38120 |
+| Khalil Shakir | WR/BUF | 34461 |
+| Sean Tucker | RB/TB | 34164 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Josh Williams | RB/TB | 105948 |
-| Cade Otton | TE/TB | 68802 |
-| Ted Hurst III | WR/TB | 65952 |
-| Isiah Pacheco | RB/DET | 61240 |
-| Shedeur Sanders | QB/CLE | 53416 |
-| Sione Vaki | RB/DET | 51443 |
-| Tyler Higbee | TE/LAR | 42768 |
-| Omar Cooper Jr. | WR/NYJ | 41904 |
-| Devaughn Vele | WR/NO | 38661 |
-| Jacory Croskey-Merritt | RB/WAS | 34902 |
-| Caleb Douglas | WR/MIA | 34096 |
-| Emmett Johnson | RB/KC | 28152 |
-| Brenton Strange | TE/JAX | 27963 |
-| Michael Mayer | TE/LV | 27405 |
-| Darren Waller | TE/CAR | 27207 |
+| Josh Williams | RB/TB | 95130 |
+| Cade Otton | TE/TB | 67788 |
+| Ted Hurst III | WR/TB | 59994 |
+| Isiah Pacheco | RB/DET | 54672 |
+| Shedeur Sanders | QB/CLE | 49984 |
+| Sione Vaki | RB/DET | 46802 |
+| Omar Cooper Jr. | WR/NYJ | 45312 |
+| Tyler Higbee | TE/LAR | 44757 |
+| Devaughn Vele | WR/NO | 35700 |
+| Caleb Douglas | WR/MIA | 34584 |
+| Jacory Croskey-Merritt | RB/WAS | 34470 |
+| Emmett Johnson | RB/KC | 26334 |
+| Brenton Strange | TE/JAX | 26325 |
+| Washington Commanders | DEF/WAS | 26208 |
+| Michael Mayer | TE/LV | 25785 |
 
 
 ---
@@ -1864,16 +1874,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Quincy Williams | LB/CLE | (unlisted) | Questionable |
-| Keeanu Benton | NT/PIT | (unlisted) | Questionable |
-| Kameron Johnson | WR/TB | Questionable | Out |
-| Jon Runyan Jr. | G/NYG | (unlisted) | Questionable |
-| Tristan Wirfs | T/TB | (unlisted) | Questionable |
-| Roger Rosengarten | OL/BAL | (unlisted) | Questionable |
-| Cole Van Lanen | OL/JAX | Questionable | Out |
-| Ian Park | G/FA | Out | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -1889,14 +1890,14 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | James Conner | RB/ARI | IR | — | — |
 | Jared Harrison-Hunte | DT/ARI | Out | — | — |
 | Jayden Williams | OL/ARI | Questionable | — | — |
-| Jeremiyah Love | RB/ARI | IR | — | Allgeier will lead the Cardinals' backfield against the Jets on Sunday after Jeremiyah Love (ankle) was not activated from injured reserve Saturday, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyler-allgeier-15976)) |
+| Jeremiyah Love | RB/ARI | IR | — | Cardinals head coach Mike LaFleur said Monday that Love (ankle) isn't guaranteed to be activated from injured reserve before his 21-day evaluation window closes Wednesday, Theo Mackie of The Arizona Republic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jeremiyah-love-19235)) |
 | Joey Aguilar | QB/ARI | Out | — | — |
 | Joey Blount | DB/ARI | IR | — | — |
 | Jordan Burch | DL/ARI | IR | — | — |
 | Josh Johnson | QB/ARI | Out | — | — |
 | Kaleb Proctor | DT/ARI | IR | — | — |
 | Karson Sharar | LB/ARI | Questionable | — | — |
-| Kedon Slovis | QB/ARI | Out | — | Head coach Mike LaFleur said Wednesday that Slovis will start Sunday's game against the Jets. Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kedon-slovis-17979)) |
+| Kedon Slovis | QB/ARI | Out | — | Head coach Mike LaFleur said that Slovis (abdomen) is viewed as day-to-day and won't start Sunday's game against the Saints, Darren Urban of the Cardinals' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kedon-slovis-17979)) |
 | Kendrick Bourne | WR/ARI | IR | — | Bourne (ankle) is expected to miss the remainder of the season, Jonathan Jones of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kendrick-bourne-11847)) |
 | L.J. Collier | DE/ARI | Questionable | — | — |
 | Michael Wilson | WR/ARI | IR | — | Wilson (rest/ribs) doesn't have a designation for Sunday's contest in Seattle, Josh Weinfuss of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/michael-wilson-16957)) |
@@ -2069,7 +2070,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Sam Ehlinger | QB/DEN | Out | — | — |
 | Taylor Rapp | DB/DEN | Out | — | — |
 | Aidan Hutchinson | DL/DET | IR | — | Tests have confirmed that Hutchinson suffered a torn ACL in his right knee during Sunday's win against the Patriots in Munich, but there's no other significant damage in the knee, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aidan-hutchinson-15832)) |
-| Amon-Ra St. Brown | WR/DET | Out | — | St. Brown (ribs) is active for Sunday's game in Miami. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) |
+| Amon-Ra St. Brown | WR/DET | Out | — | Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week 16 matchup with the Giants has yet to be determined, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for... ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) |
 | Anthony Lucas | DL/DET | Out | — | — |
 | Avonte Maddox | CB/DET | IR | — | — |
 | Ben Bartch | OL/DET | IR | — | — |
