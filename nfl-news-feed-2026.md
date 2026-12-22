@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-22 17:44 UTC_ · 1701 items total · 1684/1701 matched to a player
+_Last updated: 2026-12-22 21:43 UTC_ · 1706 items total · 1689/1706 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-22 17:44 UTC_ · 1701 items total · 1684/1701 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-22 | Joe Burrow | QB/CIN | INJURY | — | Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) | Rotowire |
+| 2026-12-22 | Drake Maye | QB/NE | NEWS | — | Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a "best-case scenario" for the quarterback, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-maye-17673)) | Rotowire |
+| 2026-12-22 | Colston Loveland | TE/CHI | INJURY | — | Loveland (knee) was listed as a limited participant in Tuesday's practice and "looked fluid" while running routes during the portion of the workout that was open to the media, Brad Biggs of the Chicago Tribune reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/colston-loveland-18460)) | Rotowire |
+| 2026-12-22 | Christian Watson | WR/GB | INJURY | — | The Packers listed Watson as a limited participant in Tuesday's walkthrough practice due to a quadriceps injury, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-watson-15946)) | Rotowire |
 | 2026-12-22 | Tanner McKee | QB/PHI | INJURY | — | The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury. ([link](https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured)) | ESPN |
 | 2026-12-22 | Grover Stewart | DT/IND | INJURY | — | Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season. ([link](https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season)) | ESPN |
 | 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport ([link](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)) | ESPN |
@@ -139,6 +144,11 @@ _Last updated: 2026-12-22 17:44 UTC_ · 1701 items total · 1684/1701 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-22 | Joe Burrow | QB/CIN | INJURY | — | Bengals head coach Zac Taylor said Tuesday that Burrow will be a limited participant in practices throughout Week 16 due to general soreness, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-burrow-14442)) | Rotowire |
+| 2026-12-22 | Drake Maye | QB/NE | NEWS | — | Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a "best-case scenario" for the quarterback, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-maye-17673)) | Rotowire |
+| 2026-12-22 | Colston Loveland | TE/CHI | INJURY | — | Loveland (knee) was listed as a limited participant in Tuesday's practice and "looked fluid" while running routes during the portion of the workout that was open to the media, Brad Biggs of the Chicago Tribune reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/colston-loveland-18460)) | Rotowire |
+| 2026-12-22 | Christian Watson | WR/GB | INJURY | — | The Packers listed Watson as a limited participant in Tuesday's walkthrough practice due to a quadriceps injury, Matt Schneidman of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-watson-15946)) | Rotowire |
 | 2026-12-22 | Tanner McKee | QB/PHI | INJURY | — | The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury. ([link](https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured)) | ESPN |
 | 2026-12-22 | Grover Stewart | DT/IND | INJURY | — | Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season. ([link](https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season)) | ESPN |
 | 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport ([link](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)) | ESPN |
@@ -1851,41 +1861,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Emanuel Wilson | RB/SEA | 717129 |
-| New Orleans Saints | DEF/NO | 345780 |
-| Brian Robinson Jr. | RB/ATL | 344874 |
-| Elic Ayomanor | WR/TEN | 229572 |
-| Fernando Mendoza | QB/LV | 212312 |
-| Gunnar Helm | TE/TEN | 182931 |
-| Will Howard | QB/PIT | 168440 |
-| Tommy Tremble | TE/CAR | 165424 |
-| Houston Texans | DEF/HOU | 123555 |
-| Matt Gay | K/LV | 118545 |
-| Samaje Perine | RB/CIN | 98908 |
-| Detroit Lions | DEF/DET | 89244 |
-| Pat Bryant | WR/DEN | 83168 |
-| Tanner McKee | QB/PHI | 76088 |
-| Tank Bigsby | RB/PHI | 72751 |
+| Emanuel Wilson | RB/SEA | 841419 |
+| New Orleans Saints | DEF/NO | 451115 |
+| Brian Robinson Jr. | RB/ATL | 395424 |
+| Elic Ayomanor | WR/TEN | 288376 |
+| Fernando Mendoza | QB/LV | 267848 |
+| Gunnar Helm | TE/TEN | 234059 |
+| Tommy Tremble | TE/CAR | 183176 |
+| Will Howard | QB/PIT | 162175 |
+| Houston Texans | DEF/HOU | 159575 |
+| Samaje Perine | RB/CIN | 147220 |
+| Matt Gay | K/LV | 143055 |
+| Detroit Lions | DEF/DET | 119475 |
+| Tank Bigsby | RB/PHI | 103943 |
+| Pat Bryant | WR/DEN | 102664 |
+| Tanner McKee | QB/PHI | 99040 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Josh Williams | RB/TB | 274986 |
-| Cade Otton | TE/TB | 154872 |
-| Washington Commanders | DEF/WAS | 113869 |
-| Isiah Pacheco | RB/DET | 108240 |
-| Ted Hurst III | WR/TB | 105084 |
-| Emmett Johnson | RB/KC | 97335 |
-| Tyler Higbee | TE/LAR | 93465 |
-| Sione Vaki | RB/DET | 90090 |
-| Raheim Sanders | RB/CLE | 89608 |
-| Omar Cooper Jr. | WR/NYJ | 84240 |
-| Shedeur Sanders | QB/CLE | 82344 |
-| Jacory Croskey-Merritt | RB/WAS | 76509 |
-| Cleveland Browns | DEF/CLE | 70742 |
-| Konata Mumpfield | WR/LAR | 62766 |
-| Drew Stevens | K/WAS | 62018 |
+| Josh Williams | RB/TB | 342180 |
+| Cade Otton | TE/TB | 189108 |
+| Washington Commanders | DEF/WAS | 146629 |
+| Isiah Pacheco | RB/DET | 131072 |
+| Ted Hurst III | WR/TB | 125076 |
+| Emmett Johnson | RB/KC | 121878 |
+| Raheim Sanders | RB/CLE | 116440 |
+| Tyler Higbee | TE/LAR | 113256 |
+| Sione Vaki | RB/DET | 108920 |
+| Omar Cooper Jr. | WR/NYJ | 100272 |
+| Shedeur Sanders | QB/CLE | 96808 |
+| Jacory Croskey-Merritt | RB/WAS | 93897 |
+| Cleveland Browns | DEF/CLE | 92071 |
+| Konata Mumpfield | WR/LAR | 85266 |
+| Chris Rodriguez Jr. | RB/JAX | 69858 |
 
 
 ---
@@ -1896,12 +1906,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| CJ Allen | LB/IND | Questionable | IR |
-| Grover Stewart | DT/IND | Questionable | IR |
-| Rashod Bateman | WR/BAL | (unlisted) | NA |
-| Paulson Adebo | CB/NYG | (unlisted) | Questionable |
+_None since last run._
 
 **Full current report**
 
@@ -2017,7 +2022,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Clark Phillips III | CB/CHI | Out | — | — |
 | Coby Bryant | DB/CHI | IR | — | — |
 | Cole Kmet | TE/CHI | IR | — | — |
-| Colston Loveland | TE/CHI | Out | — | Loveland (knee) is expected to avoid being placed on injured reserve and is considered week-to-week, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/colston-loveland-18460)) |
+| Colston Loveland | TE/CHI | Out | — | Loveland (knee) was listed as a limited participant in Tuesday's practice and "looked fluid" while running routes during the portion of the workout that was open to the media, Brad Biggs of the Chicago Tribune reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/colston-loveland-18460)) |
 | Dayo Odeyingbo | DE/CHI | IR | — | — |
 | Devin Bush | LB/CHI | IR | — | — |
 | Dillon Thieneman | DB/CHI | Out | — | — |
@@ -2034,7 +2039,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Tony Fields II | LB/CHI | IR | — | — |
 | Zavier Scott | RB/CHI | IR | — | — |
 | Cashius Howell | DL/CIN | IR | — | — |
-| Chase Brown | RB/CIN | Questionable | — | Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport ([link](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)) |
+| Chase Brown | RB/CIN | Questionable | — | Bengals head coach Zac Taylor said Tuesday that Brown (ankle) has a shot to play Saturday against the Colts, Kelsey Conway of The Cincinnati Enquirer reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) |
 | Erick All Jr. | TE/CIN | IR | — | — |
 | Ja'Sir Taylor | DB/CIN | IR | — | — |
 | Jalen Davis | CB/CIN | Out | — | — |
@@ -2606,7 +2611,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Caleb Lomu | OT/NE | IR | — | — |
 | Channing Canada | CB/NE | Out | — | — |
 | Dametrious Crownover | OT/NE | Out | — | — |
-| Drake Maye | QB/NE | Out | — | Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-maye-17673)) |
+| Drake Maye | QB/NE | Out | — | Maye (fibula) is progressing well and has a chance to play again this season, with a Week 18 return likely representing a "best-case scenario" for the quarterback, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-maye-17673)) |
 | Harold Landry III | LB/NE | PUP | — | — |
 | Julian Hill | TE/NE | IR | — | — |
 | Karon Prunty | DB/NE | Out | — | — |
