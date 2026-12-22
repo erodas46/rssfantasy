@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-22 05:54 UTC_ · 1692 items total · 1675/1692 matched to a player
+_Last updated: 2026-12-22 17:44 UTC_ · 1701 items total · 1684/1701 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,15 @@ _Last updated: 2026-12-22 05:54 UTC_ · 1692 items total · 1675/1692 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Tanner McKee | QB/PHI | INJURY | — | The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury. ([link](https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured)) | ESPN |
+| 2026-12-22 | Grover Stewart | DT/IND | INJURY | — | Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season. ([link](https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season)) | ESPN |
+| 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport ([link](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)) | ESPN |
+| 2026-12-22 | Daniel Jones | QB/IND | ROLE/DEPTH CHART | 🔥 Schefter | The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season. ([link](https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say)) | ESPN |
+| 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | The left ankle sprain that Brown sustained late in Sunday's 45-20 loss to the Panthers isn't considered a long-term injury but puts his availability "in real doubt" for a Week 16 matchup with the Colts, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on... ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-22 | Rashod Bateman | WR/BAL | TRANSACTION | 🔥 Schefter | The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rashod-bateman-15210)) | Rotowire |
+| 2026-12-22 | Daniel Jones | QB/IND | ROLE/DEPTH CHART | — | The Falcons are planning to promote Jones from the practice squad to start Sunday's game against the Buccaneers, according to NFL reporter Jordan Schultz. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/daniel-jones-13491)) | Rotowire |
+| 2026-12-22 | Daniel Jones | QB/IND | ROLE/DEPTH CHART | 🔥 Schefter | Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/andy-dalton-7355)) | Rotowire |
+| 2026-12-22 | Drake Maye | QB/NE | NEWS | — | Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-maye-17673)) | Rotowire |
 | 2026-12-21 | Josh Downs | WR/IND | NEWS | — | Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-downs-16689)) | Rotowire |
 | 2026-12-21 | Patrick Mahomes | QB/KC | NEWS | — | Mahomes completed 13 of 27 passes for 109 yards with no touchdowns or interceptions and rushed three times for 21 yards in the Chiefs' 23-20 loss to the Patriots on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/patrick-mahomes-11839)) | Rotowire |
 | 2026-12-21 | Rashee Rice | WR/KC | NEWS | — | Rice secured two of four targets for seven yards in the Chiefs' 23-20 loss to the Patriots on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rashee-rice-16963)) | Rotowire |
@@ -130,6 +139,15 @@ _Last updated: 2026-12-22 05:54 UTC_ · 1692 items total · 1675/1692 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | Tanner McKee | QB/PHI | INJURY | — | The Eagles will start Tanner McKee at quarterback Thursday night against the Texans with Joe Milton sidelined with an ankle injury. ([link](https://www.espn.com/nfl/story/_/id/50857960/eagles-start-mckee-qb-vs-texans-milton-injured)) | ESPN |
+| 2026-12-22 | Grover Stewart | DT/IND | INJURY | — | Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season. ([link](https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season)) | ESPN |
+| 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport ([link](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)) | ESPN |
+| 2026-12-22 | Daniel Jones | QB/IND | ROLE/DEPTH CHART | 🔥 Schefter | The Falcons are planning to start Daniel Jones at quarterback, sources told ESPN's Adam Schefter. He will be the team's fourth starting QB this season. ([link](https://www.espn.com/nfl/story/_/id/50859032/falcons-start-daniel-jones-vs-bucs-sources-say)) | ESPN |
+| 2026-12-22 | Chase Brown | RB/CIN | INJURY | — | The left ankle sprain that Brown sustained late in Sunday's 45-20 loss to the Panthers isn't considered a long-term injury but puts his availability "in real doubt" for a Week 16 matchup with the Colts, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on... ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-22 | Rashod Bateman | WR/BAL | TRANSACTION | 🔥 Schefter | The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rashod-bateman-15210)) | Rotowire |
+| 2026-12-22 | Daniel Jones | QB/IND | ROLE/DEPTH CHART | — | The Falcons are planning to promote Jones from the practice squad to start Sunday's game against the Buccaneers, according to NFL reporter Jordan Schultz. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/daniel-jones-13491)) | Rotowire |
+| 2026-12-22 | Daniel Jones | QB/IND | ROLE/DEPTH CHART | 🔥 Schefter | Dalton will move into a backup role for Sunday's game against the Buccaneers, as the Falcons plan to promote Daniel Jones from the practice squad to serve as their starting quarterback in Week 16, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/andy-dalton-7355)) | Rotowire |
+| 2026-12-22 | Drake Maye | QB/NE | NEWS | — | Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-maye-17673)) | Rotowire |
 | 2026-12-21 | Josh Downs | WR/IND | NEWS | — | Downs caught one of two targets for six yards during Monday's 23-20 loss to the Patriots. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-downs-16689)) | Rotowire |
 | 2026-12-21 | Patrick Mahomes | QB/KC | NEWS | — | Mahomes completed 13 of 27 passes for 109 yards with no touchdowns or interceptions and rushed three times for 21 yards in the Chiefs' 23-20 loss to the Patriots on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/patrick-mahomes-11839)) | Rotowire |
 | 2026-12-21 | Rashee Rice | WR/KC | NEWS | — | Rice secured two of four targets for seven yards in the Chiefs' 23-20 loss to the Patriots on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rashee-rice-16963)) | Rotowire |
@@ -1833,41 +1851,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Emanuel Wilson | RB/SEA | 348237 |
-| Brian Robinson Jr. | RB/ATL | 165516 |
-| Tommy Tremble | TE/CAR | 117080 |
-| New Orleans Saints | DEF/NO | 108485 |
-| Elic Ayomanor | WR/TEN | 100932 |
-| Fernando Mendoza | QB/LV | 100608 |
-| Will Howard | QB/PIT | 95145 |
-| Gunnar Helm | TE/TEN | 88053 |
-| Jordan Addison | WR/MIN | 49104 |
-| Matt Gay | K/LV | 48340 |
-| Pat Bryant | WR/DEN | 39864 |
-| Houston Texans | DEF/HOU | 38765 |
-| Detroit Lions | DEF/DET | 37881 |
-| Quentin Johnston | WR/LAC | 32900 |
-| Sean Tucker | RB/TB | 30663 |
+| Emanuel Wilson | RB/SEA | 717129 |
+| New Orleans Saints | DEF/NO | 345780 |
+| Brian Robinson Jr. | RB/ATL | 344874 |
+| Elic Ayomanor | WR/TEN | 229572 |
+| Fernando Mendoza | QB/LV | 212312 |
+| Gunnar Helm | TE/TEN | 182931 |
+| Will Howard | QB/PIT | 168440 |
+| Tommy Tremble | TE/CAR | 165424 |
+| Houston Texans | DEF/HOU | 123555 |
+| Matt Gay | K/LV | 118545 |
+| Samaje Perine | RB/CIN | 98908 |
+| Detroit Lions | DEF/DET | 89244 |
+| Pat Bryant | WR/DEN | 83168 |
+| Tanner McKee | QB/PHI | 76088 |
+| Tank Bigsby | RB/PHI | 72751 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Josh Williams | RB/TB | 111141 |
-| Cade Otton | TE/TB | 77916 |
-| Ted Hurst III | WR/TB | 61764 |
-| Isiah Pacheco | RB/DET | 54720 |
-| Shedeur Sanders | QB/CLE | 48616 |
-| Omar Cooper Jr. | WR/NYJ | 48256 |
-| Tyler Higbee | TE/LAR | 44838 |
-| Sione Vaki | RB/DET | 44275 |
-| Jacory Croskey-Merritt | RB/WAS | 38583 |
-| Emmett Johnson | RB/KC | 38142 |
-| Caleb Douglas | WR/MIA | 37552 |
-| Devaughn Vele | WR/NO | 34615 |
-| Washington Commanders | DEF/WAS | 33922 |
-| Drew Stevens | K/WAS | 30718 |
-| Raheim Sanders | RB/CLE | 30592 |
+| Josh Williams | RB/TB | 274986 |
+| Cade Otton | TE/TB | 154872 |
+| Washington Commanders | DEF/WAS | 113869 |
+| Isiah Pacheco | RB/DET | 108240 |
+| Ted Hurst III | WR/TB | 105084 |
+| Emmett Johnson | RB/KC | 97335 |
+| Tyler Higbee | TE/LAR | 93465 |
+| Sione Vaki | RB/DET | 90090 |
+| Raheim Sanders | RB/CLE | 89608 |
+| Omar Cooper Jr. | WR/NYJ | 84240 |
+| Shedeur Sanders | QB/CLE | 82344 |
+| Jacory Croskey-Merritt | RB/WAS | 76509 |
+| Cleveland Browns | DEF/CLE | 70742 |
+| Konata Mumpfield | WR/LAR | 62766 |
+| Drew Stevens | K/WAS | 62018 |
 
 
 ---
@@ -1880,46 +1898,10 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 | Player | Pos/Team | From | To |
 |---|---|---|---|
-| Dominique Robinson | DL/HOU | Questionable | IR |
-| Harrison Butker | K/KC | (unlisted) | Out |
-| Omarr Norman-Lott | DT/KC | Questionable | Out |
-| Shavon Revel Jr. | DB/DAL | (unlisted) | Questionable |
-| Eli Stowers | TE/PHI | (unlisted) | Questionable |
-| Karon Prunty | DB/NE | (unlisted) | Out |
-| Tommy Togiai | DT/HOU | (unlisted) | Questionable |
-| Landon Dickerson | OL/PHI | (unlisted) | Questionable |
-| Treylon Burks | WR/WAS | (unlisted) | Doubtful |
-| Drew Stevens | K/WAS | (unlisted) | IR |
-| James Pierre | CB/MIN | (unlisted) | Questionable |
-| Jalen Carter | DL/PHI | (unlisted) | Questionable |
-| Jadeveon Clowney | DE/HOU | (unlisted) | Questionable |
-| Reggie Gilliam | RB/NE | (unlisted) | Questionable |
-| Dametrious Crownover | OT/NE | (unlisted) | Out |
-| Will Anderson Jr. | DL/HOU | (unlisted) | Questionable |
-| Kyle Van Noy | LB/MIN | (unlisted) | Doubtful |
-| Hjalte Froholdt | G/ARI | Questionable | Out |
-| Jayden Williams | OL/ARI | Questionable | Out |
-| Xavier Hutchinson | WR/HOU | (unlisted) | Questionable |
-| Drew Kendall | C/PHI | (unlisted) | Questionable |
-| Quan Martin | DB/WAS | (unlisted) | Doubtful |
-| Reed Blankenship | DB/HOU | (unlisted) | Questionable |
-| Garrett Nussmeier | QB/KC | (unlisted) | Out |
-| Caleb Lomu | OT/NE | Out | IR |
-| Jaylon Moore | OL/KC | Questionable | Out |
-| Jeremiah Trotter Jr. | LB/PHI | (unlisted) | Questionable |
-| Diego Pounds | OT/KC | (unlisted) | Out |
-| Channing Canada | CB/NE | (unlisted) | Out |
-| Mason Rudolph | QB/PIT | Questionable | Out |
-| Felix Anudike-Uzomah | DE/KC | (unlisted) | Questionable |
-| Tank Dell | WR/HOU | (unlisted) | Questionable |
-| Bryson Eason | DL/KC | Questionable | Out |
-| Jihaad Campbell | LB/PHI | (unlisted) | Questionable |
-| L.J. Collier | DE/ARI | Questionable | Out |
-| Jonathan Jones | DB/PHI | (unlisted) | Questionable |
-| Tommy DeVito | QB/NE | Questionable | (cleared) |
-| Jeffrey Bassa | LB/KC | Questionable | (cleared) |
-| L'Jarius Sneed | CB/KC | IR | (cleared) |
-| DeMario Douglas | WR/NE | Questionable | (cleared) |
+| CJ Allen | LB/IND | Questionable | IR |
+| Grover Stewart | DT/IND | Questionable | IR |
+| Rashod Bateman | WR/BAL | (unlisted) | NA |
+| Paulson Adebo | CB/NYG | (unlisted) | Questionable |
 
 **Full current report**
 
@@ -1991,6 +1973,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Lamar Jackson | QB/BAL | IR | — | Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/lamar-jackson-12561)) |
 | Marlon Humphrey | CB/BAL | Questionable | — | — |
 | Nate Wiggins | CB/BAL | Out | — | — |
+| Rashod Bateman | WR/BAL | NA | — | The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rashod-bateman-15210)) |
 | Rayshawn Jenkins | DB/BAL | Out | — | — |
 | Roger Rosengarten | OL/BAL | Questionable | — | — |
 | Skylar Thompson | QB/BAL | IR | — | — |
@@ -2051,7 +2034,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Tony Fields II | LB/CHI | IR | — | — |
 | Zavier Scott | RB/CHI | IR | — | — |
 | Cashius Howell | DL/CIN | IR | — | — |
-| Chase Brown | RB/CIN | Questionable | — | Brown rushed six times for six yards and brought in five of eight targets for 30 yards in the Bengals' 22-20 loss to the Commanders on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) |
+| Chase Brown | RB/CIN | Questionable | — | Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport ([link](https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain)) |
 | Erick All Jr. | TE/CIN | IR | — | — |
 | Ja'Sir Taylor | DB/CIN | IR | — | — |
 | Jalen Davis | CB/CIN | Out | — | — |
@@ -2460,12 +2443,12 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Akeem Davis-Gaither | LB/IND | IR | — | — |
 | Alec Pierce | WR/IND | IR | — | When asked Wednesday whether Pierce (heel) has a chance to return from IR this season, Colts head coach Shane Steichen was noncommittal, James Boyd of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/alec-pierce-16022)) |
 | Arden Key | DE/IND | Out | — | — |
-| CJ Allen | LB/IND | Questionable | — | — |
+| CJ Allen | LB/IND | IR | — | — |
 | Caden Curry | DL/IND | IR | — | — |
 | Carson Towt | TE/IND | IR | — | — |
 | D.J. Montgomery | WR/IND | IR | — | — |
 | Drew Ogletree | TE/IND | Out | — | — |
-| Grover Stewart | DT/IND | Questionable | — | — |
+| Grover Stewart | DT/IND | IR | — | Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season. ([link](https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season)) |
 | Jaylon Carlies | DB/IND | IR | — | — |
 | Justin Walley | CB/IND | Questionable | — | — |
 | Kenneth Harris | CB/IND | Out | — | — |
@@ -2623,7 +2606,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Caleb Lomu | OT/NE | IR | — | — |
 | Channing Canada | CB/NE | Out | — | — |
 | Dametrious Crownover | OT/NE | Out | — | — |
-| Drake Maye | QB/NE | Out | — | Drake Maye has taken a step forward in his recovery from a fractured right fibula and will join the Patriots on their road trip to face the Chiefs on Monday. ([link](https://www.espn.com/nfl/story/_/id/50801803/drake-maye-join-patriots-upcoming-kansas-city-trip)) |
+| Drake Maye | QB/NE | Out | — | Head coach Mike Vrabel said Tuesday that Maye (fibula) won't practice in Week 16 and will remain sidelined for Sunday's game against the Jets, Evan Lazar of the Patriots' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-maye-17673)) |
 | Harold Landry III | LB/NE | PUP | — | — |
 | Julian Hill | TE/NE | IR | — | — |
 | Karon Prunty | DB/NE | Out | — | — |
@@ -2671,6 +2654,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Jon Runyan Jr. | G/NYG | Questionable | — | — |
 | Korie Black | CB/NYG | IR | — | — |
 | LaJohntay Wester | WR/NYG | Out | — | — |
+| Paulson Adebo | CB/NYG | Questionable | — | — |
 | Roy Robertson-Harris | DE/NYG | IR | — | — |
 | Tavierre Thomas | DB/NYG | Out | — | — |
 | Thaddeus Dixon | CB/NYG | IR | — | — |

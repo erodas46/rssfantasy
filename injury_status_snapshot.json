@@ -2355,7 +2355,7 @@
     "name": "CJ Allen",
     "pos": "LB",
     "since": "",
-    "status": "Questionable",
+    "status": "IR",
     "team": "IND"
   },
   "13392": {
@@ -3643,7 +3643,7 @@
     "name": "Grover Stewart",
     "pos": "DT",
     "since": "",
-    "status": "Questionable",
+    "status": "IR",
     "team": "IND"
   },
   "4180": {
@@ -5298,6 +5298,13 @@
     "status": "IR",
     "team": "TB"
   },
+  "7571": {
+    "name": "Rashod Bateman",
+    "pos": "WR",
+    "since": "",
+    "status": "NA",
+    "team": "BAL"
+  },
   "7583": {
     "name": "Sam Ehlinger",
     "pos": "QB",
@@ -5458,6 +5465,13 @@
     "since": "",
     "status": "Questionable",
     "team": "CLE"
+  },
+  "7669": {
+    "name": "Paulson Adebo",
+    "pos": "CB",
+    "since": "",
+    "status": "Questionable",
+    "team": "NYG"
   },
   "7670": {
     "name": "Joshua Palmer",
