@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-24 05:19 UTC_ · 1726 items total · 1709/1726 matched to a player
+_Last updated: 2026-12-24 17:28 UTC_ · 1729 items total · 1712/1729 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,9 @@ _Last updated: 2026-12-24 05:19 UTC_ · 1726 items total · 1709/1726 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | Ollie Gordon | RB/MIA | INJURY | — | Head coach Jeff Hafley said that Gordon (ankle) will remain a limited participant in Thursday's practice, but the running back is "hopeful" to play Sunday versus the Chargers, Marcel Louis-Jacques of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
+| 2026-12-24 | Bucky Irving | RB/TB | NEWS | — | Irving (ankle/personal) wasn't spotted at Thursday's practice, River Wells of SI.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bucky-irving-17784)) | Rotowire |
+| 2026-12-24 | Bijan Robinson | RB/ATL | NEWS | — | Robinson (knee) wasn't present during the portion of Thursday's practice open to the media, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) | Rotowire |
 | 2026-12-23 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson (chest) practiced fully Wednesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
 | 2026-12-23 | Pat Freiermuth | TE/PIT | INJURY | — | Freiermuth didn't participate in Wednesday's practice due to a knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-freiermuth-15267)) | Rotowire |
 | 2026-12-23 | Brock Bowers | TE/LV | INJURY | — | Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) | Rotowire |
@@ -125,6 +128,9 @@ _Last updated: 2026-12-24 05:19 UTC_ · 1726 items total · 1709/1726 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | Ollie Gordon | RB/MIA | INJURY | — | Head coach Jeff Hafley said that Gordon (ankle) will remain a limited participant in Thursday's practice, but the running back is "hopeful" to play Sunday versus the Chargers, Marcel Louis-Jacques of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
+| 2026-12-24 | Bucky Irving | RB/TB | NEWS | — | Irving (ankle/personal) wasn't spotted at Thursday's practice, River Wells of SI.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bucky-irving-17784)) | Rotowire |
+| 2026-12-24 | Bijan Robinson | RB/ATL | NEWS | — | Robinson (knee) wasn't present during the portion of Thursday's practice open to the media, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) | Rotowire |
 | 2026-12-23 | T.J. Hockenson | TE/MIN | NEWS | — | Hockenson (chest) practiced fully Wednesday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tj-hockenson-13610)) | Rotowire |
 | 2026-12-23 | Pat Freiermuth | TE/PIT | INJURY | — | Freiermuth didn't participate in Wednesday's practice due to a knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-freiermuth-15267)) | Rotowire |
 | 2026-12-23 | Brock Bowers | TE/LV | INJURY | — | Bowers (ankle) was a limited participant in Wednesday's practice, Sam Warren of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/brock-bowers-17693)) | Rotowire |
@@ -1862,41 +1868,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Tank Bigsby | RB/PHI | 797083 |
-| New Orleans Saints | DEF/NO | 762370 |
-| Emanuel Wilson | RB/SEA | 712314 |
-| Brian Robinson Jr. | RB/ATL | 484794 |
-| Fernando Mendoza | QB/LV | 402192 |
-| Gunnar Helm | TE/TEN | 378448 |
-| Elic Ayomanor | WR/TEN | 288568 |
-| Detroit Lions | DEF/DET | 259668 |
-| Houston Texans | DEF/HOU | 232190 |
-| Matt Gay | K/LV | 228095 |
-| Tommy Tremble | TE/CAR | 183980 |
-| Sean Tucker | RB/TB | 178713 |
-| Justice Hill | RB/BAL | 167913 |
-| Spencer Rattler | QB/NO | 167168 |
-| Charlie Smyth | K/NO | 144968 |
+| Tank Bigsby | RB/PHI | 984298 |
+| New Orleans Saints | DEF/NO | 413025 |
+| Emanuel Wilson | RB/SEA | 333153 |
+| Brian Robinson Jr. | RB/ATL | 288642 |
+| Fernando Mendoza | QB/LV | 256752 |
+| Gunnar Helm | TE/TEN | 227458 |
+| Sean Tucker | RB/TB | 214461 |
+| Detroit Lions | DEF/DET | 161298 |
+| Elic Ayomanor | WR/TEN | 143092 |
+| Matt Gay | K/LV | 138415 |
+| Spencer Rattler | QB/NO | 127648 |
+| Houston Texans | DEF/HOU | 127330 |
+| Justice Hill | RB/BAL | 122481 |
+| Charlie Smyth | K/NO | 118728 |
+| Tommy Tremble | TE/CAR | 110268 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Josh Williams | RB/TB | 433170 |
-| Washington Commanders | DEF/WAS | 293986 |
-| Raheim Sanders | RB/CLE | 265112 |
-| Cade Otton | TE/TB | 249840 |
-| Isiah Pacheco | RB/DET | 235768 |
-| Emmett Johnson | RB/KC | 190377 |
-| Konata Mumpfield | WR/LAR | 183942 |
-| Sione Vaki | RB/DET | 182266 |
-| Cleveland Browns | DEF/CLE | 176022 |
-| Tyler Higbee | TE/LAR | 165492 |
-| Ted Hurst III | WR/TB | 144996 |
-| Jacory Croskey-Merritt | RB/WAS | 135621 |
-| Omar Cooper Jr. | WR/NYJ | 131392 |
-| Shedeur Sanders | QB/CLE | 128248 |
-| Chris Rodriguez Jr. | RB/JAX | 122607 |
+| Josh Williams | RB/TB | 198873 |
+| Raheim Sanders | RB/CLE | 178624 |
+| Washington Commanders | DEF/WAS | 173642 |
+| Isiah Pacheco | RB/DET | 135664 |
+| Cade Otton | TE/TB | 134628 |
+| Emmett Johnson | RB/KC | 120483 |
+| Sione Vaki | RB/DET | 111279 |
+| Cleveland Browns | DEF/CLE | 99029 |
+| Tyler Higbee | TE/LAR | 97974 |
+| Konata Mumpfield | WR/LAR | 95598 |
+| Joe Milton | QB/PHI | 87388 |
+| Chris Rodriguez Jr. | RB/JAX | 84906 |
+| Jacory Croskey-Merritt | RB/WAS | 82116 |
+| Matthew Stafford | QB/LAR | 79497 |
+| Darren Waller | TE/CAR | 76869 |
 
 
 ---
@@ -1909,119 +1915,8 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 | Player | Pos/Team | From | To |
 |---|---|---|---|
-| Bucky Irving | RB/TB | Questionable | Doubtful |
-| Kyle Pitts Sr. | TE/ATL | (unlisted) | Questionable |
-| Nick Herbig | LB/PIT | (unlisted) | Questionable |
-| Henry To'oTo'o | LB/HOU | Questionable | Out |
-| Mike Green | DL/BAL | (unlisted) | Questionable |
-| Joe Milton | QB/PHI | Doubtful | IR |
-| Chris Lindstrom | G/ATL | (unlisted) | Questionable |
-| Kimani Vidal | RB/LAC | Doubtful | Questionable |
-| Josh Cuevas | TE/BAL | (unlisted) | Questionable |
-| Folorunso Fatukasi | DT/LV | (unlisted) | Questionable |
-| Jonas Sanker | DB/NO | (unlisted) | Questionable |
-| David Bailey | LB/NYJ | (unlisted) | Questionable |
-| Jake Ferguson | TE/DAL | Out | IR |
-| Malcolm Roach | DT/DEN | (unlisted) | Questionable |
-| DeMario Douglas | WR/NE | (unlisted) | Questionable |
-| Creed Humphrey | OL/KC | (unlisted) | Questionable |
-| D.J. Jones | DT/DEN | (unlisted) | Questionable |
-| Jeremy Ruckert | TE/NYJ | (unlisted) | Questionable |
-| Tommy Togiai | DT/HOU | Questionable | Out |
-| Jonah Savaiinaea | OL/MIA | Doubtful | Questionable |
-| Cody Simon | LB/ARI | (unlisted) | Questionable |
-| Irvin Charles | WR/SEA | (unlisted) | Questionable |
-| Emmanuel McNeil-Warren | DB/CLE | (unlisted) | Questionable |
-| Malachi Corley | WR/CLE | (unlisted) | Questionable |
-| Tyler Onyedim | DT/DEN | (unlisted) | Questionable |
-| Will Shipley | RB/PHI | Questionable | Out |
-| Marlin Klein | TE/HOU | Questionable | Out |
-| Saquon Barkley | RB/PHI | Questionable | IR |
-| L'Jarius Sneed | CB/KC | (unlisted) | Questionable |
-| Olamide Zaccheaus | WR/ATL | (unlisted) | Questionable |
-| Chris Rodriguez Jr. | RB/JAX | (unlisted) | Questionable |
-| Keeanu Benton | NT/PIT | Questionable | IR |
-| Kendal Daniels | LB/ATL | (unlisted) | Questionable |
-| Antonio Johnson | DB/JAX | (unlisted) | Questionable |
-| Travis Hunter | DB/JAX | (unlisted) | Questionable |
-| Tommy DeVito | QB/NE | (unlisted) | Questionable |
-| Bhayshul Tuten | RB/JAX | (unlisted) | Questionable |
-| Shawn Williams | DB/FA | (unlisted) | Questionable |
-| Kyle Hamilton | DB/BAL | (unlisted) | Questionable |
-| Mason Graham | DL/CLE | (unlisted) | Questionable |
-| Myles Harden | DB/CLE | (unlisted) | Questionable |
-| Ethan Burke | DE/BAL | (unlisted) | Questionable |
-| Marlon Humphrey | CB/BAL | (unlisted) | Questionable |
-| Reggie Gilliam | RB/NE | Questionable | Doubtful |
-| Keondre Jackson | DB/BAL | (unlisted) | Questionable |
-| Elgton Jenkins | G/CLE | (unlisted) | Questionable |
-| Riq Woolen | DB/PHI | Questionable | Out |
-| Jordyn Tyson | WR/NO | (unlisted) | Questionable |
-| Camden Brown | WR/DAL | (unlisted) | Questionable |
-| Upton Stout | CB/SF | (unlisted) | Questionable |
-| Hjalte Froholdt | G/ARI | Out | IR |
-| Darius Cooper | WR/PHI | Questionable | Out |
-| Morgan Moses | OL/NE | (unlisted) | Questionable |
-| Jayden Williams | OL/ARI | Out | IR |
-| Rhamondre Stevenson | RB/NE | (unlisted) | Questionable |
-| Byron Young | DL/PHI | Out | IR |
-| Pat Freiermuth | TE/PIT | (unlisted) | Questionable |
-| Quinn Ewers | QB/JAX | (unlisted) | Questionable |
-| Otito Ogbonnia | DL/DAL | (unlisted) | Questionable |
-| JuJu Brents | DB/MIA | (unlisted) | Questionable |
-| Harrison Phillips | DT/NYJ | (unlisted) | Questionable |
-| Anthony Gould | WR/IND | (unlisted) | Questionable |
-| Jared Verse | DL/CLE | (unlisted) | Questionable |
-| Michael Mayer | TE/LV | (unlisted) | Questionable |
-| Jeremy Chinn | DB/LV | (unlisted) | Questionable |
-| Damien Lewis | G/CAR | (unlisted) | Questionable |
-| Zayne Anderson | DB/MIA | (unlisted) | Questionable |
-| Boye Mafe | DL/CIN | (unlisted) | Questionable |
-| Anfernee Jennings | LB/NO | (unlisted) | Questionable |
-| Siran Neal | CB/SF | (unlisted) | Questionable |
-| L.J. Collier | DE/ARI | Out | IR |
-| Brock Bowers | TE/LV | (unlisted) | Questionable |
-| Gervon Dexter Sr. | DL/ATL | (unlisted) | Questionable |
-| Sam Williams | DL/CLE | (unlisted) | Questionable |
-| Ed Ingram | G/HOU | Doubtful | Out |
-| David Njoku | TE/LAC | (unlisted) | Questionable |
-| KC Concepcion Jr. | WR/CLE | (unlisted) | Questionable |
-| Calais Campbell | DE/BAL | (unlisted) | Questionable |
-| Kyle Dugger | DB/CIN | (unlisted) | Questionable |
-| Maliek Collins | DT/CLE | (unlisted) | Questionable |
-| Dominick Puni | OL/SF | (unlisted) | Questionable |
-| DeMarcco Hellams | DB/ATL | (unlisted) | Questionable |
-| Nolan Smith Jr. | LB/PHI | Questionable | (cleared) |
-| Byron Young | LB/LAR | Questionable | (cleared) |
-| Darrell Luter Jr. | CB/LV | Questionable | (cleared) |
-| JL Skinner | DB/DEN | Questionable | (cleared) |
-| Kaevon Merriweather | DB/JAX | Questionable | (cleared) |
-| Austin Booker | DL/CHI | Questionable | (cleared) |
-| PJ Jules | DB/CIN | Questionable | (cleared) |
-| Josh Wallace | DB/LAR | Questionable | (cleared) |
-| Jack Bech | WR/LV | Questionable | (cleared) |
-| Colston Loveland | TE/CHI | Questionable | (cleared) |
-| Jihaad Campbell | LB/PHI | Questionable | (cleared) |
-| Billy Bowman Jr. | DB/ATL | Questionable | (cleared) |
-| Drew Kendall | C/PHI | Questionable | (cleared) |
-| Bryce Cabeldue | OT/LV | Questionable | (cleared) |
-| JJ Pegues | DT/LV | Questionable | (cleared) |
-| Korie Black | CB/NYG | IR | (cleared) |
-| Eli Stowers | TE/PHI | Questionable | (cleared) |
-| Trey Zuhn III | OT/LV | Questionable | (cleared) |
-| Bryson Eason | DL/KC | Questionable | (cleared) |
-| Carson Wentz | QB/MIN | Questionable | (cleared) |
-| Donte Jackson | CB/LAC | Questionable | (cleared) |
-| Arden Key | DE/IND | Questionable | (cleared) |
-| T.J. Hockenson | TE/MIN | Questionable | (cleared) |
-| Cam Lewis | CB/CHI | Questionable | (cleared) |
-| Jonah Jackson | G/CHI | Questionable | (cleared) |
-| Landon Dickerson | OL/PHI | Questionable | (cleared) |
-| Jaylon Moore | OL/KC | Questionable | (cleared) |
-| Micheal Clemons | DL/IND | Questionable | (cleared) |
-| Eyioma Uwazurike | DL/DEN | Questionable | (cleared) |
-| Logan Hall | DL/HOU | Questionable | (cleared) |
-| Drew Ogletree | TE/IND | Questionable | (cleared) |
+| Alex Singleton | LB/DEN | Questionable | Out |
+| Jalen Reagor | WR/MIA | Questionable | Doubtful |
 
 **Full current report**
 
@@ -2052,7 +1947,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Will Johnson | DB/ARI | IR | — | — |
 | Wydett Williams Jr. | DB/ARI | Questionable | — | — |
 | Anterio Thompson | DT/ATL | PUP | — | — |
-| Bijan Robinson | RB/ATL | Questionable | — | Head coach Kevin Stefanski said Monday that "there is nothing structurally wrong, nothing torn" after Robinson left Sunday's win against the Commanders due to a knee injury, and the running back is considered "day-to-day," Tori McElhaney of the Falcons' official site reports.... ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) |
+| Bijan Robinson | RB/ATL | Questionable | — | Robinson (knee) wasn't present during the portion of Thursday's practice open to the media, Marc Raimondi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) |
 | Chris Lindstrom | G/ATL | Questionable | — | — |
 | Da'Shawn Hand | DT/ATL | IR | — | — |
 | DeAngelo Malone | DL/ATL | PUP | — | — |
@@ -2187,7 +2082,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Shavon Revel Jr. | DB/DAL | Questionable | — | — |
 | T.J. Bass | OL/DAL | IR | — | — |
 | Tyler Goodson | RB/DAL | IR | — | — |
-| Alex Singleton | LB/DEN | Questionable | — | — |
+| Alex Singleton | LB/DEN | Out | — | — |
 | Caleb Lohner | TE/DEN | IR | — | — |
 | D.J. Jones | DT/DEN | Questionable | — | — |
 | Duplicate Player | ILB/DEN | COV | — | — |
@@ -2635,7 +2530,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Cole Turner | TE/MIA | IR | — | — |
 | Dante Trader Jr. | DB/MIA | Questionable | — | — |
 | De'Von Achane | RB/MIA | IR | — | The Dolphins placed Achane (knee) on injured reserve Monday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/devon-achane-16661)) |
-| Jalen Reagor | WR/MIA | Questionable | — | — |
+| Jalen Reagor | WR/MIA | Doubtful | — | — |
 | Jaylen Wright | RB/MIA | Questionable | — | Dolphins head coach Jeff Hafley said that Wright (shoulder) will be a limited participant in Wednesday's practice, C. Isaiah Smalls II of the Miami Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaylen-wright-17800)) |
 | Jonah Savaiinaea | OL/MIA | Questionable | — | — |
 | Jordan Phillips | DL/MIA | IR | — | — |
@@ -2803,7 +2698,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Upton Stout | CB/SF | Questionable | — | — |
 | Antoine Winfield Jr. | DB/TB | Questionable | — | — |
 | Benjamin Morrison | DB/TB | IR | — | — |
-| Bucky Irving | RB/TB | Doubtful | — | Irving (personal/ankle) wasn't present for Wednesday's practice, Greg Auman of Fox Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bucky-irving-17784)) |
+| Bucky Irving | RB/TB | Doubtful | — | Irving (ankle/personal) wasn't spotted at Thursday's practice, River Wells of SI.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bucky-irving-17784)) |
 | Justin Skule | OT/TB | Questionable | — | — |
 | Kameron Johnson | WR/TB | IR | — | — |
 | Kenny Gainwell | RB/TB | IR | — | Gainwell (hip) was listed as limited on Wednesday's injury report. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kenny-gainwell-15222)) |
