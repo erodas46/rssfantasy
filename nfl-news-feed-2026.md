@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-25 17:25 UTC_ · 1748 items total · 1731/1748 matched to a player
+_Last updated: 2026-12-25 21:43 UTC_ · 1753 items total · 1736/1753 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-25 17:25 UTC_ · 1748 items total · 1731/1748 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | Amon-Ra St. Brown | WR/DET | INJURY | — | St. Brown (ribs) was listed as limited on Friday's practice estimate. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
+| 2026-12-25 | Deebo Samuel | WR/SF | NEWS | — | Allen should step into a larger role on offense against the Chiefs on Sunday due to the absences of both Mike Evans (Achilles) and Deebo Samuel (shoulder), Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/keenan-allen-8627)) | Rotowire |
+| 2026-12-25 | Jordan Love | QB/GB | NEWS | — | Love completed 21 of 37 passes for 270 yards and two touchdowns with two interceptions in Friday's 21-19 loss to the Bears. He added four yards on his only carry. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jordan-love-14371)) | Rotowire |
+| 2026-12-25 | Josh Jacobs | RB/GB | NEWS | — | Jacobs carried the ball 16 times for 29 yards and caught two of four targets for seven yards in Friday's 21-19 loss to Chicago. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-25 | Ollie Gordon | RB/MIA | INJURY | — | Gordon (ankle) does not have an injury designation for Sunday's game against the Chargers, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
 | 2026-12-25 | Jeremiyah Love | RB/ARI | INJURY | — | Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints. ([link](https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints)) | ESPN |
 | 2026-12-25 | Los Angeles Rams | DEF/LAR | INJURY | — | The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams because of a concussion. ([link](https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams)) | ESPN |
 | 2026-12-25 | Alex Singleton | LB/DEN | INJURY | — | Broncos LB Alex Singleton, who has an NFL-high 155 tackles, had a procedure on his right ankle and is targeting a return during the playoffs, sources told ESPN. ([link](https://www.espn.com/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs)) | ESPN |
@@ -127,6 +132,11 @@ _Last updated: 2026-12-25 17:25 UTC_ · 1748 items total · 1731/1748 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-25 | Amon-Ra St. Brown | WR/DET | INJURY | — | St. Brown (ribs) was listed as limited on Friday's practice estimate. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
+| 2026-12-25 | Deebo Samuel | WR/SF | NEWS | — | Allen should step into a larger role on offense against the Chiefs on Sunday due to the absences of both Mike Evans (Achilles) and Deebo Samuel (shoulder), Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/keenan-allen-8627)) | Rotowire |
+| 2026-12-25 | Jordan Love | QB/GB | NEWS | — | Love completed 21 of 37 passes for 270 yards and two touchdowns with two interceptions in Friday's 21-19 loss to the Bears. He added four yards on his only carry. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jordan-love-14371)) | Rotowire |
+| 2026-12-25 | Josh Jacobs | RB/GB | NEWS | — | Jacobs carried the ball 16 times for 29 yards and caught two of four targets for seven yards in Friday's 21-19 loss to Chicago. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
+| 2026-12-25 | Ollie Gordon | RB/MIA | INJURY | — | Gordon (ankle) does not have an injury designation for Sunday's game against the Chargers, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
 | 2026-12-25 | Jeremiyah Love | RB/ARI | INJURY | — | Cardinals running back Jeremiyah Love was a limited participant at Thursday's practice and could return from a six-game absence Sunday against the Saints. ([link](https://www.espn.com/nfl/story/_/id/50875333/cardinals-jeremiyah-love-activated-ir-return-vs-saints)) | ESPN |
 | 2026-12-25 | Los Angeles Rams | DEF/LAR | INJURY | — | The Seattle Seahawks ruled out running back Zach Charbonnet on Thursday for their Christmas Day matchup against the Los Angeles Rams because of a concussion. ([link](https://www.espn.com/nfl/story/_/id/50875170/seahawks-rule-charbonnet-jobe-christmas-game-rams)) | ESPN |
 | 2026-12-25 | Alex Singleton | LB/DEN | INJURY | — | Broncos LB Alex Singleton, who has an NFL-high 155 tackles, had a procedure on his right ankle and is targeting a return during the playoffs, sources told ESPN. ([link](https://www.espn.com/nfl/story/_/id/50874973/sources-broncos-alex-singleton-ankle-playoffs)) | ESPN |
@@ -1886,41 +1896,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Tank Bigsby | RB/PHI | 430122 |
-| Emanuel Wilson | RB/SEA | 384048 |
-| New Orleans Saints | DEF/NO | 240250 |
-| Brian Robinson Jr. | RB/ATL | 167730 |
-| Fernando Mendoza | QB/LV | 150720 |
-| Gunnar Helm | TE/TEN | 148652 |
-| Sean Tucker | RB/TB | 132669 |
-| Charlie Smyth | K/NO | 108856 |
-| Detroit Lions | DEF/DET | 107235 |
-| Isaac TeSlaa | WR/DET | 98648 |
-| Spencer Rattler | QB/NO | 96744 |
-| Elic Ayomanor | WR/TEN | 84420 |
-| Matt Gay | K/LV | 79275 |
-| Tommy Tremble | TE/CAR | 67096 |
-| Justice Hill | RB/BAL | 65151 |
+| Brian Robinson Jr. | RB/ATL | 400932 |
+| Emanuel Wilson | RB/SEA | 358119 |
+| New Orleans Saints | DEF/NO | 197550 |
+| Tank Bigsby | RB/PHI | 192633 |
+| Gunnar Helm | TE/TEN | 133966 |
+| Elic Ayomanor | WR/TEN | 131124 |
+| Isaac TeSlaa | WR/DET | 130304 |
+| Sean Tucker | RB/TB | 119133 |
+| Fernando Mendoza | QB/LV | 118272 |
+| Charlie Smyth | K/NO | 101120 |
+| Detroit Lions | DEF/DET | 94221 |
+| Joe Mixon | RB/SEA | 89194 |
+| Spencer Rattler | QB/NO | 75072 |
+| Justice Hill | RB/BAL | 74169 |
+| Pat Bryant | WR/DEN | 69792 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 138032 |
-| Josh Williams | RB/TB | 132003 |
-| Washington Commanders | DEF/WAS | 111699 |
-| Emmett Johnson | RB/KC | 95553 |
-| Isiah Pacheco | RB/DET | 90136 |
-| Cade Otton | TE/TB | 84438 |
-| Sione Vaki | RB/DET | 79975 |
-| Emanuel Wilson | RB/SEA | 70362 |
-| Cleveland Browns | DEF/CLE | 63476 |
-| Chris Rodriguez Jr. | RB/JAX | 63432 |
-| Jacory Croskey-Merritt | RB/WAS | 63369 |
-| Matthew Stafford | QB/LAR | 57393 |
-| Dylan Sampson | RB/CLE | 57280 |
-| Darren Waller | TE/CAR | 56844 |
-| Tyler Higbee | TE/LAR | 54828 |
+| Raheim Sanders | RB/CLE | 149064 |
+| Emanuel Wilson | RB/SEA | 124947 |
+| Josh Williams | RB/TB | 122958 |
+| Emmett Johnson | RB/KC | 102078 |
+| Washington Commanders | DEF/WAS | 96390 |
+| Isiah Pacheco | RB/DET | 88176 |
+| Sione Vaki | RB/DET | 77749 |
+| Cade Otton | TE/TB | 75168 |
+| Jacory Croskey-Merritt | RB/WAS | 64674 |
+| Jeremiyah Love | RB/ARI | 63720 |
+| Chris Rodriguez Jr. | RB/JAX | 62739 |
+| Dylan Sampson | RB/CLE | 58490 |
+| Darren Waller | TE/CAR | 58023 |
+| Cleveland Browns | DEF/CLE | 56049 |
+| Tank Dell | WR/HOU | 54144 |
 
 
 ---
@@ -1931,17 +1941,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Salvon Ahmed | RB/CHI | (unlisted) | Out |
-| Donovan Jennings | OL/GB | (unlisted) | Out |
-| Jager Burton | C/GB | (unlisted) | Out |
-| Case Keenum | QB/CHI | (unlisted) | Out |
-| Devin Cochran | OL/DET | Out | Questionable |
-| Kaleb Johnson | RB/GB | (unlisted) | Out |
-| Travis Glover | OT/GB | (unlisted) | Out |
-| Jordan van den Berg | DL/CHI | (unlisted) | Out |
-| Warren Brinson | DL/GB | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -2119,7 +2119,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Nick Gargiulo | OL/DEN | PUP | — | — |
 | Sai'vion Jones | DE/DEN | IR | — | — |
 | Aidan Hutchinson | DL/DET | IR | — | Tests have confirmed that Hutchinson suffered a torn ACL in his right knee during Sunday's win against the Patriots in Munich, but there's no other significant damage in the knee, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aidan-hutchinson-15832)) |
-| Amon-Ra St. Brown | WR/DET | Questionable | — | Head coach Dan Campbell said Monday that St. Brown (ribs) isn't believed to be dealing with any kind of long-term issue, though the wideout's status for a Week 16 matchup with the Giants has yet to be determined, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for... ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) |
+| Amon-Ra St. Brown | WR/DET | Questionable | — | St. Brown (ribs) was listed as limited on Friday's practice estimate. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) |
 | Anthony Lucas | DL/DET | Out | — | — |
 | Avonte Maddox | CB/DET | IR | — | — |
 | Ben Bartch | OL/DET | IR | — | — |
