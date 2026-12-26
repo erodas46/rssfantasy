@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-26 05:00 UTC_ · 1758 items total · 1741/1758 matched to a player
+_Last updated: 2026-12-26 16:41 UTC_ · 1763 items total · 1746/1763 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-26 05:00 UTC_ · 1758 items total · 1741/1758 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Davante Adams | WR/LAR | INJURY | — | When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he "still felt that grabbing" in his... ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
+| 2026-12-25 | Emanuel Wilson | RB/SEA | NEWS | — | Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/emanuel-wilson-17593)) | Rotowire |
+| 2026-12-25 | Kyren Williams | RB/LAR | NEWS | — | Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
+| 2026-12-25 | Sam Darnold | QB/SEA | NEWS | — | Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/sam-darnold-12490)) | Rotowire |
+| 2026-12-25 | Matthew Stafford | QB/LAR | NEWS | — | Stafford completed 24 of 41 passes for 191 yards with no touchdowns and two interceptions and rushed once for no gain in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/matthew-stafford-5971)) | Rotowire |
 | 2026-12-25 | Pat Bryant | WR/DEN | NEWS | — | Bryant caught 10 of 11 targets for 131 yards and a touchdown in Friday's 24-20 loss to the Bills. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-bryant-18562)) | Rotowire |
 | 2026-12-25 | Bo Nix | QB/DEN | NEWS | — | Nix completed 28 of 46 passes for 311 yards and one touchdown in Friday's 24-20 loss to the Bills. He also ran in a two-point conversion. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bo-nix-16995)) | Rotowire |
 | 2026-12-25 | Jonah Coleman | RB/DEN | NEWS | — | Coleman carried the ball 10 times for 30 yards and caught all three of his targets for 22 yards in Friday's 24-20 loss to the Bills. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jonah-coleman-19241)) | Rotowire |
@@ -123,6 +128,11 @@ _Last updated: 2026-12-26 05:00 UTC_ · 1758 items total · 1741/1758 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Davante Adams | WR/LAR | INJURY | — | When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he "still felt that grabbing" in his... ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
+| 2026-12-25 | Emanuel Wilson | RB/SEA | NEWS | — | Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/emanuel-wilson-17593)) | Rotowire |
+| 2026-12-25 | Kyren Williams | RB/LAR | NEWS | — | Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
+| 2026-12-25 | Sam Darnold | QB/SEA | NEWS | — | Darnold completed 19 of 23 passes for 173 yards with one touchdown and no interceptions and rushed twice for three yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/sam-darnold-12490)) | Rotowire |
+| 2026-12-25 | Matthew Stafford | QB/LAR | NEWS | — | Stafford completed 24 of 41 passes for 191 yards with no touchdowns and two interceptions and rushed once for no gain in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/matthew-stafford-5971)) | Rotowire |
 | 2026-12-25 | Pat Bryant | WR/DEN | NEWS | — | Bryant caught 10 of 11 targets for 131 yards and a touchdown in Friday's 24-20 loss to the Bills. He also lost a fumble. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-bryant-18562)) | Rotowire |
 | 2026-12-25 | Bo Nix | QB/DEN | NEWS | — | Nix completed 28 of 46 passes for 311 yards and one touchdown in Friday's 24-20 loss to the Bills. He also ran in a two-point conversion. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bo-nix-16995)) | Rotowire |
 | 2026-12-25 | Jonah Coleman | RB/DEN | NEWS | — | Coleman carried the ball 10 times for 30 yards and caught all three of his targets for 22 yards in Friday's 24-20 loss to the Bills. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jonah-coleman-19241)) | Rotowire |
@@ -1892,41 +1902,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Brian Robinson Jr. | RB/ATL | 684732 |
-| Elic Ayomanor | WR/TEN | 215312 |
-| Emanuel Wilson | RB/SEA | 200538 |
-| Isaac TeSlaa | WR/DET | 138784 |
-| New Orleans Saints | DEF/NO | 128595 |
-| Gunnar Helm | TE/TEN | 116130 |
-| Joe Mixon | RB/SEA | 103408 |
-| Sean Tucker | RB/TB | 98766 |
-| Fernando Mendoza | QB/LV | 82408 |
-| Jahan Dotson | WR/ATL | 81738 |
-| Charlie Smyth | K/NO | 80472 |
-| Justice Hill | RB/BAL | 72369 |
-| Detroit Lions | DEF/DET | 67635 |
-| Xavier Restrepo | WR/TEN | 66330 |
-| Caleb Douglas | WR/MIA | 65880 |
+| Brian Robinson Jr. | RB/ATL | 736842 |
+| Elic Ayomanor | WR/TEN | 230064 |
+| Isaac TeSlaa | WR/DET | 137736 |
+| Emanuel Wilson | RB/SEA | 119664 |
+| Gunnar Helm | TE/TEN | 103278 |
+| New Orleans Saints | DEF/NO | 99435 |
+| Jahan Dotson | WR/ATL | 92160 |
+| Sean Tucker | RB/TB | 88299 |
+| Fernando Mendoza | QB/LV | 70248 |
+| Charlie Smyth | K/NO | 69768 |
+| Xavier Restrepo | WR/TEN | 69200 |
+| Justice Hill | RB/BAL | 68346 |
+| Caleb Douglas | WR/MIA | 64976 |
+| Joe Mixon | RB/SEA | 62292 |
+| Quentin Johnston | WR/LAC | 55776 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Emanuel Wilson | RB/SEA | 162171 |
-| Raheim Sanders | RB/CLE | 149120 |
-| Josh Williams | RB/TB | 105255 |
-| Emmett Johnson | RB/KC | 97776 |
-| Isiah Pacheco | RB/DET | 77664 |
-| Washington Commanders | DEF/WAS | 71351 |
-| Michael Mayer | TE/LV | 69642 |
-| Sione Vaki | RB/DET | 67487 |
-| Cade Otton | TE/TB | 62280 |
-| Darren Waller | TE/CAR | 61677 |
-| Chris Rodriguez Jr. | RB/JAX | 59346 |
-| Jacory Croskey-Merritt | RB/WAS | 59220 |
-| Dylan Sampson | RB/CLE | 56355 |
-| Jeremiyah Love | RB/ARI | 51810 |
-| Devin Singletary | RB/NYG | 48537 |
+| Emanuel Wilson | RB/SEA | 136503 |
+| Raheim Sanders | RB/CLE | 135464 |
+| Emmett Johnson | RB/KC | 86769 |
+| Josh Williams | RB/TB | 81693 |
+| Michael Mayer | TE/LV | 69741 |
+| Isiah Pacheco | RB/DET | 65632 |
+| Washington Commanders | DEF/WAS | 59752 |
+| Sione Vaki | RB/DET | 57946 |
+| Darren Waller | TE/CAR | 57195 |
+| Chris Rodriguez Jr. | RB/JAX | 53028 |
+| Jacory Croskey-Merritt | RB/WAS | 52704 |
+| Dylan Sampson | RB/CLE | 51415 |
+| Cade Otton | TE/TB | 51084 |
+| Jeremiyah Love | RB/ARI | 43885 |
+| Devin Singletary | RB/NYG | 43542 |
 
 
 ---
@@ -1939,113 +1949,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 | Player | Pos/Team | From | To |
 |---|---|---|---|
-| Bucky Irving | RB/TB | Doubtful | Out |
-| Oren Burks | LB/CIN | IR | Questionable |
-| Truman Jones | DE/TEN | Questionable | Out |
-| Mike Green | DL/BAL | Questionable | Out |
-| Deven Eastern | DT/SEA | (unlisted) | Out |
-| John Franklin-Myers | DT/TEN | Questionable | Out |
-| Kage Casey | OT/DEN | (unlisted) | Out |
-| Omarr Norman-Lott | DT/KC | Questionable | Out |
-| Sam Ehlinger | QB/DEN | (unlisted) | Out |
-| Jonah Jackson | G/CHI | (unlisted) | Questionable |
-| Taylor Rapp | DB/DEN | (unlisted) | Out |
-| Mike Danna | DE/BUF | (unlisted) | Out |
-| Patrick Jones II | DE/CAR | Questionable | Out |
-| Deebo Samuel Sr. | WR/SF | Questionable | Out |
-| Tre' Harris | WR/LAC | Questionable | Out |
-| Jonah Savaiinaea | OL/MIA | Questionable | Out |
-| Billy Bowman Jr. | DB/ATL | (unlisted) | Out |
-| Mike Evans | WR/SF | Questionable | Out |
-| Sean Murphy-Bunting | CB/PIT | Questionable | Out |
-| Irvin Charles | WR/SEA | Questionable | Out |
-| Martin Emerson Jr. | DB/NO | Questionable | Out |
-| Tyler Onyedim | DT/DEN | (unlisted) | Out |
-| Tyson Campbell | CB/CLE | Questionable | Out |
-| Kedon Slovis | QB/ARI | Questionable | Out |
-| DJ Moore | WR/BUF | (unlisted) | Questionable |
-| Emmanuel Forbes Jr. | CB/LAR | (unlisted) | Questionable |
-| Jude Bowry | OT/BUF | (unlisted) | Out |
-| Carnell Tate | WR/TEN | Questionable | Out |
-| Bijan Robinson | RB/ATL | Questionable | Out |
-| Chris Boswell | K/PIT | (unlisted) | Questionable |
-| Drake London | WR/ATL | Questionable | Out |
-| Reggie Gilliam | RB/NE | Doubtful | Out |
-| Ty Simpson | QB/LAR | (unlisted) | Out |
-| Camden Brown | WR/DAL | Questionable | Out |
-| Kyle Monangai | RB/CHI | (unlisted) | Out |
-| Desjuan Johnson | DT/LAR | (unlisted) | Out |
-| Daiyan Henley | LB/LAC | Questionable | Out |
-| Dallen Bentley | TE/DEN | (unlisted) | Out |
-| Mike Hall Jr. | DT/CLE | Questionable | Out |
-| Bobby Hart | T/SEA | (unlisted) | Out |
-| Deommodore Lenoir | DB/SF | Questionable | Out |
-| LeQuint Allen Jr. | RB/JAX | Questionable | Out |
-| Chase Lundt | OL/SEA | (unlisted) | Out |
-| Kevin Zeitler | OG/GB | (unlisted) | Questionable |
-| Skyler Bell | WR/BUF | (unlisted) | Out |
-| Michael Mayer | TE/LV | Questionable | Out |
-| Jeremy Chinn | DB/LV | Questionable | Out |
-| Maximus Pulley | DB/LAR | (unlisted) | Out |
-| Zayne Anderson | DB/MIA | Questionable | Out |
-| Jalen Reagor | WR/MIA | Doubtful | Out |
-| Larrell Murchison | DT/LAR | (unlisted) | Out |
-| Dre Greenlaw | LB/SF | (unlisted) | Questionable |
-| Felix Anudike-Uzomah | DE/KC | Doubtful | Out |
-| Anfernee Jennings | LB/NO | Questionable | Out |
-| Karson Sharar | LB/ARI | Questionable | Out |
-| Nick Mullens | QB/SEA | (unlisted) | Out |
-| Brennan Presley | WR/LAR | (unlisted) | Out |
-| Darren Waller | TE/CAR | Questionable | Doubtful |
-| Antoine Winfield Jr. | DB/TB | Questionable | Out |
-| Nate Wiggins | CB/BAL | Questionable | Doubtful |
-| Jalon Kilgore | CB/BUF | (unlisted) | Out |
-| David Njoku | TE/LAC | (unlisted) | Questionable |
-| Riley Moss | DB/DEN | (unlisted) | Questionable |
-| Kyle Dugger | DB/CIN | Out | IR |
-| Dominick Puni | OL/SF | Questionable | Out |
-| Antonio Johnson | DB/JAX | Questionable | (cleared) |
-| Christian Braswell | DB/NO | Questionable | (cleared) |
-| DeMarcco Hellams | DB/ATL | Questionable | (cleared) |
-| Malachi Corley | WR/CLE | Questionable | (cleared) |
-| Jaylen Wright | RB/MIA | Questionable | (cleared) |
-| Jared Verse | DL/CLE | Questionable | (cleared) |
-| Roger Rosengarten | OL/BAL | Questionable | (cleared) |
-| Myles Harden | DB/CLE | Questionable | (cleared) |
-| Bhayshul Tuten | RB/JAX | Questionable | (cleared) |
-| Ollie Gordon II | RB/MIA | Questionable | (cleared) |
-| Quinn Ewers | QB/JAX | Questionable | (cleared) |
-| Quinshon Judkins | RB/CLE | Questionable | (cleared) |
-| Shavon Revel Jr. | DB/DAL | Questionable | (cleared) |
-| Upton Stout | CB/SF | Questionable | (cleared) |
-| Cody Simon | LB/ARI | Questionable | (cleared) |
-| Dante Trader Jr. | DB/MIA | Questionable | (cleared) |
-| Jalen McLeod | DE/JAX | Questionable | (cleared) |
-| Josh Cuevas | TE/BAL | Questionable | (cleared) |
-| Jeremiyah Love | RB/ARI | Questionable | (cleared) |
-| KC Concepcion Jr. | WR/CLE | Questionable | (cleared) |
-| Emmanuel McNeil-Warren | DB/CLE | Questionable | (cleared) |
-| Kendal Daniels | LB/ATL | Questionable | (cleared) |
-| Morgan Moses | OL/NE | Questionable | (cleared) |
-| Maliek Collins | DT/CLE | Questionable | (cleared) |
-| Myles Garrett | DE/LAR | Questionable | (cleared) |
-| Adam Butler | DT/LV | Questionable | (cleared) |
-| Mike McGlinchey | T/DEN | Questionable | (cleared) |
-| Folorunso Fatukasi | DT/LV | Questionable | (cleared) |
-| Siran Neal | CB/SF | Questionable | (cleared) |
-| Elgton Jenkins | G/CLE | Questionable | (cleared) |
-| Akeem Davis-Gaither | LB/IND | IR | (cleared) |
-| Damien Lewis | G/CAR | Questionable | (cleared) |
-| Malcolm Roach | DT/DEN | Questionable | (cleared) |
-| Jaylinn Hawkins | SS/BAL | Questionable | (cleared) |
-| L'Jarius Sneed | CB/KC | Questionable | (cleared) |
-| Kyle Pitts Sr. | TE/ATL | Questionable | (cleared) |
-| Greg Rousseau | DE/BUF | Questionable | (cleared) |
-| Pete Werner | LB/NO | Questionable | (cleared) |
-| Devin Lloyd | LB/CAR | Doubtful | (cleared) |
-| Sam Williams | DL/CLE | Questionable | (cleared) |
-| Cobie Durant | DB/DAL | Questionable | (cleared) |
-| Cameron Thomas | DL/ATL | Questionable | (cleared) |
+| Dalton Kincaid | TE/BUF | (unlisted) | Questionable |
 
 **Full current report**
 
@@ -2108,6 +2012,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Trey Hendrickson | DE/BAL | IR | — | — |
 | Tyler Huntley | QB/BAL | IR | — | Ravens head coach Jesse Minter said Tuesday that Huntley (toe) could be a candidate for injured reserve, Sam Cohn of The Baltimore Sunreports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyler-huntley-14563)) |
 | DJ Moore | WR/BUF | Questionable | — | Moore said after Friday's 24-20 win at Denver that the Bills will "get more detail" on the left knee injury that he suffered during that contest, Terrin Waack of The Buffalo News reports. "First call was hyperextension," Moore added. "Pretty severe at the time. Still hurts a... ([link](https://www.rotowire.com//football/player/dj-moore-12477)) |
+| Dalton Kincaid | TE/BUF | Questionable | — | Kincaid caught four of five targets for 38 yards in Sunday's 40-37 win over the Packers. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dalton-kincaid-16697)) |
 | Dee Alford | DB/BUF | IR | — | — |
 | Dorian Strong | CB/BUF | PUP | — | — |
 | Greg Gaines | DT/BUF | IR | — | — |
@@ -2604,7 +2509,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Blake Grupe | K/LAR | IR | — | — |
 | Brennan Presley | WR/LAR | Out | — | — |
 | Dan Villari | TE/LAR | Out | — | — |
-| Davante Adams | WR/LAR | IR | — | Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/davante-adams-9455)) |
+| Davante Adams | WR/LAR | IR | — | When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he "still felt that grabbing" in his... ([link](https://www.rotowire.com//football/player/davante-adams-9455)) |
 | Davis Allen | TE/LAR | IR | — | — |
 | Dean Connors | RB/LAR | IR | — | — |
 | Desjuan Johnson | DT/LAR | Out | — | — |
