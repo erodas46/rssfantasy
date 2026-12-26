@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-26 16:41 UTC_ · 1763 items total · 1746/1763 matched to a player
+_Last updated: 2026-12-26 20:31 UTC_ · 1768 items total · 1751/1768 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-26 16:41 UTC_ · 1763 items total · 1746/1763 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Amon-Ra St. Brown | WR/DET | NEWS | — | Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
+| 2026-12-26 | Pat Freiermuth | TE/PIT | INJURY | — | Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-freiermuth-15267)) | Rotowire |
+| 2026-12-26 | Chase Brown | RB/CIN | NEWS | — | Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-26 | Chase Brown | RB/CIN | NEWS | — | Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-26 | Samaje Perine | RB/CIN | NEWS | — | Perine will be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) | Rotowire |
 | 2026-12-26 | Davante Adams | WR/LAR | INJURY | — | When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he "still felt that grabbing" in his... ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
 | 2026-12-25 | Emanuel Wilson | RB/SEA | NEWS | — | Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/emanuel-wilson-17593)) | Rotowire |
 | 2026-12-25 | Kyren Williams | RB/LAR | NEWS | — | Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
@@ -128,6 +133,11 @@ _Last updated: 2026-12-26 16:41 UTC_ · 1763 items total · 1746/1763 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-26 | Amon-Ra St. Brown | WR/DET | NEWS | — | Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
+| 2026-12-26 | Pat Freiermuth | TE/PIT | INJURY | — | Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-freiermuth-15267)) | Rotowire |
+| 2026-12-26 | Chase Brown | RB/CIN | NEWS | — | Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-26 | Chase Brown | RB/CIN | NEWS | — | Brown (ankle) is inactive for Saturday's game against the Colts, Mike Petraglia of CLNSCincy.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
+| 2026-12-26 | Samaje Perine | RB/CIN | NEWS | — | Perine will be the Bengals' top running back against the Colts on Saturday due to the absence of Chase Brown (ankle), Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) | Rotowire |
 | 2026-12-26 | Davante Adams | WR/LAR | INJURY | — | When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he "still felt that grabbing" in his... ([link](https://www.rotowire.com//football/player/davante-adams-9455)) | Rotowire |
 | 2026-12-25 | Emanuel Wilson | RB/SEA | NEWS | — | Wilson rushed 24 times for 113 yards and brought in both targets for six yards in the Seahawks' 20-13 win over the Rams on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/emanuel-wilson-17593)) | Rotowire |
 | 2026-12-25 | Kyren Williams | RB/LAR | NEWS | — | Williams rushed four times for 14 yards and brought in six of nine targets for 32 yards in the Rams' 20-13 loss to the Seahawks on Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyren-williams-15807)) | Rotowire |
@@ -1902,41 +1912,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Brian Robinson Jr. | RB/ATL | 736842 |
-| Elic Ayomanor | WR/TEN | 230064 |
-| Isaac TeSlaa | WR/DET | 137736 |
-| Emanuel Wilson | RB/SEA | 119664 |
-| Gunnar Helm | TE/TEN | 103278 |
-| New Orleans Saints | DEF/NO | 99435 |
-| Jahan Dotson | WR/ATL | 92160 |
-| Sean Tucker | RB/TB | 88299 |
-| Fernando Mendoza | QB/LV | 70248 |
-| Charlie Smyth | K/NO | 69768 |
-| Xavier Restrepo | WR/TEN | 69200 |
-| Justice Hill | RB/BAL | 68346 |
-| Caleb Douglas | WR/MIA | 64976 |
-| Joe Mixon | RB/SEA | 62292 |
-| Quentin Johnston | WR/LAC | 55776 |
+| Brian Robinson Jr. | RB/ATL | 799116 |
+| Elic Ayomanor | WR/TEN | 235584 |
+| Isaac TeSlaa | WR/DET | 141776 |
+| Gunnar Helm | TE/TEN | 125321 |
+| Jahan Dotson | WR/ATL | 100716 |
+| Emanuel Wilson | RB/SEA | 91773 |
+| Samaje Perine | RB/CIN | 81944 |
+| Sean Tucker | RB/TB | 80289 |
+| Xavier Restrepo | WR/TEN | 71398 |
+| Justice Hill | RB/BAL | 70830 |
+| New Orleans Saints | DEF/NO | 66810 |
+| Keenan Allen | WR/SF | 63388 |
+| Quentin Johnston | WR/LAC | 62965 |
+| Caleb Douglas | WR/MIA | 60544 |
+| Fernando Mendoza | QB/LV | 56368 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Emanuel Wilson | RB/SEA | 136503 |
-| Raheim Sanders | RB/CLE | 135464 |
-| Emmett Johnson | RB/KC | 86769 |
-| Josh Williams | RB/TB | 81693 |
-| Michael Mayer | TE/LV | 69741 |
-| Isiah Pacheco | RB/DET | 65632 |
-| Washington Commanders | DEF/WAS | 59752 |
-| Sione Vaki | RB/DET | 57946 |
-| Darren Waller | TE/CAR | 57195 |
-| Chris Rodriguez Jr. | RB/JAX | 53028 |
-| Jacory Croskey-Merritt | RB/WAS | 52704 |
-| Dylan Sampson | RB/CLE | 51415 |
-| Cade Otton | TE/TB | 51084 |
-| Jeremiyah Love | RB/ARI | 43885 |
-| Devin Singletary | RB/NYG | 43542 |
+| Raheim Sanders | RB/CLE | 123832 |
+| Emanuel Wilson | RB/SEA | 95139 |
+| Emmett Johnson | RB/KC | 81666 |
+| Michael Mayer | TE/LV | 72468 |
+| Josh Williams | RB/TB | 67788 |
+| Isiah Pacheco | RB/DET | 55408 |
+| Darren Waller | TE/CAR | 54531 |
+| Sione Vaki | RB/DET | 49987 |
+| Jacory Croskey-Merritt | RB/WAS | 49635 |
+| Dylan Sampson | RB/CLE | 48945 |
+| Chris Rodriguez Jr. | RB/JAX | 48024 |
+| Washington Commanders | DEF/WAS | 45668 |
+| Cade Otton | TE/TB | 42414 |
+| Devin Singletary | RB/NYG | 38826 |
+| Kyle Monangai | RB/CHI | 37602 |
 
 
 ---
@@ -1947,9 +1957,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Dalton Kincaid | TE/BUF | (unlisted) | Questionable |
+_None since last run._
 
 **Full current report**
 
@@ -2064,7 +2072,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Zavier Scott | RB/CHI | IR | — | — |
 | Cashius Howell | DL/CIN | IR | — | — |
 | Cedric Johnson | DE/CIN | Out | — | — |
-| Chase Brown | RB/CIN | Questionable | — | Brown (ankle) was deemed a limited participant in Tuesday's practice walkthrough, Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) |
+| Chase Brown | RB/CIN | Questionable | — | Brown (ankle) is expected to play Saturday against the Colts, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) |
 | Colbie Young | WR/CIN | Questionable | — | — |
 | Erick All Jr. | TE/CIN | IR | — | — |
 | Ja'Sir Taylor | DB/CIN | IR | — | — |
@@ -2117,7 +2125,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Taylor Rapp | DB/DEN | Out | — | — |
 | Tyler Onyedim | DT/DEN | Out | — | — |
 | Aidan Hutchinson | DL/DET | IR | — | Tests have confirmed that Hutchinson suffered a torn ACL in his right knee during Sunday's win against the Patriots in Munich, but there's no other significant damage in the knee, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aidan-hutchinson-15832)) |
-| Amon-Ra St. Brown | WR/DET | Questionable | — | St. Brown (ribs) was listed as limited on Friday's practice estimate. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) |
+| Amon-Ra St. Brown | WR/DET | Questionable | — | Head coach Dan Cambpell told reporters that St. Brown (ribs) will participate in Saturday's walkthrough practice, Nolan Bianchi of The Detroit News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) |
 | Anthony Lucas | DL/DET | Out | — | — |
 | Avonte Maddox | CB/DET | IR | — | — |
 | Ben Bartch | OL/DET | IR | — | — |
@@ -2656,7 +2664,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Mason McCormick | OL/PIT | IR | — | — |
 | Mason Rudolph | QB/PIT | Out | — | Rudolph completed 19 of 30 passes for 231 yards with no touchdowns and one interception and rushed twice for six yards in the Steelers' 27-9 loss to the Jaguars on Monday night. He also committed a fumble that remained with Pittsburgh. Visit RotoWire.com for more analysis on... ([link](https://www.rotowire.com//football/player/mason-rudolph-12629)) |
 | Nick Herbig | LB/PIT | Questionable | — | — |
-| Pat Freiermuth | TE/PIT | Questionable | — | Freiermuth didn't participate in Wednesday's practice due to a knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-freiermuth-15267)) |
+| Pat Freiermuth | TE/PIT | Questionable | — | Freiermuth (knee/hamstring) has been downgraded from questionable to out for Sunday's game against the Panthers, Burt Lauten of the Steelers' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/pat-freiermuth-15267)) |
 | Sean Murphy-Bunting | CB/PIT | Out | — | — |
 | Sebastian Joseph-Day | DT/PIT | IR | — | — |
 | Travis Homer | RB/PIT | IR | — | — |
