@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-27 17:08 UTC_ · 1778 items total · 1761/1778 matched to a player
+_Last updated: 2026-12-27 21:09 UTC_ · 1783 items total · 1766/1783 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-27 17:08 UTC_ · 1778 items total · 1761/1778 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Geno Smith | QB/NYJ | INJURY | — | Smith is questionable to return to Sunday's game against the Patriots due to a left knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/geno-smith-8743)) | Rotowire |
+| 2026-12-27 | Geno Smith | QB/NYJ | NEWS | — | Smith (knee) won't return to Sunday's game against the Patriots. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/geno-smith-8743)) | Rotowire |
+| 2026-12-27 | Garrett Wilson | WR/NYJ | INJURY | — | Wilson (undisclosed) went to the Jets' injury tent during Sunday's game against the Patriots, Brian Costello of the New York Post reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/garrett-wilson-15829)) | Rotowire |
+| 2026-12-27 | Garrett Wilson | WR/NYJ | NEWS | — | Wilson (hand) returned to Sunday's game against the Patriots, Brian Costello of the New York Post reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/garrett-wilson-15829)) | Rotowire |
+| 2026-12-27 | Denzel Boston | WR/CLE | NEWS | — | Boston (undisclosed) is back in Sunday's game against the Ravens, Daniel Oyefusi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
 | 2026-12-27 | Kyle Monangai | RB/CHI | INJURY | — | Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-monangai-18520)) | Rotowire |
 | 2026-12-27 | Amon-Ra St. Brown | WR/DET | NEWS | 🔥 Schefter | St. Brown (ribs) believes he can play in Monday night's game against the Giants, per Adam Schefter of ESPN, but the Lions still aren't sure the star wideout will be available for the contest. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
 | 2026-12-27 | Rhamondre Stevenson | RB/NE | NEWS | — | Stevenson (knee) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rhamondre-stevenson-15372)) | Rotowire |
@@ -133,6 +138,11 @@ _Last updated: 2026-12-27 17:08 UTC_ · 1778 items total · 1761/1778 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | Geno Smith | QB/NYJ | INJURY | — | Smith is questionable to return to Sunday's game against the Patriots due to a left knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/geno-smith-8743)) | Rotowire |
+| 2026-12-27 | Geno Smith | QB/NYJ | NEWS | — | Smith (knee) won't return to Sunday's game against the Patriots. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/geno-smith-8743)) | Rotowire |
+| 2026-12-27 | Garrett Wilson | WR/NYJ | INJURY | — | Wilson (undisclosed) went to the Jets' injury tent during Sunday's game against the Patriots, Brian Costello of the New York Post reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/garrett-wilson-15829)) | Rotowire |
+| 2026-12-27 | Garrett Wilson | WR/NYJ | NEWS | — | Wilson (hand) returned to Sunday's game against the Patriots, Brian Costello of the New York Post reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/garrett-wilson-15829)) | Rotowire |
+| 2026-12-27 | Denzel Boston | WR/CLE | NEWS | — | Boston (undisclosed) is back in Sunday's game against the Ravens, Daniel Oyefusi of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/denzel-boston-19298)) | Rotowire |
 | 2026-12-27 | Kyle Monangai | RB/CHI | INJURY | — | Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-monangai-18520)) | Rotowire |
 | 2026-12-27 | Amon-Ra St. Brown | WR/DET | NEWS | 🔥 Schefter | St. Brown (ribs) believes he can play in Monday night's game against the Giants, per Adam Schefter of ESPN, but the Lions still aren't sure the star wideout will be available for the contest. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) | Rotowire |
 | 2026-12-27 | Rhamondre Stevenson | RB/NE | NEWS | — | Stevenson (knee) is listed as active for Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rhamondre-stevenson-15372)) | Rotowire |
@@ -1922,41 +1932,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Brian Robinson Jr. | RB/ATL | 275280 |
-| Isaac TeSlaa | WR/DET | 187848 |
-| Samaje Perine | RB/CIN | 156908 |
-| Gunnar Helm | TE/TEN | 137634 |
-| Elic Ayomanor | WR/TEN | 95752 |
-| Quentin Johnston | WR/LAC | 72065 |
-| Justice Hill | RB/BAL | 54513 |
-| Keenan Allen | WR/SF | 50008 |
-| Kyle Pitts Sr. | TE/ATL | 43386 |
-| New Orleans Saints | DEF/NO | 42360 |
-| Fernando Mendoza | QB/LV | 41440 |
-| Charlie Smyth | K/NO | 40784 |
-| Xavier Restrepo | WR/TEN | 40476 |
-| Brenton Strange | TE/JAX | 40095 |
-| Sean Tucker | RB/TB | 39942 |
+| Isaac TeSlaa | WR/DET | 276568 |
+| Brian Robinson Jr. | RB/ATL | 213798 |
+| Gunnar Helm | TE/TEN | 122878 |
+| Samaje Perine | RB/CIN | 116668 |
+| Elic Ayomanor | WR/TEN | 98064 |
+| Quentin Johnston | WR/LAC | 74144 |
+| Keenan Allen | WR/SF | 56892 |
+| Justice Hill | RB/BAL | 53847 |
+| Fernando Mendoza | QB/LV | 44968 |
+| Xavier Restrepo | WR/TEN | 44934 |
+| New Orleans Saints | DEF/NO | 42075 |
+| Detroit Lions | DEF/DET | 41454 |
+| Charlie Smyth | K/NO | 37792 |
+| Sean Tucker | RB/TB | 35631 |
+| Spencer Rattler | QB/NO | 35616 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Raheim Sanders | RB/CLE | 70840 |
-| Michael Mayer | TE/LV | 47709 |
-| Emmett Johnson | RB/KC | 47367 |
-| Josh Williams | RB/TB | 38997 |
-| Darren Waller | TE/CAR | 37170 |
-| Isiah Pacheco | RB/DET | 30792 |
-| Sione Vaki | RB/DET | 30457 |
-| Cade Otton | TE/TB | 29346 |
-| Dylan Sampson | RB/CLE | 29140 |
-| Chris Rodriguez Jr. | RB/JAX | 27783 |
-| Kyle Monangai | RB/CHI | 24420 |
-| Devin Singletary | RB/NYG | 24093 |
-| Cleveland Browns | DEF/CLE | 22841 |
-| Omar Cooper Jr. | WR/NYJ | 22720 |
-| Jacory Croskey-Merritt | RB/WAS | 22716 |
+| Raheim Sanders | RB/CLE | 72240 |
+| Michael Mayer | TE/LV | 53451 |
+| Emmett Johnson | RB/KC | 49212 |
+| Josh Williams | RB/TB | 43677 |
+| Darren Waller | TE/CAR | 40194 |
+| Isiah Pacheco | RB/DET | 34328 |
+| Sione Vaki | RB/DET | 31913 |
+| Chris Rodriguez Jr. | RB/JAX | 30087 |
+| Cade Otton | TE/TB | 28926 |
+| Kyle Monangai | RB/CHI | 27840 |
+| Devin Singletary | RB/NYG | 27306 |
+| Brian Robinson Jr. | RB/ATL | 27204 |
+| Dylan Sampson | RB/CLE | 26870 |
+| Isaac TeSlaa | WR/DET | 26240 |
+| Cleveland Browns | DEF/CLE | 24591 |
 
 
 ---
@@ -1967,76 +1977,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Cameron Williams | OL/ATL | (unlisted) | Out |
-| Adam Randall | RB/BAL | (unlisted) | Out |
-| Derek Barnett | DE/CLE | (unlisted) | Out |
-| RJ Mickens | DB/LAC | Questionable | Out |
-| Nathan Shepherd | DT/NO | (unlisted) | Out |
-| Eric Gregory | DT/NE | (unlisted) | Out |
-| Parker Brailsford | C/CLE | (unlisted) | Out |
-| Justin Jefferson | LB/CLE | (unlisted) | Out |
-| Jake Browning | QB/LAC | (unlisted) | Out |
-| Cooper Rush | QB/PIT | (unlisted) | Out |
-| Sam Hecht | C/CAR | (unlisted) | Out |
-| Joey Aguilar | QB/ARI | (unlisted) | Out |
-| Karon Prunty | DB/NE | (unlisted) | Out |
-| Lake McRee | TE/ARI | (unlisted) | Out |
-| Gregory Desrosiers | RB/LAC | (unlisted) | Out |
-| Jack Pyburn | DE/TB | (unlisted) | Out |
-| Haynes King | QB/CAR | (unlisted) | Out |
-| Easton Stick | QB/TB | (unlisted) | Out |
-| Eli Heidenreich | RB/PIT | (unlisted) | Out |
-| Tim Patrick | WR/NYJ | (unlisted) | Out |
-| Evan Hull | RB/ARI | (unlisted) | Out |
-| Aeneas Peebles | DT/BAL | (unlisted) | Out |
-| Ikem Ekwonu | T/CAR | Questionable | Out |
-| Jaden Keller | LB/NYJ | (unlisted) | Out |
-| Alex Harkey | OT/LAC | (unlisted) | Out |
-| Bryce Lance | WR/NO | (unlisted) | Out |
-| Dametrious Crownover | OT/NE | (unlisted) | Out |
-| Trevor Keegan | OL/TB | (unlisted) | Out |
-| Dylan Parham | OL/NYJ | Doubtful | Out |
-| Brady Cook | QB/MIA | (unlisted) | Out |
-| John Jenkins | DT/BAL | (unlisted) | Out |
-| Carlos Washington Jr. | RB/MIA | (unlisted) | Out |
-| Jelani Woods | TE/NYJ | (unlisted) | Out |
-| Trevin Wallace | LB/NYJ | (unlisted) | Out |
-| Austin Hooper | TE/ATL | (unlisted) | Out |
-| JuJu Brents | DB/MIA | Questionable | Out |
-| Isaiah Bond | WR/CLE | (unlisted) | Out |
-| TeRah Edwards | DL/CAR | (unlisted) | Out |
-| Kyu Blu Kelly | CB/LAC | (unlisted) | Out |
-| Emery Jones Jr. | OL/BAL | (unlisted) | Out |
-| Asim Richards | OL/NO | (unlisted) | Out |
-| Channing Canada | CB/NE | (unlisted) | Out |
-| C.J. Henderson | CB/ATL | Questionable | Out |
-| Darren Waller | TE/CAR | Doubtful | Out |
-| Taylen Green | QB/CLE | (unlisted) | Out |
-| Kaden Wetjen | WR/PIT | (unlisted) | Out |
-| Dean Lowry | DE/PIT | (unlisted) | Out |
-| Jack Strand | QB/ATL | (unlisted) | Out |
-| Jack Heflin | DT/NYJ | (unlisted) | Out |
-| Keyon Martin | CB/BAL | Questionable | Out |
-| Wydett Williams Jr. | DB/ARI | Questionable | Out |
-| Christian Gonzalez | DB/NE | Questionable | (cleared) |
-| Tommy DeVito | QB/NE | Questionable | (cleared) |
-| Jalen Coker | WR/CAR | Questionable | (cleared) |
-| Kimani Vidal | RB/LAC | Questionable | (cleared) |
-| Keondre Jackson | DB/BAL | Questionable | (cleared) |
-| David Bailey | LB/NYJ | Questionable | (cleared) |
-| Trey Moore | LB/MIA | Questionable | (cleared) |
-| Shawn Williams | DB/FA | Questionable | (cleared) |
-| David Njoku | TE/LAC | Questionable | (cleared) |
-| Marlon Humphrey | CB/BAL | Questionable | (cleared) |
-| Alex Anzalone | LB/TB | Questionable | (cleared) |
-| Tytus Howard | OL/CLE | Questionable | (cleared) |
-| Justin Skule | OT/TB | Questionable | (cleared) |
-| Andrew Wingard | DB/ARI | Questionable | (cleared) |
-| Rhamondre Stevenson | RB/NE | Questionable | (cleared) |
-| Jeremy Ruckert | TE/NYJ | Questionable | (cleared) |
-| Kyle Hamilton | DB/BAL | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
