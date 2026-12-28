@@ -3321,7 +3321,7 @@
     "name": "Maliek Collins",
     "pos": "DT",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "CLE"
   },
   "3256": {
@@ -4015,13 +4015,6 @@
     "pos": "C",
     "since": "",
     "status": "Questionable",
-    "team": "FA"
-  },
-  "5652": {
-    "name": "Ian Park",
-    "pos": "G",
-    "since": "",
-    "status": "Out",
     "team": "FA"
   },
   "5694": {
@@ -5428,7 +5421,7 @@
     "name": "Jordan Meredith",
     "pos": "OL",
     "since": "",
-    "status": "Questionable",
+    "status": "IR",
     "team": "NYJ"
   },
   "7880": {
@@ -5563,6 +5556,13 @@
     "since": "",
     "status": "NA",
     "team": "FA"
+  },
+  "8161": {
+    "name": "Malik Willis",
+    "pos": "QB",
+    "since": "",
+    "status": "Questionable",
+    "team": "MIA"
   },
   "8176": {
     "name": "Danny Gray",
@@ -5890,7 +5890,7 @@
     "name": "Tyler Linderbaum",
     "pos": "OL",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "LV"
   },
   "8451": {
