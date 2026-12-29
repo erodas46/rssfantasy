@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-29 18:19 UTC_ · 1805 items total · 1788/1805 matched to a player
+_Last updated: 2026-12-29 22:29 UTC_ · 1810 items total · 1793/1810 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-29 18:19 UTC_ · 1805 items total · 1788/1805 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | J.J. McCarthy | QB/MIN | INJURY | — | Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) | Rotowire |
+| 2026-12-29 | Jaxson Dart | QB/NYG | INJURY | — | Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is "on schedule" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaxson-dart-18574)) | Rotowire |
+| 2026-12-29 | Jameis Winston | QB/NYG | INJURY | — | Giants head coach John Harbaugh confirmed that Winston will start Sunday's game against the Cowboys after J.J. McCarthy sustained a right thumb fracture in Monday's 17-10 loss to the Lions. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
+| 2026-12-29 | Kyle Monangai | RB/CHI | INJURY | — | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-monangai-18520)) | Rotowire |
+| 2026-12-29 | Samaje Perine | RB/CIN | INJURY | — | Perine (knee) was listed as a limited participant in Tuesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) | Rotowire |
 | 2026-12-29 | J.J. McCarthy | QB/MIN | INJURY | 🔥 Schefter | McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) | Rotowire |
 | 2026-12-29 | Jameis Winston | QB/NYG | INJURY | — | Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
 | 2026-12-28 | Malik Nabers | WR/NYG | NEWS | — | Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
@@ -130,6 +135,11 @@ _Last updated: 2026-12-29 18:19 UTC_ · 1805 items total · 1788/1805 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | J.J. McCarthy | QB/MIN | INJURY | — | Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) | Rotowire |
+| 2026-12-29 | Jaxson Dart | QB/NYG | INJURY | — | Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is "on schedule" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaxson-dart-18574)) | Rotowire |
+| 2026-12-29 | Jameis Winston | QB/NYG | INJURY | — | Giants head coach John Harbaugh confirmed that Winston will start Sunday's game against the Cowboys after J.J. McCarthy sustained a right thumb fracture in Monday's 17-10 loss to the Lions. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
+| 2026-12-29 | Kyle Monangai | RB/CHI | INJURY | — | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-monangai-18520)) | Rotowire |
+| 2026-12-29 | Samaje Perine | RB/CIN | INJURY | — | Perine (knee) was listed as a limited participant in Tuesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) | Rotowire |
 | 2026-12-29 | J.J. McCarthy | QB/MIN | INJURY | 🔥 Schefter | McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) | Rotowire |
 | 2026-12-29 | Jameis Winston | QB/NYG | INJURY | — | Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
 | 2026-12-28 | Malik Nabers | WR/NYG | NEWS | — | Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
@@ -1946,41 +1956,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Audric Estime | RB/NO | 241383 |
-| Cade Klubnik | QB/NYJ | 206721 |
-| Spencer Rattler | QB/NO | 189672 |
-| Savion Williams | WR/GB | 172039 |
-| Cleveland Browns | DEF/CLE | 166474 |
-| Las Vegas Raiders | DEF/LV | 133572 |
-| Drew Allar | QB/PIT | 110664 |
-| Konata Mumpfield | WR/LAR | 105039 |
-| Justice Hill | RB/BAL | 99909 |
-| Sione Vaki | RB/DET | 75565 |
-| San Francisco 49ers | DEF/SF | 66495 |
-| Fernando Mendoza | QB/LV | 65776 |
-| Buffalo Bills | DEF/BUF | 65363 |
-| Caleb Douglas | WR/MIA | 53192 |
-| Antonio Williams | WR/WAS | 48563 |
+| Audric Estime | RB/NO | 307212 |
+| Spencer Rattler | QB/NO | 246768 |
+| Savion Williams | WR/GB | 229992 |
+| Cade Klubnik | QB/NYJ | 228861 |
+| Cleveland Browns | DEF/CLE | 226051 |
+| Las Vegas Raiders | DEF/LV | 165420 |
+| Konata Mumpfield | WR/LAR | 159327 |
+| Drew Allar | QB/PIT | 129996 |
+| Justice Hill | RB/BAL | 112626 |
+| Sione Vaki | RB/DET | 108759 |
+| Fernando Mendoza | QB/LV | 84312 |
+| San Francisco 49ers | DEF/SF | 82224 |
+| Buffalo Bills | DEF/BUF | 81428 |
+| Ryan Flournoy | WR/DAL | 65792 |
+| Antonio Williams | WR/WAS | 61121 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Isaac TeSlaa | WR/DET | 215752 |
-| New Orleans Saints | DEF/NO | 157325 |
-| Houston Texans | DEF/HOU | 148225 |
-| Tampa Bay Buccaneers | DEF/TB | 135010 |
-| Brian Robinson Jr. | RB/ATL | 107946 |
-| Detroit Lions | DEF/DET | 106308 |
-| Gunnar Helm | TE/TEN | 101759 |
-| Tommy Tremble | TE/CAR | 90884 |
-| Josh Williams | RB/TB | 86031 |
-| Raheim Sanders | RB/CLE | 84896 |
-| Kyle Monangai | RB/CHI | 78204 |
-| Elic Ayomanor | WR/TEN | 77984 |
-| Emmett Johnson | RB/KC | 52740 |
-| Will Howard | QB/PIT | 51315 |
-| Tank Bigsby | RB/PHI | 49700 |
+| Isaac TeSlaa | WR/DET | 237688 |
+| New Orleans Saints | DEF/NO | 200820 |
+| Houston Texans | DEF/HOU | 186660 |
+| Tampa Bay Buccaneers | DEF/TB | 171920 |
+| Detroit Lions | DEF/DET | 136557 |
+| Brian Robinson Jr. | RB/ATL | 132414 |
+| Gunnar Helm | TE/TEN | 125230 |
+| Tommy Tremble | TE/CAR | 111576 |
+| Raheim Sanders | RB/CLE | 106400 |
+| Josh Williams | RB/TB | 103950 |
+| Elic Ayomanor | WR/TEN | 99144 |
+| Kyle Monangai | RB/CHI | 96960 |
+| Emmett Johnson | RB/KC | 68481 |
+| Tank Bigsby | RB/PHI | 67522 |
+| Will Howard | QB/PIT | 60215 |
 
 
 ---
@@ -1991,12 +2001,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| Deatrich Wise Jr. | DE/WAS | Out | IR |
-| Xavier Worthy | WR/KC | (unlisted) | Questionable |
-| Jeremiah Trotter Jr. | LB/PHI | Questionable | Out |
-| Carlos Washington Jr. | RB/MIA | Out | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -2120,7 +2125,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Jordan van den Berg | DL/CHI | Out | — | — |
 | Josh Blackwell | CB/CHI | IR | — | — |
 | Kentavius Street | DT/CHI | IR | — | — |
-| Kyle Monangai | RB/CHI | Out | — | Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-monangai-18520)) |
+| Kyle Monangai | RB/CHI | Out | — | Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) "will miss some time" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kyle-monangai-18520)) |
 | Kyler Gordon | DB/CHI | Out | — | — |
 | Nephi Sewell | LB/CHI | IR | — | — |
 | Nikola Kalinic | TE/CHI | IR | — | — |
@@ -2140,7 +2145,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Joe Giles-Harris | LB/CIN | Questionable | — | — |
 | Kyle Dugger | DB/CIN | IR | — | — |
 | Landon Robinson | NT/CIN | Out | — | — |
-| Samaje Perine | RB/CIN | Questionable | — | Perine was limited at Monday's walkthrough due to a knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) |
+| Samaje Perine | RB/CIN | Questionable | — | Perine (knee) was listed as a limited participant in Tuesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) |
 | Shemar Stewart | DL/CIN | Out | — | — |
 | Swayze Bozeman | LB/CIN | Out | — | — |
 | Tanner Hudson | TE/CIN | IR | — | — |
@@ -2748,9 +2753,9 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Greg Newsome II | CB/NYG | IR | — | — |
 | Gunner Olszewski | WR/NYG | IR | — | — |
 | J.C. Davis | OT/NYG | Out | — | — |
-| J.J. McCarthy | QB/NYG | Questionable | — | McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) |
+| J.J. McCarthy | QB/NYG | Questionable | — | Head coach John Harbaugh confirmed that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in "a couple weeks," Ryan Dunleavy of the New York Post reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) |
 | Jarrick Bernard-Converse | CB/NYG | IR | — | — |
-| Jaxson Dart | QB/NYG | IR | — | Giants coach John Harbaugh said Friday that it would "be a stretch" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaxson-dart-18574)) |
+| Jaxson Dart | QB/NYG | IR | — | Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is "on schedule" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaxson-dart-18574)) |
 | Jon Runyan Jr. | G/NYG | Out | — | — |
 | LaJohntay Wester | WR/NYG | Out | — | — |
 | Paulson Adebo | CB/NYG | Out | — | — |
