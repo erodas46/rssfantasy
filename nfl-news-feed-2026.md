@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-29 00:48 UTC_ · 1798 items total · 1781/1798 matched to a player
+_Last updated: 2026-12-29 06:21 UTC_ · 1803 items total · 1786/1803 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-29 00:48 UTC_ · 1798 items total · 1781/1798 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | Malik Nabers | WR/NYG | NEWS | — | Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
+| 2026-12-28 | Jameis Winston | QB/NYG | NEWS | — | Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
+| 2026-12-28 | Cam Skattebo | RB/NYG | NEWS | — | Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/cam-skattebo-18514)) | Rotowire |
+| 2026-12-28 | Tyrone Tracy | RB/NYG | NEWS | — | Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyrone-tracy-17967)) | Rotowire |
+| 2026-12-28 | Sam LaPorta | TE/DET | NEWS | — | LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/sam-laporta-17033)) | Rotowire |
 | 2026-12-28 | Geno Smith | QB/NYJ | INJURY | — | Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/geno-smith-8743)) | Rotowire |
 | 2026-12-28 | Chase Brown | RB/CIN | NEWS | — | Brown (ankle) was estimated as a full participant on Monday's practice report, Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
 | 2026-12-28 | Samaje Perine | RB/CIN | INJURY | — | Perine was limited at Monday's walkthrough due to a knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) | Rotowire |
@@ -123,6 +128,11 @@ _Last updated: 2026-12-29 00:48 UTC_ · 1798 items total · 1781/1798 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-28 | Malik Nabers | WR/NYG | NEWS | — | Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
+| 2026-12-28 | Jameis Winston | QB/NYG | NEWS | — | Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
+| 2026-12-28 | Cam Skattebo | RB/NYG | NEWS | — | Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/cam-skattebo-18514)) | Rotowire |
+| 2026-12-28 | Tyrone Tracy | RB/NYG | NEWS | — | Tracy rushed 10 times for 34 yards and brought in two of three targets for 14 yards in the Giants' 17-10 loss to the Lions on Monday night. He also committed a fumble that remained with New York. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyrone-tracy-17967)) | Rotowire |
+| 2026-12-28 | Sam LaPorta | TE/DET | NEWS | — | LaPorta brought in three of four targets for 25 yards in the Lions' 17-10 win over the Giants on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/sam-laporta-17033)) | Rotowire |
 | 2026-12-28 | Geno Smith | QB/NYJ | INJURY | — | Smith suffered a low-grade MCL sprain in Week 16, and his status for Sunday's game against the Vikings will be determined later this week, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/geno-smith-8743)) | Rotowire |
 | 2026-12-28 | Chase Brown | RB/CIN | NEWS | — | Brown (ankle) was estimated as a full participant on Monday's practice report, Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) | Rotowire |
 | 2026-12-28 | Samaje Perine | RB/CIN | INJURY | — | Perine was limited at Monday's walkthrough due to a knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) | Rotowire |
@@ -1932,41 +1942,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Isaac TeSlaa | WR/DET | 136464 |
-| Cade Klubnik | QB/NYJ | 134370 |
-| Audric Estime | RB/NO | 58716 |
-| Drew Allar | QB/PIT | 54738 |
-| Spencer Rattler | QB/NO | 52864 |
-| Justice Hill | RB/BAL | 51012 |
-| Savion Williams | WR/GB | 49301 |
-| Malachi Fields | WR/NYG | 40435 |
-| Cleveland Browns | DEF/CLE | 31682 |
-| Samaje Perine | RB/CIN | 29600 |
-| Las Vegas Raiders | DEF/LV | 26646 |
-| Caleb Douglas | WR/MIA | 26288 |
-| Sione Vaki | RB/DET | 19999 |
-| Tay Martin | WR/DET | 18368 |
-| Jacory Croskey-Merritt | RB/WAS | 15543 |
+| Cade Klubnik | QB/NYJ | 147447 |
+| Audric Estime | RB/NO | 98286 |
+| Spencer Rattler | QB/NO | 85968 |
+| Isaac TeSlaa | WR/DET | 72408 |
+| Savion Williams | WR/GB | 72289 |
+| Justice Hill | RB/BAL | 63126 |
+| Drew Allar | QB/PIT | 59517 |
+| Cleveland Browns | DEF/CLE | 54908 |
+| Las Vegas Raiders | DEF/LV | 49770 |
+| Caleb Douglas | WR/MIA | 35248 |
+| Samaje Perine | RB/CIN | 33036 |
+| Malachi Fields | WR/NYG | 29345 |
+| Sione Vaki | RB/DET | 27342 |
+| Fernando Mendoza | QB/LV | 25544 |
+| San Francisco 49ers | DEF/SF | 23772 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Isaac TeSlaa | WR/DET | 100648 |
-| Brian Robinson Jr. | RB/ATL | 42720 |
-| Raheim Sanders | RB/CLE | 42192 |
-| Josh Williams | RB/TB | 41121 |
-| Gunnar Helm | TE/TEN | 40369 |
-| Tommy Tremble | TE/CAR | 32860 |
-| Houston Texans | DEF/HOU | 30110 |
-| New Orleans Saints | DEF/NO | 28655 |
-| Tampa Bay Buccaneers | DEF/TB | 27490 |
-| Will Howard | QB/PIT | 27160 |
-| Kyle Monangai | RB/CHI | 25548 |
-| Emmett Johnson | RB/KC | 21789 |
-| Elic Ayomanor | WR/TEN | 21768 |
-| Detroit Lions | DEF/DET | 15732 |
-| Kaelon Black | RB/SF | 14679 |
+| Isaac TeSlaa | WR/DET | 154976 |
+| New Orleans Saints | DEF/NO | 54010 |
+| Houston Texans | DEF/HOU | 52900 |
+| Brian Robinson Jr. | RB/ATL | 52638 |
+| Gunnar Helm | TE/TEN | 49924 |
+| Raheim Sanders | RB/CLE | 49344 |
+| Tampa Bay Buccaneers | DEF/TB | 49185 |
+| Josh Williams | RB/TB | 47349 |
+| Tommy Tremble | TE/CAR | 41952 |
+| Detroit Lions | DEF/DET | 36711 |
+| Kyle Monangai | RB/CHI | 34992 |
+| Elic Ayomanor | WR/TEN | 32428 |
+| Will Howard | QB/PIT | 27500 |
+| Emmett Johnson | RB/KC | 26928 |
+| Kaelon Black | RB/SF | 18298 |
 
 
 ---
@@ -1977,7 +1987,40 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-_None since last run._
+| Player | Pos/Team | From | To |
+|---|---|---|---|
+| Mykel Williams | DL/SF | (unlisted) | Questionable |
+| Tyrus Wheat | DE/DET | (unlisted) | Out |
+| Brian Branch | DB/DET | (unlisted) | Out |
+| Isaac TeSlaa | WR/DET | (unlisted) | Out |
+| Dominic Zvada | K/NYG | (unlisted) | Out |
+| Ennis Rakestraw Jr. | DB/DET | (unlisted) | Out |
+| Isiah Pacheco | RB/DET | Questionable | Out |
+| Devin Cochran | OL/DET | Questionable | Out |
+| Jon Gaines II | OL/ARI | Questionable | Out |
+| Romello Height | LB/SF | (unlisted) | Out |
+| Payton Turner | DE/DET | IR | Questionable |
+| J.J. McCarthy | QB/NYG | (unlisted) | Questionable |
+| Thomas Fidone II | TE/NYG | (unlisted) | Out |
+| Josiah Trotter | LB/TB | Questionable | Out |
+| Chris Hubbard | T/DET | (unlisted) | Questionable |
+| Jahmyr Gibbs | RB/DET | (unlisted) | Questionable |
+| Marlon Humphrey | CB/BAL | (unlisted) | Questionable |
+| David Quessenberry | OL/LAR | (unlisted) | Questionable |
+| Keondre Jackson | DB/BAL | (unlisted) | Questionable |
+| Samaje Perine | RB/CIN | (unlisted) | Questionable |
+| John Jenkins | DT/BAL | Out | IR |
+| Chidobe Awuzie | CB/BAL | (unlisted) | Questionable |
+| J.C. Davis | OT/NYG | (unlisted) | Out |
+| Ji'Ayir Brown | DB/SF | (unlisted) | Questionable |
+| Malik Willis | QB/MIA | Questionable | Out |
+| Joe Giles-Harris | LB/CIN | (unlisted) | Questionable |
+| Keith Abney II | DB/DET | (unlisted) | Out |
+| Dalton Risner | G/CIN | (unlisted) | Questionable |
+| Colby Parkinson | TE/LAR | (unlisted) | Questionable |
+| Trevor Nowaske | LB/DET | Questionable | (cleared) |
+| Christian Izien | DB/DET | Questionable | (cleared) |
+| Amon-Ra St. Brown | WR/DET | Questionable | (cleared) |
 
 **Full current report**
 
@@ -1993,7 +2036,7 @@ _None since last run._
 | Jayden Williams | OL/ARI | IR | — | — |
 | Joey Aguilar | QB/ARI | Out | — | — |
 | Joey Blount | DB/ARI | IR | — | — |
-| Jon Gaines II | OL/ARI | Questionable | — | — |
+| Jon Gaines II | OL/ARI | Out | — | — |
 | Jordan Burch | DL/ARI | IR | — | — |
 | Josh Sweat | DE/ARI | Questionable | — | — |
 | Kaleb Proctor | DT/ARI | IR | — | — |
@@ -2032,6 +2075,7 @@ _None since last run._
 | Adam Randall | RB/BAL | Out | — | — |
 | Aeneas Peebles | DT/BAL | Out | — | — |
 | Bilhal Kone | CB/BAL | IR | — | — |
+| Chidobe Awuzie | CB/BAL | Questionable | — | — |
 | Danny Pinter | G/BAL | IR | — | — |
 | Devontez Walker | WR/BAL | IR | — | — |
 | Durham Smythe | TE/BAL | IR | — | — |
@@ -2039,12 +2083,14 @@ _None since last run._
 | Ethan Pocic | OL/BAL | IR | — | — |
 | Jahquez Robinson | DB/BAL | IR | — | — |
 | Jaylinn Hawkins | SS/BAL | Out | — | — |
-| John Jenkins | DT/BAL | Out | — | — |
+| John Jenkins | DT/BAL | IR | — | — |
 | Jovaughn Gwyn | OL/BAL | IR | — | — |
 | Kaimon Rucker | LB/BAL | Questionable | — | — |
+| Keondre Jackson | DB/BAL | Questionable | — | — |
 | Keyon Martin | CB/BAL | Out | — | — |
 | Kyle Hamilton | DB/BAL | Questionable | — | — |
 | Lamar Jackson | QB/BAL | IR | — | Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/lamar-jackson-12561)) |
+| Marlon Humphrey | CB/BAL | Questionable | — | — |
 | Mike Green | DL/BAL | IR | — | — |
 | Nate Wiggins | CB/BAL | Out | — | — |
 | Rashod Bateman | WR/BAL | NA | — | The NFL placed Bateman on the Commissioner Exempt List on Tuesday, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rashod-bateman-15210)) |
@@ -2111,11 +2157,14 @@ _None since last run._
 | Cedric Johnson | DE/CIN | Out | — | — |
 | Chase Brown | RB/CIN | Out | — | Brown (ankle) was estimated as a full participant on Monday's practice report, Charlie Goldsmith of Fox 19 Now Cincinnati reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/chase-brown-16934)) |
 | Colbie Young | WR/CIN | Out | — | — |
+| Dalton Risner | G/CIN | Questionable | — | — |
 | Dax Hill | DB/CIN | Questionable | — | — |
 | Erick All Jr. | TE/CIN | IR | — | — |
 | Ja'Sir Taylor | DB/CIN | IR | — | — |
+| Joe Giles-Harris | LB/CIN | Questionable | — | — |
 | Kyle Dugger | DB/CIN | IR | — | — |
 | Landon Robinson | NT/CIN | Out | — | — |
+| Samaje Perine | RB/CIN | Questionable | — | Perine was limited at Monday's walkthrough due to a knee injury. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/samaje-perine-11698)) |
 | Shemar Stewart | DL/CIN | Out | — | — |
 | Swayze Bozeman | LB/CIN | Out | — | — |
 | Tanner Hudson | TE/CIN | IR | — | — |
@@ -2174,29 +2223,33 @@ _None since last run._
 | Taylor Rapp | DB/DEN | Out | — | — |
 | Tyler Onyedim | DT/DEN | Out | — | — |
 | Aidan Hutchinson | DL/DET | IR | — | Tests have confirmed that Hutchinson suffered a torn ACL in his right knee during Sunday's win against the Patriots in Munich, but there's no other significant damage in the knee, Tom Pelissero of Netflix reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/aidan-hutchinson-15832)) |
-| Amon-Ra St. Brown | WR/DET | Questionable | — | St. Brown (ribs) remains a game-time decision for Monday night's game against the Giants, Lisa Salters of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/amon-ra-st-brown-15332)) |
 | Anthony Lucas | DL/DET | Out | — | — |
 | Avonte Maddox | CB/DET | IR | — | — |
 | Ben Bartch | OL/DET | IR | — | — |
 | Blake Miller | OT/DET | Out | — | — |
+| Brian Branch | DB/DET | Out | — | — |
 | Cade Mays | OL/DET | IR | — | — |
-| Christian Izien | DB/DET | Questionable | — | — |
+| Chris Hubbard | T/DET | Questionable | — | — |
 | Damone Clark | LB/DET | IR | — | — |
-| Devin Cochran | OL/DET | Questionable | — | — |
+| Devin Cochran | OL/DET | Out | — | — |
+| Ennis Rakestraw Jr. | DB/DET | Out | — | — |
 | Giovanni Manu | OL/DET | PUP | — | — |
-| Isiah Pacheco | RB/DET | Questionable | — | Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL. ([link](https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir)) |
+| Isaac TeSlaa | WR/DET | Out | — | — |
+| Isiah Pacheco | RB/DET | Out | — | Lions activate Isiah Pacheco and place OT Penei Sewell on injured reserve because of a sprained MCL. ([link](https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir)) |
 | Jack Campbell | LB/DET | IR | — | — |
+| Jahmyr Gibbs | RB/DET | Questionable | — | Gibbs (ankle) rushed 26 times for 133 yards and two touchdowns in Sunday's 27-24 win over the Vikings. He added three catches for 19 yards on four targets. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) |
 | Jimmy Rolder | LB/DET | IR | — | — |
 | Joe Bachie | LB/DET | IR | — | — |
+| Keith Abney II | DB/DET | Out | — | — |
 | Kendrick Law | WR/DET | IR | — | — |
 | Malcolm Rodriguez | LB/DET | IR | — | — |
-| Payton Turner | DE/DET | IR | — | — |
+| Payton Turner | DE/DET | Questionable | — | — |
 | Penei Sewell | T/DET | IR | — | — |
 | Skyler Gill-Howard | DT/DET | IR | — | — |
 | Thomas Harper | DB/DET | IR | — | — |
 | Tom Kennedy | WR/DET | IR | — | — |
-| Trevor Nowaske | LB/DET | Questionable | — | — |
 | Tyler Lacy | DE/DET | Questionable | — | — |
+| Tyrus Wheat | DE/DET | Out | — | — |
 | A.J. Hines | RB/FA | NA | — | — |
 | Aaron Anderson | WR/FA | Questionable | — | — |
 | Adam Thielen | WR/FA | NA | — | — |
@@ -2587,8 +2640,10 @@ _None since last run._
 | Bill Murray | DT/LAR | IR | — | — |
 | Blake Grupe | K/LAR | IR | — | — |
 | Brennan Presley | WR/LAR | Out | — | — |
+| Colby Parkinson | TE/LAR | Questionable | — | — |
 | Dan Villari | TE/LAR | Out | — | — |
 | Davante Adams | WR/LAR | IR | — | When asked how close Adams was to being able to play in Friday's 20-13 loss to the Seahawks, coach Sean McVay noted that the wideout went through individual drills during practice Wednesday, but by the time he got into team periods, he "still felt that grabbing" in his... ([link](https://www.rotowire.com//football/player/davante-adams-9455)) |
+| David Quessenberry | OL/LAR | Questionable | — | — |
 | Davis Allen | TE/LAR | IR | — | — |
 | Dean Connors | RB/LAR | IR | — | — |
 | Desjuan Johnson | DT/LAR | Out | — | — |
@@ -2643,7 +2698,7 @@ _None since last run._
 | JuJu Brents | DB/MIA | Out | — | — |
 | Major Burns | DB/MIA | Questionable | — | — |
 | Malik Washington | WR/MIA | IR | — | Washington sustained a knee injury during Sunday's game against the Jets. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-washington-17863)) |
-| Malik Willis | QB/MIA | Questionable | — | Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) |
+| Malik Willis | QB/MIA | Out | — | Willis (groin) is expected to be activated from injured reserve and start Sunday against the Packers, Ian Rapoport of NFL Network reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-willis-15872)) |
 | Rene Konga | DL/MIA | IR | — | — |
 | Rodney McGraw | DL/MIA | IR | — | — |
 | Ronnie Harrison Jr. | DB/MIA | IR | — | — |
@@ -2713,8 +2768,11 @@ _None since last run._
 | Chauncey Golston | DE/NYG | IR | — | — |
 | Darnell Mooney | WR/NYG | Out | — | — |
 | Deonte Banks | DB/NYG | Out | — | — |
+| Dominic Zvada | K/NYG | Out | — | — |
 | Greg Newsome II | CB/NYG | IR | — | — |
 | Gunner Olszewski | WR/NYG | IR | — | — |
+| J.C. Davis | OT/NYG | Out | — | — |
+| J.J. McCarthy | QB/NYG | Questionable | — | McCarthy completed 23 of 36 passes for 293 yards with a touchdown and an interception while adding six rushes for 34 yards in the Giants' 24-21 loss to the Commanders on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) |
 | Jarrick Bernard-Converse | CB/NYG | IR | — | — |
 | Jaxson Dart | QB/NYG | IR | — | Giants coach John Harbaugh said Friday that it would "be a stretch" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaxson-dart-18574)) |
 | Jon Runyan Jr. | G/NYG | Out | — | — |
@@ -2722,6 +2780,7 @@ _None since last run._
 | Paulson Adebo | CB/NYG | Out | — | — |
 | Roy Robertson-Harris | DE/NYG | IR | — | — |
 | Thaddeus Dixon | CB/NYG | IR | — | — |
+| Thomas Fidone II | TE/NYG | Out | — | — |
 | Tremaine Edmunds | LB/NYG | IR | — | — |
 | Anez Cooper | G/NYJ | IR | — | — |
 | Arian Smith | WR/NYJ | IR | — | — |
@@ -2810,14 +2869,17 @@ _None since last run._
 | Gracen Halton | DT/SF | IR | — | — |
 | Isaac Guerendo | RB/SF | PUP | — | — |
 | Jake Tonges | TE/SF | IR | — | — |
+| Ji'Ayir Brown | DB/SF | Questionable | — | — |
 | Khalid Kareem | DE/SF | Out | — | — |
 | Kurtis Rourke | QB/SF | Out | — | — |
 | Malik Mustapha | DB/SF | IR | — | — |
 | Mikail Kamara | DE/SF | IR | — | — |
 | Mike Evans | WR/SF | Out | — | Evans (Achilles) didn't practice Thursday, Matt Maiocco of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/mike-evans-9253)) |
+| Mykel Williams | DL/SF | Questionable | — | — |
 | Nick Martin | LB/SF | IR | — | — |
 | Nick Zakelj | OL/SF | IR | — | — |
 | Ricky Pearsall | WR/SF | IR | — | Pearsall (knee) is one of the few prominent athletes to have surgery on an isolated PCL injury, making it difficult to set expectations for rehab length or a potential return to pre-injury form, Eric Branch of the San Francisco Chronicle reports. Visit RotoWire.com for more... ([link](https://www.rotowire.com//football/player/ricky-pearsall-17761)) |
+| Romello Height | LB/SF | Out | — | — |
 | Sam Okuayinonu | DE/SF | IR | — | — |
 | Antoine Winfield Jr. | DB/TB | Out | — | — |
 | Benjamin Morrison | DB/TB | IR | — | — |
@@ -2826,7 +2888,7 @@ _None since last run._
 | Easton Stick | QB/TB | Out | — | — |
 | Jack Pyburn | DE/TB | Out | — | — |
 | Jacob Parrish | DB/TB | Questionable | — | — |
-| Josiah Trotter | LB/TB | Questionable | — | — |
+| Josiah Trotter | LB/TB | Out | — | — |
 | Kameron Johnson | WR/TB | IR | — | — |
 | Kenny Gainwell | RB/TB | IR | — | Gainwell (hip) was listed as limited on Wednesday's injury report. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/kenny-gainwell-15222)) |
 | Trevor Keegan | OL/TB | Out | — | — |
