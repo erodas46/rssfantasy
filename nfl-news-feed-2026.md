@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-29 06:21 UTC_ · 1803 items total · 1786/1803 matched to a player
+_Last updated: 2026-12-29 18:19 UTC_ · 1805 items total · 1788/1805 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,8 @@ _Last updated: 2026-12-29 06:21 UTC_ · 1803 items total · 1786/1803 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | J.J. McCarthy | QB/MIN | INJURY | 🔥 Schefter | McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) | Rotowire |
+| 2026-12-29 | Jameis Winston | QB/NYG | INJURY | — | Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
 | 2026-12-28 | Malik Nabers | WR/NYG | NEWS | — | Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
 | 2026-12-28 | Jameis Winston | QB/NYG | NEWS | — | Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
 | 2026-12-28 | Cam Skattebo | RB/NYG | NEWS | — | Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/cam-skattebo-18514)) | Rotowire |
@@ -128,6 +130,8 @@ _Last updated: 2026-12-29 06:21 UTC_ · 1803 items total · 1786/1803 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-29 | J.J. McCarthy | QB/MIN | INJURY | 🔥 Schefter | McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) | Rotowire |
+| 2026-12-29 | Jameis Winston | QB/NYG | INJURY | — | Winston will step in as the Giants' starting quarterback Week 17 versus the Cowboys after J.J. McCarthy was diagnosed with a fractured right thumb following his exit in Monday's 17-10 loss to the Lions, Mike Garafolo of NFL Network reports. Visit RotoWire.com for more analysis... ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
 | 2026-12-28 | Malik Nabers | WR/NYG | NEWS | — | Nabers secured three of eight targets for 34 yards and rushed once for two yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/malik-nabers-17704)) | Rotowire |
 | 2026-12-28 | Jameis Winston | QB/NYG | NEWS | — | Winston completed two of three passes for 26 yards during Monday's 17-10 loss at Detroit. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jameis-winston-10037)) | Rotowire |
 | 2026-12-28 | Cam Skattebo | RB/NYG | NEWS | — | Skattebo rushed five times for 16 yards and brought in both targets for seven yards in the Giants' 17-10 loss to the Lions on Monday night. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/cam-skattebo-18514)) | Rotowire |
@@ -1942,41 +1946,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Cade Klubnik | QB/NYJ | 147447 |
-| Audric Estime | RB/NO | 98286 |
-| Spencer Rattler | QB/NO | 85968 |
-| Isaac TeSlaa | WR/DET | 72408 |
-| Savion Williams | WR/GB | 72289 |
-| Justice Hill | RB/BAL | 63126 |
-| Drew Allar | QB/PIT | 59517 |
-| Cleveland Browns | DEF/CLE | 54908 |
-| Las Vegas Raiders | DEF/LV | 49770 |
-| Caleb Douglas | WR/MIA | 35248 |
-| Samaje Perine | RB/CIN | 33036 |
-| Malachi Fields | WR/NYG | 29345 |
-| Sione Vaki | RB/DET | 27342 |
-| Fernando Mendoza | QB/LV | 25544 |
-| San Francisco 49ers | DEF/SF | 23772 |
+| Audric Estime | RB/NO | 241383 |
+| Cade Klubnik | QB/NYJ | 206721 |
+| Spencer Rattler | QB/NO | 189672 |
+| Savion Williams | WR/GB | 172039 |
+| Cleveland Browns | DEF/CLE | 166474 |
+| Las Vegas Raiders | DEF/LV | 133572 |
+| Drew Allar | QB/PIT | 110664 |
+| Konata Mumpfield | WR/LAR | 105039 |
+| Justice Hill | RB/BAL | 99909 |
+| Sione Vaki | RB/DET | 75565 |
+| San Francisco 49ers | DEF/SF | 66495 |
+| Fernando Mendoza | QB/LV | 65776 |
+| Buffalo Bills | DEF/BUF | 65363 |
+| Caleb Douglas | WR/MIA | 53192 |
+| Antonio Williams | WR/WAS | 48563 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Isaac TeSlaa | WR/DET | 154976 |
-| New Orleans Saints | DEF/NO | 54010 |
-| Houston Texans | DEF/HOU | 52900 |
-| Brian Robinson Jr. | RB/ATL | 52638 |
-| Gunnar Helm | TE/TEN | 49924 |
-| Raheim Sanders | RB/CLE | 49344 |
-| Tampa Bay Buccaneers | DEF/TB | 49185 |
-| Josh Williams | RB/TB | 47349 |
-| Tommy Tremble | TE/CAR | 41952 |
-| Detroit Lions | DEF/DET | 36711 |
-| Kyle Monangai | RB/CHI | 34992 |
-| Elic Ayomanor | WR/TEN | 32428 |
-| Will Howard | QB/PIT | 27500 |
-| Emmett Johnson | RB/KC | 26928 |
-| Kaelon Black | RB/SF | 18298 |
+| Isaac TeSlaa | WR/DET | 215752 |
+| New Orleans Saints | DEF/NO | 157325 |
+| Houston Texans | DEF/HOU | 148225 |
+| Tampa Bay Buccaneers | DEF/TB | 135010 |
+| Brian Robinson Jr. | RB/ATL | 107946 |
+| Detroit Lions | DEF/DET | 106308 |
+| Gunnar Helm | TE/TEN | 101759 |
+| Tommy Tremble | TE/CAR | 90884 |
+| Josh Williams | RB/TB | 86031 |
+| Raheim Sanders | RB/CLE | 84896 |
+| Kyle Monangai | RB/CHI | 78204 |
+| Elic Ayomanor | WR/TEN | 77984 |
+| Emmett Johnson | RB/KC | 52740 |
+| Will Howard | QB/PIT | 51315 |
+| Tank Bigsby | RB/PHI | 49700 |
 
 
 ---
@@ -1989,38 +1993,10 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 | Player | Pos/Team | From | To |
 |---|---|---|---|
-| Mykel Williams | DL/SF | (unlisted) | Questionable |
-| Tyrus Wheat | DE/DET | (unlisted) | Out |
-| Brian Branch | DB/DET | (unlisted) | Out |
-| Isaac TeSlaa | WR/DET | (unlisted) | Out |
-| Dominic Zvada | K/NYG | (unlisted) | Out |
-| Ennis Rakestraw Jr. | DB/DET | (unlisted) | Out |
-| Isiah Pacheco | RB/DET | Questionable | Out |
-| Devin Cochran | OL/DET | Questionable | Out |
-| Jon Gaines II | OL/ARI | Questionable | Out |
-| Romello Height | LB/SF | (unlisted) | Out |
-| Payton Turner | DE/DET | IR | Questionable |
-| J.J. McCarthy | QB/NYG | (unlisted) | Questionable |
-| Thomas Fidone II | TE/NYG | (unlisted) | Out |
-| Josiah Trotter | LB/TB | Questionable | Out |
-| Chris Hubbard | T/DET | (unlisted) | Questionable |
-| Jahmyr Gibbs | RB/DET | (unlisted) | Questionable |
-| Marlon Humphrey | CB/BAL | (unlisted) | Questionable |
-| David Quessenberry | OL/LAR | (unlisted) | Questionable |
-| Keondre Jackson | DB/BAL | (unlisted) | Questionable |
-| Samaje Perine | RB/CIN | (unlisted) | Questionable |
-| John Jenkins | DT/BAL | Out | IR |
-| Chidobe Awuzie | CB/BAL | (unlisted) | Questionable |
-| J.C. Davis | OT/NYG | (unlisted) | Out |
-| Ji'Ayir Brown | DB/SF | (unlisted) | Questionable |
-| Malik Willis | QB/MIA | Questionable | Out |
-| Joe Giles-Harris | LB/CIN | (unlisted) | Questionable |
-| Keith Abney II | DB/DET | (unlisted) | Out |
-| Dalton Risner | G/CIN | (unlisted) | Questionable |
-| Colby Parkinson | TE/LAR | (unlisted) | Questionable |
-| Trevor Nowaske | LB/DET | Questionable | (cleared) |
-| Christian Izien | DB/DET | Questionable | (cleared) |
-| Amon-Ra St. Brown | WR/DET | Questionable | (cleared) |
+| Deatrich Wise Jr. | DE/WAS | Out | IR |
+| Xavier Worthy | WR/KC | (unlisted) | Questionable |
+| Jeremiah Trotter Jr. | LB/PHI | Questionable | Out |
+| Carlos Washington Jr. | RB/MIA | Out | (cleared) |
 
 **Full current report**
 
@@ -2243,7 +2219,6 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Keith Abney II | DB/DET | Out | — | — |
 | Kendrick Law | WR/DET | IR | — | — |
 | Malcolm Rodriguez | LB/DET | IR | — | — |
-| Payton Turner | DE/DET | Questionable | — | — |
 | Penei Sewell | T/DET | IR | — | — |
 | Skyler Gill-Howard | DT/DET | IR | — | — |
 | Thomas Harper | DB/DET | IR | — | — |
@@ -2457,6 +2432,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Parris Campbell | WR/FA | NA | — | — |
 | Pat Afriyie | DE/FA | NA | — | — |
 | Patrick Taylor | RB/FA | Questionable | — | — |
+| Payton Turner | DE/FA | Questionable | — | — |
 | Perrion Winfrey | DL/FA | Sus | — | — |
 | Peyton Hillis | RB/FA | NA | — | — |
 | Power Echols | LB/FA | Questionable | — | — |
@@ -2618,6 +2594,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Melvin Smith Jr. | DB/KC | IR | — | — |
 | Omarr Norman-Lott | DT/KC | Out | — | — |
 | Tyquan Thornton | WR/KC | IR | — | — |
+| Xavier Worthy | WR/KC | Questionable | — | Worthy (hamstring) is slated to practice Wednesday, " Pete Sweeney of The Kansas City Star reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/xavier-worthy-17687)) |
 | Alec Ingold | FB/LAC | IR | — | — |
 | Alex Harkey | OT/LAC | Out | — | — |
 | Branson Taylor | OL/LAC | IR | — | — |
@@ -2683,7 +2660,6 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Tyler Linderbaum | OL/LV | Out | — | — |
 | Bradley Pinion | P/MIA | IR | — | — |
 | Brady Cook | QB/MIA | Out | — | — |
-| Carlos Washington Jr. | RB/MIA | Out | — | — |
 | Chris Johnson | DB/MIA | IR | — | — |
 | Chukwuebuka Godrick | OL/MIA | IR | — | — |
 | Cole Turner | TE/MIA | IR | — | — |
@@ -2772,7 +2748,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Greg Newsome II | CB/NYG | IR | — | — |
 | Gunner Olszewski | WR/NYG | IR | — | — |
 | J.C. Davis | OT/NYG | Out | — | — |
-| J.J. McCarthy | QB/NYG | Questionable | — | McCarthy completed 23 of 36 passes for 293 yards with a touchdown and an interception while adding six rushes for 34 yards in the Giants' 24-21 loss to the Commanders on Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) |
+| J.J. McCarthy | QB/NYG | Questionable | — | McCarthy was diagnosed Monday with a fractured right thumb and is expected to miss the Giants' Week 17 game against the Cowboys and additional time beyond that, Adam Schefter of ESPN reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jj-mccarthy-17689)) |
 | Jarrick Bernard-Converse | CB/NYG | IR | — | — |
 | Jaxson Dart | QB/NYG | IR | — | Giants coach John Harbaugh said Friday that it would "be a stretch" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jaxson-dart-18574)) |
 | Jon Runyan Jr. | G/NYG | Out | — | — |
@@ -2806,7 +2782,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Grant Calcaterra | TE/PHI | Out | — | — |
 | Jalen Hurts | QB/PHI | IR | — | Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed "positive progress in his recovery," including a decrease in his number of blood clots. Visit RotoWire.com for more analysis on this... ([link](https://www.rotowire.com//football/player/jalen-hurts-14416)) |
 | Jalyx Hunt | DL/PHI | IR | — | — |
-| Jeremiah Trotter Jr. | LB/PHI | Questionable | — | — |
+| Jeremiah Trotter Jr. | LB/PHI | Out | — | — |
 | Joe Milton | QB/PHI | IR | — | Head coach Nick Sirianni said Tuesday that Milton remains the Eagles' starting quarterback heading into a Week 15 matchup with the Seahawks, Dave Zangaro of NBC Sports Philadelphia reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/joe-milton-17830)) |
 | Johnny Wilson | WR/PHI | IR | — | — |
 | Jonathan Greenard | DE/PHI | IR | — | The Eagles placed edge rushers Jonathan Greenard and Jalyx Hunt on injured reserve, ending their 2026 seasons. ([link](https://www.espn.com/nfl/story/_/id/50792551/eagles-put-jonathan-greenard-season-ending-ir)) |
@@ -2917,7 +2893,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Brandon Aiyuk | WR/WAS | Out | — | Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter. ([link](https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad)) |
 | Charles Omenihu | DE/WAS | Out | — | — |
 | Daron Payne | DT/WAS | IR | — | — |
-| Deatrich Wise Jr. | DE/WAS | Out | — | — |
+| Deatrich Wise Jr. | DE/WAS | IR | — | — |
 | Drew Stevens | K/WAS | IR | — | Stevens has claimed the Commanders' kicker job after the team cut Jake Moody on Monday, Nicki Jhabvala of The Washington Post reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drew-stevens-18511)) |
 | Dyami Brown | WR/WAS | IR | — | — |
 | Esa Pole | OT/WAS | Out | — | — |

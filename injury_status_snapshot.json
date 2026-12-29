@@ -426,13 +426,6 @@
     "status": "IR",
     "team": "TEN"
   },
-  "11186": {
-    "name": "Carlos Washington Jr.",
-    "pos": "RB",
-    "since": "",
-    "status": "Out",
-    "team": "MIA"
-  },
   "11202": {
     "name": "Jacob Slade",
     "pos": "DL",
@@ -643,6 +636,13 @@
     "status": "IR",
     "team": "LAR"
   },
+  "11624": {
+    "name": "Xavier Worthy",
+    "pos": "WR",
+    "since": "",
+    "status": "Questionable",
+    "team": "KC"
+  },
   "11626": {
     "name": "Xavier Legette",
     "pos": "WR",
@@ -836,7 +836,7 @@
     "name": "Jeremiah Trotter Jr.",
     "pos": "LB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "PHI"
   },
   "11757": {
@@ -3601,7 +3601,7 @@
     "name": "Deatrich Wise Jr.",
     "pos": "DE",
     "since": "",
-    "status": "Out",
+    "status": "IR",
     "team": "WAS"
   },
   "4198": {
@@ -5324,7 +5324,7 @@
     "pos": "DE",
     "since": "",
     "status": "Questionable",
-    "team": "DET"
+    "team": "FA"
   },
   "7630": {
     "name": "Greg Newsome II",
