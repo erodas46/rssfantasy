@@ -178,7 +178,7 @@
     "name": "Quan Martin",
     "pos": "DB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "WAS"
   },
   "10905": {
@@ -810,6 +810,13 @@
     "since": "",
     "status": "IR",
     "team": "PHI"
+  },
+  "11706": {
+    "name": "DeWayne Carter",
+    "pos": "DT",
+    "since": "",
+    "status": "Questionable",
+    "team": "BUF"
   },
   "11714": {
     "name": "Jonah Elliss",
@@ -1713,13 +1720,6 @@
     "since": "",
     "status": "PUP",
     "team": "BUF"
-  },
-  "12694": {
-    "name": "RJ Mickens",
-    "pos": "DB",
-    "since": "",
-    "status": "Questionable",
-    "team": "LAC"
   },
   "12699": {
     "name": "LaJohntay Wester",
@@ -4493,6 +4493,13 @@
     "status": "Questionable",
     "team": "CLE"
   },
+  "6803": {
+    "name": "Brandon Aiyuk",
+    "pos": "WR",
+    "since": "",
+    "status": "Out",
+    "team": "WAS"
+  },
   "6815": {
     "name": "Zack Baun",
     "pos": "LB",
@@ -5407,7 +5414,7 @@
     "name": "Treylon Burks",
     "pos": "WR",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "WAS"
   },
   "8142": {
@@ -5701,7 +5708,7 @@
     "name": "Percy Butler",
     "pos": "DB",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "WAS"
   },
   "8413": {
