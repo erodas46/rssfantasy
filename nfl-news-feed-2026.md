@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2026-12-31 18:17 UTC_ · 1830 items total · 1813/1830 matched to a player
+_Last updated: 2026-12-31 22:22 UTC_ · 1835 items total · 1818/1835 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2026-12-31 18:17 UTC_ · 1830 items total · 1813/1830 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | DJ Moore | WR/BUF | NEWS | — | Moore (knee) remained listed as a non-participant in practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dj-moore-12477)) | Rotowire |
+| 2026-12-31 | Audric Estime | RB/NO | INJURY | — | Estime (illness) was a non-participant at Thursday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/audric-estime-17788)) | Rotowire |
+| 2026-12-31 | Jahmyr Gibbs | RB/DET | INJURY | — | Gibbs (ankle) didn't practice Thursday due to an ankle injury, Justin Rogers of DetroitFootball.net reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) | Rotowire |
+| 2026-12-31 | Ollie Gordon | RB/MIA | NEWS | — | Gordon (ankle) was a full participant in Thursday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
+| 2026-12-31 | Josh Jacobs | RB/GB | INJURY | — | Jacobs didn't practice Thursday due to a quadriceps injury, Rob Demovsky of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
 | 2026-12-31 | Stefon Diggs | WR/ | NEWS | — | Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/stefon-diggs-10133)) | Rotowire |
 | 2026-12-31 | Bucky Irving | RB/TB | NEWS | — | Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bucky-irving-17784)) | Rotowire |
 | 2026-12-31 | Carnell Tate | WR/TEN | NEWS | — | Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carnell-tate-19268)) | Rotowire |
@@ -121,6 +126,11 @@ _Last updated: 2026-12-31 18:17 UTC_ · 1830 items total · 1813/1830 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2026-12-31 | DJ Moore | WR/BUF | NEWS | — | Moore (knee) remained listed as a non-participant in practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dj-moore-12477)) | Rotowire |
+| 2026-12-31 | Audric Estime | RB/NO | INJURY | — | Estime (illness) was a non-participant at Thursday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/audric-estime-17788)) | Rotowire |
+| 2026-12-31 | Jahmyr Gibbs | RB/DET | INJURY | — | Gibbs (ankle) didn't practice Thursday due to an ankle injury, Justin Rogers of DetroitFootball.net reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) | Rotowire |
+| 2026-12-31 | Ollie Gordon | RB/MIA | NEWS | — | Gordon (ankle) was a full participant in Thursday's practice, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/ollie-gordon-18450)) | Rotowire |
+| 2026-12-31 | Josh Jacobs | RB/GB | INJURY | — | Jacobs didn't practice Thursday due to a quadriceps injury, Rob Demovsky of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/josh-jacobs-13582)) | Rotowire |
 | 2026-12-31 | Stefon Diggs | WR/ | NEWS | — | Diggs (illness) was on the field for the start of practice Thursday, Martenzie Johnson of WashingtonSun.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/stefon-diggs-10133)) | Rotowire |
 | 2026-12-31 | Bucky Irving | RB/TB | NEWS | — | Irving (personal/ankle) was absent from Thursday's practice, Greg Auman of Fox Sports reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bucky-irving-17784)) | Rotowire |
 | 2026-12-31 | Carnell Tate | WR/TEN | NEWS | — | Tate (ankle) plans to work on the side during Thursday's practice, Terry McCormick of TitanInsider.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/carnell-tate-19268)) | Rotowire |
@@ -1962,41 +1972,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Savion Williams | WR/GB | 238609 |
-| Cleveland Browns | DEF/CLE | 213857 |
-| Konata Mumpfield | WR/LAR | 188415 |
-| Justice Hill | RB/BAL | 178812 |
-| Spencer Rattler | QB/NO | 178216 |
-| Las Vegas Raiders | DEF/LV | 138606 |
-| Fernando Mendoza | QB/LV | 89536 |
-| Justin Tucker | K/KC | 79920 |
-| Ryan Flournoy | WR/DAL | 76328 |
-| Audric Estime | RB/NO | 71352 |
-| Drew Allar | QB/PIT | 64323 |
-| Demarcus Robinson | WR/SF | 50940 |
-| San Francisco 49ers | DEF/SF | 50766 |
-| Sione Vaki | RB/DET | 45563 |
-| Jason Myers | K/SEA | 43940 |
+| Savion Williams | WR/GB | 207109 |
+| Cleveland Browns | DEF/CLE | 178941 |
+| Konata Mumpfield | WR/LAR | 160263 |
+| Spencer Rattler | QB/NO | 152624 |
+| Justice Hill | RB/BAL | 150075 |
+| Las Vegas Raiders | DEF/LV | 118506 |
+| Ryan Flournoy | WR/DAL | 76680 |
+| Fernando Mendoza | QB/LV | 74384 |
+| Justin Tucker | K/KC | 70416 |
+| Sione Vaki | RB/DET | 61369 |
+| Demarcus Robinson | WR/SF | 59466 |
+| Drew Allar | QB/PIT | 56439 |
+| Audric Estime | RB/NO | 52578 |
+| San Francisco 49ers | DEF/SF | 41904 |
+| Khalil Shakir | WR/BUF | 41256 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Brian Robinson Jr. | RB/ATL | 156474 |
-| New Orleans Saints | DEF/NO | 148150 |
-| Houston Texans | DEF/HOU | 111390 |
-| Tampa Bay Buccaneers | DEF/TB | 111270 |
-| Detroit Lions | DEF/DET | 101565 |
-| Emanuel Wilson | RB/SEA | 90765 |
-| Raheim Sanders | RB/CLE | 82064 |
-| Gunnar Helm | TE/TEN | 67522 |
-| Josh Williams | RB/TB | 65124 |
-| Elic Ayomanor | WR/TEN | 64928 |
-| Sione Vaki | RB/DET | 64400 |
-| Tommy Tremble | TE/CAR | 63348 |
-| Tank Bigsby | RB/PHI | 63329 |
-| Jake Bates | K/DET | 62888 |
-| Kyle Monangai | RB/CHI | 56640 |
+| Brian Robinson Jr. | RB/ATL | 133908 |
+| New Orleans Saints | DEF/NO | 123020 |
+| Emanuel Wilson | RB/SEA | 99270 |
+| Tampa Bay Buccaneers | DEF/TB | 93720 |
+| Houston Texans | DEF/HOU | 93020 |
+| Detroit Lions | DEF/DET | 87660 |
+| Raheim Sanders | RB/CLE | 72416 |
+| Sione Vaki | RB/DET | 70924 |
+| Tank Bigsby | RB/PHI | 59178 |
+| Josh Williams | RB/TB | 58662 |
+| Gunnar Helm | TE/TEN | 58268 |
+| Elic Ayomanor | WR/TEN | 55304 |
+| Tommy Tremble | TE/CAR | 54880 |
+| Jake Bates | K/DET | 53928 |
+| Kyle Monangai | RB/CHI | 47544 |
 
 
 ---
@@ -2007,14 +2017,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| DeWayne Carter | DT/BUF | (unlisted) | Questionable |
-| Treylon Burks | WR/WAS | Questionable | Out |
-| Quan Martin | DB/WAS | Questionable | Out |
-| Percy Butler | DB/WAS | Questionable | Out |
-| Brandon Aiyuk | WR/WAS | (unlisted) | Out |
-| RJ Mickens | DB/LAC | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -2086,7 +2089,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Tavius Robinson | DE/BAL | IR | — | — |
 | Trey Hendrickson | DE/BAL | IR | — | — |
 | Tyler Huntley | QB/BAL | IR | — | Ravens head coach Jesse Minter said Tuesday that Huntley (toe) could be a candidate for injured reserve, Sam Cohn of The Baltimore Sunreports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tyler-huntley-14563)) |
-| DJ Moore | WR/BUF | Questionable | — | Moore (knee) will be deemed non-participant in Wednesday's walk-through, per Bills head coach Joe Brady, Sal Capaccio of WGR Sports Radio 550 Buffalo reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dj-moore-12477)) |
+| DJ Moore | WR/BUF | Questionable | — | Moore (knee) remained listed as a non-participant in practice Thursday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dj-moore-12477)) |
 | Dalton Kincaid | TE/BUF | Questionable | — | Kincaid (hip) was listed as a limited participant Wednesday's walk-through, David Furones of the South Florida Sun Sentinel reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dalton-kincaid-16697)) |
 | Dawson Knox | TE/BUF | Questionable | — | — |
 | DeWayne Carter | DT/BUF | Questionable | — | — |
@@ -2695,7 +2698,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Tommy DeVito | QB/NE | Questionable | — | DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) |
 | TreVeyon Henderson | RB/NE | IR | — | Patriots RB TreVeyon Henderson was designated to return from IR, which means WR A.J. Brown's potential return will have to wait until the playoffs if the team makes it that far. ([link](https://www.espn.com/nfl/story/_/id/50791927/patriots-designate-henderson-return-brown-playoffs)) |
 | Anfernee Jennings | LB/NO | Questionable | — | — |
-| Audric Estime | RB/NO | Questionable | — | — |
+| Audric Estime | RB/NO | Questionable | — | Estime (illness) was a non-participant at Thursday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/audric-estime-17788)) |
 | Barion Brown | WR/NO | Questionable | — | — |
 | Bryan Bresee | DT/NO | IR | — | — |
 | CJ Donaldson | RB/NO | IR | — | — |
