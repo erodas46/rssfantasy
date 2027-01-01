@@ -1,6 +1,6 @@
 # TeamChile — NFL News Feed (2026 season)
 
-_Last updated: 2027-01-01 18:35 UTC_ · 1845 items total · 1828/1845 matched to a player
+_Last updated: 2027-01-01 22:29 UTC_ · 1850 items total · 1833/1850 matched to a player
 
 > Auto-generated. Sources: Rotowire, ESPN + Sleeper trending API. Items older than 14 days are flagged ⚠️STALE — treat as unconfirmed without a fresher source. Player/Pos/Team is matched by name against players.json (`—` = no confident match, not 'no player involved'). Insider flags when a name on the watchlist (Schefter) is cited as the source within an item.
 
@@ -10,6 +10,11 @@ _Last updated: 2027-01-01 18:35 UTC_ · 1845 items total · 1828/1845 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2027-01-01 | Deebo Samuel | WR/SF | INJURY | — | Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
+| 2027-01-01 | Rhamondre Stevenson | RB/NE | INJURY | — | Stevenson (knee) is listed as questionable for Sunday' nights game against the Broncos, after returning to a limited practice Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rhamondre-stevenson-15372)) | Rotowire |
+| 2027-01-01 | Christian McCaffrey | RB/SF | INJURY | — | McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-mccaffrey-11690)) | Rotowire |
+| 2027-01-01 | Tommy DeVito | QB/NE | INJURY | — | DeVito (chest) is listed as questionable for Sunday's game against the Broncos. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
+| 2027-01-01 | De'Zhaun Stribling | WR/SF | INJURY | — | Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dezhaun-stribling-19330)) | Rotowire |
 | 2027-01-01 | Jahmyr Gibbs | RB/DET | NEWS | — | Lions coach Dan Campbell said Friday that Gibbs (ankle) is good to go for Sunday's game against the Bears,Jeremy Reisman of PrideOfDetroit.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) | Rotowire |
 | 2027-01-01 | Bijan Robinson | RB/ATL | INJURY | — | Robinson (knee) has been cleared to play in Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) | Rotowire |
 | 2027-01-01 | Drake London | WR/ATL | INJURY | — | London (concussion) doesn't have a designation for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-london-15868)) | Rotowire |
@@ -118,6 +123,11 @@ _Last updated: 2027-01-01 18:35 UTC_ · 1845 items total · 1828/1845 matched to
 
 | Date | Player | Pos/Team | Category | Insider | Summary | Source |
 |---|---|---|---|---|---|---|
+| 2027-01-01 | Deebo Samuel | WR/SF | INJURY | — | Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/deebo-samuel-13429)) | Rotowire |
+| 2027-01-01 | Rhamondre Stevenson | RB/NE | INJURY | — | Stevenson (knee) is listed as questionable for Sunday' nights game against the Broncos, after returning to a limited practice Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rhamondre-stevenson-15372)) | Rotowire |
+| 2027-01-01 | Christian McCaffrey | RB/SF | INJURY | — | McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-mccaffrey-11690)) | Rotowire |
+| 2027-01-01 | Tommy DeVito | QB/NE | INJURY | — | DeVito (chest) is listed as questionable for Sunday's game against the Broncos. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) | Rotowire |
+| 2027-01-01 | De'Zhaun Stribling | WR/SF | INJURY | — | Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dezhaun-stribling-19330)) | Rotowire |
 | 2027-01-01 | Jahmyr Gibbs | RB/DET | NEWS | — | Lions coach Dan Campbell said Friday that Gibbs (ankle) is good to go for Sunday's game against the Bears,Jeremy Reisman of PrideOfDetroit.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/jahmyr-gibbs-16808)) | Rotowire |
 | 2027-01-01 | Bijan Robinson | RB/ATL | INJURY | — | Robinson (knee) has been cleared to play in Sunday's game against the Saints. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/bijan-robinson-16739)) | Rotowire |
 | 2027-01-01 | Drake London | WR/ATL | INJURY | — | London (concussion) doesn't have a designation for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/drake-london-15868)) | Rotowire |
@@ -1974,41 +1984,41 @@ _Real add/drop momentum from Sleeper's own trending API — actual manager behav
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Kaelon Black | RB/SF | 1456917 |
-| Sione Vaki | RB/DET | 172585 |
-| Isiah Pacheco | RB/DET | 162288 |
-| Savion Williams | WR/GB | 159509 |
-| Cleveland Browns | DEF/CLE | 133434 |
-| Spencer Rattler | QB/NO | 111152 |
-| Ryan Flournoy | WR/DAL | 107408 |
-| Justice Hill | RB/BAL | 98046 |
-| Konata Mumpfield | WR/LAR | 91305 |
-| Demarcus Robinson | WR/SF | 73692 |
-| Las Vegas Raiders | DEF/LV | 71034 |
-| Justin Tucker | K/KC | 58914 |
-| Fernando Mendoza | QB/LV | 57144 |
-| Drew Allar | QB/PIT | 43389 |
-| Khalil Shakir | WR/BUF | 42417 |
+| Kaelon Black | RB/SF | 1537662 |
+| Ryan Flournoy | WR/DAL | 172152 |
+| Isiah Pacheco | RB/DET | 168392 |
+| Sione Vaki | RB/DET | 162778 |
+| Savion Williams | WR/GB | 157262 |
+| Cleveland Browns | DEF/CLE | 113631 |
+| Demarcus Robinson | WR/SF | 99594 |
+| Spencer Rattler | QB/NO | 97648 |
+| Konata Mumpfield | WR/LAR | 94932 |
+| Justice Hill | RB/BAL | 71955 |
+| Keon Coleman | WR/BUF | 59274 |
+| Las Vegas Raiders | DEF/LV | 55110 |
+| Khalil Shakir | WR/BUF | 54054 |
+| Fernando Mendoza | QB/LV | 52992 |
+| Justin Tucker | K/KC | 52698 |
 
 **Top drops**
 
 | Player | Pos/Team | # leagues (24h) |
 |---|---|---|
-| Brian Robinson Jr. | RB/ATL | 166206 |
-| Emanuel Wilson | RB/SEA | 158121 |
-| New Orleans Saints | DEF/NO | 101190 |
-| Tank Bigsby | RB/PHI | 84483 |
-| Tampa Bay Buccaneers | DEF/TB | 83280 |
-| Houston Texans | DEF/HOU | 80550 |
-| Emmett Johnson | RB/KC | 79578 |
-| Raheim Sanders | RB/CLE | 78392 |
-| Detroit Lions | DEF/DET | 70218 |
-| Samaje Perine | RB/CIN | 70028 |
-| Kyle Monangai | RB/CHI | 62682 |
-| Elic Ayomanor | WR/TEN | 60172 |
-| Josh Williams | RB/TB | 59814 |
-| Tommy Tremble | TE/CAR | 56292 |
-| Justice Hill | RB/BAL | 56277 |
+| Brian Robinson Jr. | RB/ATL | 162204 |
+| Emanuel Wilson | RB/SEA | 153765 |
+| New Orleans Saints | DEF/NO | 90440 |
+| Tank Bigsby | RB/PHI | 81557 |
+| Emmett Johnson | RB/KC | 78588 |
+| Raheim Sanders | RB/CLE | 75432 |
+| Tampa Bay Buccaneers | DEF/TB | 74570 |
+| Houston Texans | DEF/HOU | 71625 |
+| Samaje Perine | RB/CIN | 69676 |
+| Sione Vaki | RB/DET | 65534 |
+| Kyle Monangai | RB/CHI | 62232 |
+| Detroit Lions | DEF/DET | 61488 |
+| Josh Williams | RB/TB | 57249 |
+| Justice Hill | RB/BAL | 56484 |
+| Elic Ayomanor | WR/TEN | 55120 |
 
 
 ---
@@ -2019,19 +2029,7 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 
 **Status changes since last run**
 
-| Player | Pos/Team | From | To |
-|---|---|---|---|
-| CeeDee Lamb | WR/DAL | Questionable | Doubtful |
-| Harrison Butker | K/KC | (unlisted) | Out |
-| Adam Butler | DT/LV | (unlisted) | Questionable |
-| Michael Taaffe | DB/MIA | Questionable | Doubtful |
-| Carnell Tate | WR/TEN | Questionable | Out |
-| Jarrett Kingston | OL/MIA | Questionable | Out |
-| Bryson Eason | DL/KC | (unlisted) | Out |
-| Sam Roush | TE/CHI | Questionable | Out |
-| Tanor Bortolini | OL/IND | Questionable | (cleared) |
-| Kyle Pitts Sr. | TE/ATL | Questionable | (cleared) |
-| Drake London | WR/ATL | Questionable | (cleared) |
+_None since last run._
 
 **Full current report**
 
@@ -2713,9 +2711,9 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Namdi Obiazor | LB/NE | Questionable | — | — |
 | Quintayvious Hutchins | DE/NE | IR | — | — |
 | Reggie Gilliam | RB/NE | IR | — | — |
-| Rhamondre Stevenson | RB/NE | Questionable | — | Stevenson (knee) was officially listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rhamondre-stevenson-15372)) |
+| Rhamondre Stevenson | RB/NE | Questionable | — | Stevenson (knee) is listed as questionable for Sunday' nights game against the Broncos, after returning to a limited practice Friday. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/rhamondre-stevenson-15372)) |
 | Tanner Conner | TE/NE | Out | — | — |
-| Tommy DeVito | QB/NE | Questionable | — | DeVito (chest/ribs) was listed as a limited participant in Wednesday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) |
+| Tommy DeVito | QB/NE | Questionable | — | DeVito (chest) is listed as questionable for Sunday's game against the Broncos. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/tommy-devito-16797)) |
 | TreVeyon Henderson | RB/NE | IR | — | Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/treveyon-henderson-18517)) |
 | Audric Estime | RB/NO | Questionable | — | Estime (illness) was a non-participant at Thursday's practice. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/audric-estime-17788)) |
 | Barion Brown | WR/NO | Questionable | — | — |
@@ -2828,10 +2826,10 @@ _'Latest news' pulls the most recent matching item from the tables above (not a 
 | Andrew Farmer II | LB/SF | IR | — | — |
 | C.J. West | DT/SF | IR | — | — |
 | Christian Kirk | WR/SF | IR | — | The 49ers activated Kirk (calf) from injured reserve and removed his questionable designation for Sunday's game in Atlanta. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-kirk-12508)) |
-| Christian McCaffrey | RB/SF | Doubtful | — | McCaffrey (hamstring) doesn't have a designation for Sunday's game versus the Raiders, Nick Wagoner of ESPN.com reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-mccaffrey-11690)) |
+| Christian McCaffrey | RB/SF | Doubtful | — | McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/christian-mccaffrey-11690)) |
 | Colton McKivitz | OL/SF | IR | — | — |
 | Darrick Forrest | DB/SF | IR | — | — |
-| De'Zhaun Stribling | WR/SF | IR | — | San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dezhaun-stribling-19330)) |
+| De'Zhaun Stribling | WR/SF | IR | — | Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports. Visit RotoWire.com for more analysis on this update. ([link](https://www.rotowire.com//football/player/dezhaun-stribling-19330)) |
 | Deebo Samuel Sr. | WR/SF | Questionable | — | — |
 | Deommodore Lenoir | DB/SF | Questionable | — | — |
 | Dominick Puni | OL/SF | Questionable | — | — |
