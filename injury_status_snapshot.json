@@ -881,13 +881,6 @@
     "status": "IR",
     "team": "PIT"
   },
-  "11735": {
-    "name": "Tanor Bortolini",
-    "pos": "OL",
-    "since": "",
-    "status": "Questionable",
-    "team": "IND"
-  },
   "11746": {
     "name": "Giovanni Manu",
     "pos": "OL",
@@ -955,7 +948,7 @@
     "name": "Jarrett Kingston",
     "pos": "OL",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "MIA"
   },
   "11785": {
@@ -2054,7 +2047,7 @@
     "name": "Carnell Tate",
     "pos": "WR",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "TEN"
   },
   "13286": {
@@ -2117,7 +2110,7 @@
     "name": "Sam Roush",
     "pos": "TE",
     "since": "",
-    "status": "Questionable",
+    "status": "Out",
     "team": "CHI"
   },
   "13326": {
@@ -2439,7 +2432,7 @@
     "name": "Michael Taaffe",
     "pos": "DB",
     "since": "",
-    "status": "Questionable",
+    "status": "Doubtful",
     "team": "MIA"
   },
   "1352": {
@@ -2595,6 +2588,13 @@
     "since": "",
     "status": "IR",
     "team": "JAX"
+  },
+  "13664": {
+    "name": "Bryson Eason",
+    "pos": "DL",
+    "since": "",
+    "status": "Out",
+    "team": "KC"
   },
   "13672": {
     "name": "Wydett Williams Jr.",
@@ -3296,6 +3296,13 @@
     "status": "IR",
     "team": "WAS"
   },
+  "4227": {
+    "name": "Harrison Butker",
+    "pos": "K",
+    "since": "",
+    "status": "Out",
+    "team": "KC"
+  },
   "4282": {
     "name": "Corey Levin",
     "pos": "G",
@@ -3309,6 +3316,13 @@
     "since": "",
     "status": "Sus",
     "team": "FA"
+  },
+  "4415": {
+    "name": "Adam Butler",
+    "pos": "DT",
+    "since": "",
+    "status": "Questionable",
+    "team": "LV"
   },
   "4427": {
     "name": "Kenny Moore II",
@@ -4476,7 +4490,7 @@
     "name": "CeeDee Lamb",
     "pos": "WR",
     "since": "",
-    "status": "Questionable",
+    "status": "Doubtful",
     "team": "DAL"
   },
   "6787": {
@@ -4983,13 +4997,6 @@
     "status": "IR",
     "team": "CAR"
   },
-  "7553": {
-    "name": "Kyle Pitts Sr.",
-    "pos": "TE",
-    "since": "",
-    "status": "Questionable",
-    "team": "ATL"
-  },
   "7567": {
     "name": "Kenny Gainwell",
     "pos": "RB",
@@ -5388,13 +5395,6 @@
     "since": "",
     "status": "IR",
     "team": "DAL"
-  },
-  "8112": {
-    "name": "Drake London",
-    "pos": "WR",
-    "since": "",
-    "status": "Questionable",
-    "team": "ATL"
   },
   "8125": {
     "name": "Calvin Austin III",
